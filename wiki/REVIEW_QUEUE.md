@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-11-28: 355 từ** — toàn bộ vốn từ trừ lô của bài 28/11:
+**⚠️ Tới hạn / quá hạn tính tới 2026-11-30: 360 từ** — toàn bộ vốn từ trừ lô của bài 30/11:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -77,6 +77,9 @@
 - hạn 2026-11-26 — hysteresis · jank · agenda · nice-to-have · muggy
 - hạn 2026-11-27 — skeleton screen · N+1 query · velocity · definition of done · jam-packed
 - hạn 2026-11-28 — lockfile · fixture · point of contact · shortlist · doggy bag
+- hạn 2026-11-29 — flapping · teardown · lump sum · second-guess · staycation
+
+_Ghi chú 2026-11-30 (buổi #73, bài soạn sẵn từ sáng 29/11): phần A hỏi lại 5 từ của buổi 28/11 (flapping · teardown · lump sum · second-guess · staycation), phần B bốc bằng `sh tools/boc.sh` trúng splurge · put a pin in it · pitch · sticking point · waive · accommodate · window shopping · settle in · audit trail · action item · firm up · wire up · rubber-stamp · give or take · skew · soak test · error budget · no-brainer · stopgap · bulkhead — toàn bộ là lô "gặp lần cuối" 27/10 → 28/10, không trùng phần B của các buổi 23/11 → 28/11. Câu hỏi chép nguyên `.vi-quick` bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET` (125 chỗ khớp). Vẫn là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc**._
 
 _Ghi chú 2026-11-28 (buổi #72, bài soạn sẵn từ sáng 27/11): phần A hỏi lại 5 từ của buổi 27/11 (lockfile · fixture · point of contact · shortlist · doggy bag), phần B bốc bằng `sh tools/boc.sh` trúng outbox · concession · quote · downstream · quarantine · ramp up · chores · dry run · saga · telemetry · immutable · prerequisite · heartbeat · runbook · binge-watch · bottleneck · lead time · mitigate · stroll · ingest — cả 20 từ đều có "gặp lần cuối" là 27/10, không trùng phần B của các buổi 23/11 → 27/11. Câu hỏi chép nguyên `.vi-quick` bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET` (125 chỗ khớp). Vẫn là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc**._
 
@@ -534,6 +537,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | lump sum | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
 | second-guess | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
 | staycation | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
+| bisect | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
+| straggler | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
+| reimburse | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
+| vet | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
+| hit the sack | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
 
 ## Đã thuộc (bậc 5, đúng)
 

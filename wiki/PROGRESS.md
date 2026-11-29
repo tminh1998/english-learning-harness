@@ -1,15 +1,15 @@
 # PROGRESS — Tiến độ học
 
-**Cập nhật:** 2026-11-28 (buổi #72 — bài soạn sẵn từ sáng 27/11)
+**Cập nhật:** 2026-11-30 (buổi #73 — bài soạn sẵn từ sáng 29/11)
 
 | Chỉ số               | Giá trị                                                                                 |
 | -------------------- | --------------------------------------------------------------------------------------- |
-| Tổng số từ đã học    | 360 · **đã biết sẵn** 25 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify — bảng cuối VOCAB_INDEX, không dạy lại) |
-| Phân bố              | IT 144 · Business 144 · Life 72                                                           |
-| Số buổi học          | 72                                                                                      |
-| Streak hiện tại      | 4 buổi (2026-11-25 → 2026-11-28 — bài 24/11 đã xoá nên chuỗi từ 23/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
+| Tổng số từ đã học    | 365 · **đã biết sẵn** 25 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify — bảng cuối VOCAB_INDEX, không dạy lại) |
+| Phân bố              | IT 146 · Business 146 · Life 73                                                           |
+| Số buổi học          | 73                                                                                      |
+| Streak hiện tại      | 5 buổi (2026-11-25 → 2026-11-30 — bài 24/11 đã xoá nên chuỗi từ 23/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
 | Streak dài nhất      | 26 buổi (2026-08-13 → 2026-09-11)                                                                                 |
-| Buổi gần nhất        | 2026-11-28 (Thứ Bảy) — buổi #72 |
+| Buổi gần nhất        | 2026-11-30 (Thứ Hai) — buổi #73 |
 | Số quiz đã làm       | 0                                                                                       |
 | Điểm quiz trung bình | —                                                                                       |
 | Level                | B1+ reading / A2-B1 active (tự đánh giá — **chưa chốt**, chờ bài xếp loại ở lesson đầu) |
@@ -90,6 +90,7 @@
 | 2026-11-26 | 2026-W48 | #70 | skeleton screen · N+1 query · velocity · definition of done · jam-packed |
 | 2026-11-27 | 2026-W48 | #71 | lockfile · fixture · point of contact · shortlist · doggy bag |
 | 2026-11-28 | 2026-W48 | #72 | flapping · teardown · lump sum · second-guess · staycation |
+| 2026-11-30 | 2026-W49 | #73 | bisect · straggler · reimburse · vet · hit the sack |
 
 ## Kết quả quiz tuần
 
@@ -144,6 +145,8 @@ sắp phai. Luật đầy đủ: R9 trong [AGENTS.md](../AGENTS.md).
 ## Đang yếu
 
 _(chưa có dữ liệu về từ yếu — cần ít nhất 1 lượt ôn hoặc 1 bài quiz)_
+
+⚠️ **Cập nhật 2026-11-30 (soạn sẵn sáng 29/11):** vốn từ lên **365 từ** (IT 146 · Business 146 · Life 73), nợ ôn tập lên **360/365 từ quá hạn**, vẫn toàn bộ ở bậc 1. Buổi #73 do routine 7h sáng Chủ nhật 29/11 soạn trước một ngày cho Thứ Hai 30/11 — mở tuần **2026-W49**. Ôn nhanh 25 từ: phần A hỏi lại 5 từ của buổi 28/11 (flapping · teardown · lump sum · second-guess · staycation), phần B bốc bằng `sh tools/boc.sh` trúng splurge · put a pin in it · pitch · sticking point · waive · accommodate · window shopping · settle in · audit trail · action item · firm up · wire up · rubber-stamp · give or take · skew · soak test · error budget · no-brainer · stopgap · bulkhead — toàn bộ ở mốc "gặp lần cuối" 2026-10-27 → 2026-10-28, **không trùng một từ nào** với phần B của các buổi 23/11 → 28/11. Câu hỏi chép nguyên `.vi-quick` của bài gốc qua `tools/nghia.sh`, không từ nào báo `LOI`; `soat-nghia.sh` in **KHOP-HET (125 chỗ khớp)** ngay lần soát đầu. Khối này vẫn là hỏi-tự-trả-lời trên trang nên **không có từ nào lên bậc**. Hard gate R1 loại một loạt ứng viên, phần lớn vì đụng **cột họ từ**: `sanitize` (quá sát `sanity check`) · `line item` (`item` ← `action item` / `backlog item` / `agenda item`) · `sunk cost` (`cost` ← `overhead cost` / `upfront cost` / `cost overrun`) · `runway` (`run` ← `run out of` / `run by` / `run errands`) · `billable` (`bill` ← `invoice`) · `wind down` (`wind up` ← `end up`) · `graceful shutdown` (← `graceful degradation`) · `tail latency` (← `latency`) · `escalation path` (← `escalate`) · `dead letter queue` (sát `poison message` ở bảng ⛔ Đã biết sẵn), cộng `quorum`, `connection pool`, `cadence`, `retainer`, `watchdog`, `replica lag`, `headcount`, `upsell`, `markup`, `overrun`, `prorate`, `homebody`, `cabin fever`, `potluck`, `power nap`, `comfort food`, `recharge`, `chores`, `stock up`, `takeout`, `orphan`, `ballpark` trùng thẳng lemma hoặc họ từ. Nghĩa gọn viết theo `memory/cach-dich-cua-user.md`: **quy luật 6** cho `bisect` → `chia đôi dần để truy ra commit gây lỗi` và `straggler` → `task chậm nhất làm cả lô phải chờ` (kể thẳng cái nó làm, giữ `commit` và `task` bằng tiếng Anh theo **quy luật 7**) · **quy luật 1 + 2** cho `reimburse` → `hoàn lại khoản đã ứng` và `vet` → `thẩm định kỹ trước khi chọn` (dùng đúng chữ chuẩn bên kế toán / hợp đồng, phần diễn giải dồn xuống `PHU`) · **quy luật 1** cho `hit the sack` → `đi ngủ` (thành ngữ thì hỏi "người Việt nói việc này bằng chữ gì", không dịch sát `đập cái bao`). Tuần 2026-W49 mở ra với **5 từ**; W48 khép lại với **25 từ** và đã có bảng ôn tuần (routine `/on-tap-tuan` sáng 28/11) nhưng vẫn **chưa có điểm quiz** — muốn có điểm thật thì gõ tay `/kiem-tra` cho W48, muốn nợ giảm thật thì gõ `/on-tap` (lô cũ nhất 14/08 → 16/08).
 
 🔁 **Sửa lại 2026-11-25 (cùng ngày, sau khi user xem bài):** user báo đã biết sẵn `minify` — một suất IT của buổi #69 (bài 25/11). Theo R1.b: từ chuyển xuống bảng **Đã biết sẵn** ở cuối `VOCAB_INDEX.md` (nay 25 từ; không tính vào tổng, không vào `REVIEW_QUEUE.md`), thay bằng `hysteresis` (tầng vận hành — autoscaling, alert; grep sạch cả cột họ từ, trong khi `head-of-line blocking` bị loại vì đụng `block` ← `blocker` và `line` ← `bottom line`, `write amplification` bị loại vì đụng `write coalescing` / `write quorum`). Nghĩa gọn theo quy luật 3: `vùng trễ, ngưỡng bật khác ngưỡng tắt`. Bài 25/11 viết lại khối từ #1, câu mẩu đọc về autoscaler, bài tập 1 + đáp án, ghi chú phát âm; hai câu ví dụ mượn `spike` và `worn out`. Bài 26/11 phần A chép lại nghĩa mới bằng `nghia.sh`. Tổng vẫn **350 từ**.
 

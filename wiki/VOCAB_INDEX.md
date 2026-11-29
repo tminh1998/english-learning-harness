@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 360 từ đã học** · IT 144 · Business 144 · Life 72 · ad-hoc 0
+**Tổng: 365 từ đã học** · IT 146 · Business 146 · Life 73 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 25 từ — xem bảng cuối file
-**Cập nhật:** 2026-11-28 (buổi #72 — flapping · teardown · lump sum · second-guess · staycation)
+**Cập nhật:** 2026-11-30 (buổi #73 — bisect · straggler · reimburse · vet · hit the sack)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -379,6 +379,11 @@
 | 358 | lump sum | lump sums, lump-sum, lump-sum payment, in a lump sum, a lump sum of, lump | noun (đếm được) | Business | khoản trả trọn gói một lần | 2026-11-28 | lesson |
 | 359 | second-guess | second-guesses, second-guessed, second-guessing, second guess, second-guess yourself | verb | Business | lật lại quyết định đã chốt / đoán ý người khác | 2026-11-28 | lesson |
 | 360 | staycation | staycations, stay-cation, staycationer, stay + vacation, home holiday | noun (đếm được) | Life | nghỉ phép ở nhà | 2026-11-28 | lesson |
+| 361 | bisect | bisects, bisected, bisecting, bisection, bisector, git bisect, bisect run, bisectable | verb | IT | chia đôi dần để truy ra commit gây lỗi | 2026-11-30 | lesson |
+| 362 | straggler | stragglers, straggle, straggled, straggling, straggler task, straggler mitigation | noun (đếm được) | IT | task chậm nhất làm cả lô phải chờ | 2026-11-30 | lesson |
+| 363 | reimburse | reimburses, reimbursed, reimbursing, reimbursement, reimbursable, non-reimbursable | verb | Business | hoàn lại khoản đã ứng | 2026-11-30 | lesson |
+| 364 | vet | vets, vetted, vetting, vetting process, pre-vetted, unvetted, re-vet | verb | Business | thẩm định kỹ trước khi chọn | 2026-11-30 | lesson |
+| 365 | hit the sack | hits the sack, hitting the sack, hit the hay, sack out, sack time | idiom (cụm động từ) | Life | đi ngủ | 2026-11-30 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
