@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 370 từ đã học** · IT 148 · Business 148 · Life 74 · ad-hoc 0
+**Tổng: 355 từ đã học** · IT 142 · Business 142 · Life 71 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 25 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-01 (buổi #74 — coupling · compaction · counteroffer · impasse · spoiler)
+**Cập nhật:** 2026-12-01 (buổi #71 — coupling · compaction · counteroffer · impasse · spoiler)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -364,31 +364,16 @@
 | 343 | agenda | agendas, agenda item, on the agenda, hidden agenda, agenda-setting, set an agenda | noun (đếm được) | Business | chương trình buổi họp | 2026-11-25 | lesson |
 | 344 | nice-to-have | nice-to-haves, nice to have, must-have, must-haves, should-have, won't-have, MoSCoW | noun (đếm được; cũng dùng như adjective) | Business | yêu cầu không bắt buộc, có thì tốt | 2026-11-25 | lesson |
 | 345 | muggy | muggier, muggiest, mugginess, humid, sticky, close (nghĩa thời tiết bí) | adjective | Life | oi bức | 2026-11-25 | lesson |
-| 346 | skeleton screen | skeleton, skeletons, skeleton screens, skeleton loader, skeleton UI, skeleton state, skeletal | noun (đếm được) | IT | khung tạm hiện trong lúc chờ dữ liệu | 2026-11-26 | lesson |
-| 347 | N+1 query | N+1 queries, N+1 problem, N+1 issue, N+1 selects, N plus one, eager loading, lazy loading | noun (đếm được) | IT | một query lấy danh sách rồi N query lấy từng dòng | 2026-11-26 | lesson |
-| 348 | velocity | velocities, sprint velocity, average velocity, team velocity, high-velocity, velocity chart | noun (không đếm được ở nghĩa agile) | Business | lượng việc nhóm làm xong mỗi sprint | 2026-11-26 | lesson |
-| 349 | definition of done | definitions of done, DoD, done-done, definition of ready, define done | noun phrase (đếm được, thường số ít) | Business | định nghĩa hoàn thành | 2026-11-26 | lesson |
-| 350 | jam-packed | jam-pack, jam-packs, jam packed, packed, pack, pack in, chock-full | adjective | Life | chật cứng, kín đặc | 2026-11-26 | lesson |
-| 351 | lockfile | lockfiles, lock file, lock-file, lockfile conflict, locked versions, pin a version | noun (đếm được) | IT | file ghim đúng version của từng dependency | 2026-11-27 | lesson |
-| 352 | fixture | fixtures, test fixture, fixture data, fixture file, fix, fixed | noun (đếm được) | IT | dữ liệu dựng sẵn cho test | 2026-11-27 | lesson |
-| 353 | point of contact | points of contact, POC, SPOC, single point of contact, contact, contact person | noun (đếm được) | Business | đầu mối liên hệ | 2026-11-27 | lesson |
-| 354 | shortlist | shortlists, shortlisted, shortlisting, short list, shortlisted candidate | noun (đếm được; cũng là verb) | Business | danh sách rút gọn | 2026-11-27 | lesson |
-| 355 | doggy bag | doggy bags, doggie bag, to-go box, takeaway box, box sth up | noun (đếm được) | Life | hộp mang đồ ăn còn lại về | 2026-11-27 | lesson |
-| 356 | flapping | flap, flaps, flapped, flapping alert, flapping check, flap detection, flapping state | adjective (dạng V-ing của flap; cũng dùng như noun) | IT | lên xuống liên tục, alert bắn rồi tự tắt | 2026-11-28 | lesson |
-| 357 | teardown | teardowns, tear down, tears down, tore down, torn down, tear-down, global teardown, setup and teardown | noun (đếm được; động từ: tear down) | IT | bước dọn sau khi chạy xong | 2026-11-28 | lesson |
-| 358 | lump sum | lump sums, lump-sum, lump-sum payment, in a lump sum, a lump sum of, lump | noun (đếm được) | Business | khoản trả trọn gói một lần | 2026-11-28 | lesson |
-| 359 | second-guess | second-guesses, second-guessed, second-guessing, second guess, second-guess yourself | verb | Business | lật lại quyết định đã chốt / đoán ý người khác | 2026-11-28 | lesson |
-| 360 | staycation | staycations, stay-cation, staycationer, stay + vacation, home holiday | noun (đếm được) | Life | nghỉ phép ở nhà | 2026-11-28 | lesson |
-| 361 | bisect | bisects, bisected, bisecting, bisection, bisector, git bisect, bisect run, bisectable | verb | IT | chia đôi dần để truy ra commit gây lỗi | 2026-11-30 | lesson |
-| 362 | straggler | stragglers, straggle, straggled, straggling, straggler task, straggler mitigation | noun (đếm được) | IT | task chậm nhất làm cả lô phải chờ | 2026-11-30 | lesson |
-| 363 | reimburse | reimburses, reimbursed, reimbursing, reimbursement, reimbursable, non-reimbursable | verb | Business | hoàn lại khoản đã ứng | 2026-11-30 | lesson |
-| 364 | vet | vets, vetted, vetting, vetting process, pre-vetted, unvetted, re-vet | verb | Business | thẩm định kỹ trước khi chọn | 2026-11-30 | lesson |
-| 365 | hit the sack | hits the sack, hitting the sack, hit the hay, sack out, sack time | idiom (cụm động từ) | Life | đi ngủ | 2026-11-30 | lesson |
-| 366 | coupling | couple, couples, coupled, decouple, decoupled, decoupling, tight coupling, loose coupling, tightly coupled, loosely coupled | noun (không đếm được) | IT | độ phụ thuộc lẫn nhau | 2026-12-01 | lesson |
-| 367 | compaction | compact, compacts, compacted, compacting, log compaction, auto-compaction, compactor | noun (không đếm được) | IT | Gộp file dữ liệu rồi bỏ bản ghi cũ | 2026-12-01 | lesson |
-| 368 | counteroffer | counteroffers, counter-offer, counter, countered, countering, counterproposal, counterparty | noun (đếm được) | Business | đề nghị ngược lại / ra giá lại | 2026-12-01 | lesson |
-| 369 | impasse | impasses, reach an impasse, be at an impasse, break the impasse, at an impasse | noun (đếm được, thường số ít) | Business | bế tắc | 2026-12-01 | lesson |
-| 370 | spoiler | spoilers, spoil, spoiled, spoilt, spoiling, spoiler alert, spoiler-free, unspoiled | noun (đếm được) | Life | tiết lộ trước nội dung | 2026-12-01 | lesson |
+| 346 | bisect | bisects, bisected, bisecting, bisection, bisector, git bisect, bisect run, bisectable | verb | IT | chia đôi dần để truy ra commit gây lỗi | 2026-11-30 | lesson |
+| 347 | straggler | stragglers, straggle, straggled, straggling, straggler task, straggler mitigation | noun (đếm được) | IT | task chậm nhất làm cả lô phải chờ | 2026-11-30 | lesson |
+| 348 | reimburse | reimburses, reimbursed, reimbursing, reimbursement, reimbursable, non-reimbursable | verb | Business | hoàn lại khoản đã ứng | 2026-11-30 | lesson |
+| 349 | vet | vets, vetted, vetting, vetting process, pre-vetted, unvetted, re-vet | verb | Business | thẩm định kỹ trước khi chọn | 2026-11-30 | lesson |
+| 350 | hit the sack | hits the sack, hitting the sack, hit the hay, sack out, sack time | idiom (cụm động từ) | Life | đi ngủ | 2026-11-30 | lesson |
+| 351 | coupling | couple, couples, coupled, decouple, decoupled, decoupling, tight coupling, loose coupling, tightly coupled, loosely coupled | noun (không đếm được) | IT | độ phụ thuộc lẫn nhau | 2026-12-01 | lesson |
+| 352 | compaction | compact, compacts, compacted, compacting, log compaction, auto-compaction, compactor | noun (không đếm được) | IT | Gộp file dữ liệu rồi bỏ bản ghi cũ | 2026-12-01 | lesson |
+| 353 | counteroffer | counteroffers, counter-offer, counter, countered, countering, counterproposal, counterparty | noun (đếm được) | Business | đề nghị ngược lại / ra giá lại | 2026-12-01 | lesson |
+| 354 | impasse | impasses, reach an impasse, be at an impasse, break the impasse, at an impasse | noun (đếm được, thường số ít) | Business | bế tắc | 2026-12-01 | lesson |
+| 355 | spoiler | spoilers, spoil, spoiled, spoilt, spoiling, spoiler alert, spoiler-free, unspoiled | noun (đếm được) | Life | tiết lộ trước nội dung | 2026-12-01 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

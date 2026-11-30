@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-01: 365 từ** — toàn bộ vốn từ trừ lô của bài 01/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-01: 350 từ** — toàn bộ vốn từ trừ lô của bài 01/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -75,18 +75,11 @@
 - hạn 2026-11-19 — write-ahead log · connection pool · payment terms · across the board · cozy
 - hạn 2026-11-24 — materialized view · atomic · triage · vendor · cram
 - hạn 2026-11-26 — hysteresis · jank · agenda · nice-to-have · muggy
-- hạn 2026-11-27 — skeleton screen · N+1 query · velocity · definition of done · jam-packed
-- hạn 2026-11-28 — lockfile · fixture · point of contact · shortlist · doggy bag
-- hạn 2026-11-29 — flapping · teardown · lump sum · second-guess · staycation
 - hạn 2026-12-01 — bisect · straggler · reimburse · vet · hit the sack
 
-_Ghi chú 2026-11-30 (buổi #73, bài soạn sẵn từ sáng 29/11): phần A hỏi lại 5 từ của buổi 28/11 (flapping · teardown · lump sum · second-guess · staycation), phần B bốc bằng `sh tools/boc.sh` trúng splurge · put a pin in it · pitch · sticking point · waive · accommodate · window shopping · settle in · audit trail · action item · firm up · wire up · rubber-stamp · give or take · skew · soak test · error budget · no-brainer · stopgap · bulkhead — toàn bộ là lô "gặp lần cuối" 27/10 → 28/10, không trùng phần B của các buổi 23/11 → 28/11. Câu hỏi chép nguyên `.vi-quick` bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET` (125 chỗ khớp). Vẫn là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc**._
+_Ghi chú 2026-12-01 (buổi #71; bốc lại phần B ngày 30/11 sau khi xoá bài 26/11, 27/11, 28/11): phần A hỏi lại 5 từ của buổi 30/11 (bisect · straggler · reimburse · vet · hit the sack — đáp án `vet` chép lại câu ví dụ mới, mượn `quote` thay `shortlist`), phần B bốc lại bằng `sh tools/boc.sh 2026-12-01` trúng contingency · escape hatch · put up with · leeway · scope creep · boilerplate · polyfill · pencil in · contention · turnaround · drain · blow off steam · follow up · stay up · chatty · cadence · tombstone · ground rules · recap · on the fence — **không trùng một từ nào** với phần B mới của 30/11. `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
 
-_Ghi chú 2026-11-28 (buổi #72, bài soạn sẵn từ sáng 27/11): phần A hỏi lại 5 từ của buổi 27/11 (lockfile · fixture · point of contact · shortlist · doggy bag), phần B bốc bằng `sh tools/boc.sh` trúng outbox · concession · quote · downstream · quarantine · ramp up · chores · dry run · saga · telemetry · immutable · prerequisite · heartbeat · runbook · binge-watch · bottleneck · lead time · mitigate · stroll · ingest — cả 20 từ đều có "gặp lần cuối" là 27/10, không trùng phần B của các buổi 23/11 → 27/11. Câu hỏi chép nguyên `.vi-quick` bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET` (125 chỗ khớp). Vẫn là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc**._
-
-_Ghi chú 2026-11-27 (buổi #71, bài soạn sẵn từ sáng 26/11): phần A hỏi lại 5 từ của buổi 26/11 (skeleton screen · N+1 query · velocity · definition of done · jam-packed), phần B bốc bằng `sh tools/boc.sh` trúng drain · blow off steam · tombstone · sign off · leeway · cadence · scope creep · ground rules · put up with · nitpick · escape hatch · pencil in · boilerplate · in a nutshell · on the fence · chatty · contention · turnaround · stay up · recap — cả 20 từ đều có "gặp lần cuối" là 26/10, không trùng phần B của các buổi 23/11 → 26/11. Câu hỏi chép nguyên `.vi-quick` bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Vẫn là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc**._
-
-_Ghi chú 2026-11-26 (buổi #70; bốc lại phần B ngày 25/11 sau khi xoá bài 24/11): phần A hỏi lại 5 từ của buổi 25/11 (hysteresis · jank · agenda · nice-to-have · muggy — `hysteresis` thay `minify` vì user đã biết sẵn), phần B bốc lại bằng `sh tools/boc.sh 2026-11-26` trúng run by · fallback · take a breather · unplug · statement of work · ballpark · spare · due diligence · flaky · bump · latency · blast radius · rapport · heads-up · brittle · polyfill · contingency · follow up · blocker · pain point — **không trùng một từ nào** với phần B mới của 25/11. `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
+_Ghi chú 2026-11-30 (buổi #70; làm lại khối ôn nhanh ngày 30/11 sau khi xoá bài 26/11, 27/11, 28/11): phần A hỏi lại 5 từ của buổi 25/11 (hysteresis · jank · agenda · nice-to-have · muggy), phần B bốc lại bằng `sh tools/boc.sh 2026-11-30` trúng due diligence · run by · latency · take a breather · heads-up · spare · rapport · statement of work · unplug · flaky · blast radius · ballpark · bump · fallback · brittle · pain point · nitpick · sign off · blocker · in a nutshell. Câu ví dụ `reimburse` mượn `leeway` thay `point of contact`, câu ví dụ `vet` mượn `quote` thay `shortlist`. `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
 
 _Ghi chú 2026-11-25 (buổi #69; làm lại khối ôn nhanh ngày 25/11 sau khi xoá bài 24/11): phần A hỏi lại 5 từ của buổi 23/11 (materialized view · atomic · triage · vendor · cram), phần B bốc lại bằng `sh tools/boc.sh 2026-11-25` trúng shim · load shedding · hassle · upfront · failover · redact · good faith · idempotent · snapshot · happy path · sunset · loose ends · orphan · worn out · fine print · edge case · yak shaving · grab a bite · backfill · gossip protocol. Câu hỏi chép nguyên `.vi-quick` bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
 
@@ -523,21 +516,6 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | agenda | 1 | 2026-11-26 | 0 | 0 | 2026-11-25 |
 | nice-to-have | 1 | 2026-11-26 | 0 | 0 | 2026-11-25 |
 | muggy | 1 | 2026-11-26 | 0 | 0 | 2026-11-25 |
-| skeleton screen | 1 | 2026-11-27 | 0 | 0 | 2026-11-26 |
-| N+1 query | 1 | 2026-11-27 | 0 | 0 | 2026-11-26 |
-| velocity | 1 | 2026-11-27 | 0 | 0 | 2026-11-26 |
-| definition of done | 1 | 2026-11-27 | 0 | 0 | 2026-11-26 |
-| jam-packed | 1 | 2026-11-27 | 0 | 0 | 2026-11-26 |
-| lockfile | 1 | 2026-11-28 | 0 | 0 | 2026-11-27 |
-| fixture | 1 | 2026-11-28 | 0 | 0 | 2026-11-27 |
-| point of contact | 1 | 2026-11-28 | 0 | 0 | 2026-11-27 |
-| shortlist | 1 | 2026-11-28 | 0 | 0 | 2026-11-27 |
-| doggy bag | 1 | 2026-11-28 | 0 | 0 | 2026-11-27 |
-| flapping | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
-| teardown | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
-| lump sum | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
-| second-guess | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
-| staycation | 1 | 2026-11-29 | 0 | 0 | 2026-11-28 |
 | bisect | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
 | straggler | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
 | reimburse | 1 | 2026-12-01 | 0 | 0 | 2026-11-30 |
