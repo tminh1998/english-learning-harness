@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 365 từ đã học** · IT 146 · Business 146 · Life 73 · ad-hoc 0
+**Tổng: 370 từ đã học** · IT 148 · Business 148 · Life 74 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 25 từ — xem bảng cuối file
-**Cập nhật:** 2026-11-30 (buổi #73 — bisect · straggler · reimburse · vet · hit the sack)
+**Cập nhật:** 2026-12-01 (buổi #74 — coupling · compaction · counteroffer · impasse · spoiler)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -384,6 +384,11 @@
 | 363 | reimburse | reimburses, reimbursed, reimbursing, reimbursement, reimbursable, non-reimbursable | verb | Business | hoàn lại khoản đã ứng | 2026-11-30 | lesson |
 | 364 | vet | vets, vetted, vetting, vetting process, pre-vetted, unvetted, re-vet | verb | Business | thẩm định kỹ trước khi chọn | 2026-11-30 | lesson |
 | 365 | hit the sack | hits the sack, hitting the sack, hit the hay, sack out, sack time | idiom (cụm động từ) | Life | đi ngủ | 2026-11-30 | lesson |
+| 366 | coupling | couple, couples, coupled, decouple, decoupled, decoupling, tight coupling, loose coupling, tightly coupled, loosely coupled | noun (không đếm được) | IT | độ phụ thuộc lẫn nhau | 2026-12-01 | lesson |
+| 367 | compaction | compact, compacts, compacted, compacting, log compaction, auto-compaction, compactor | noun (không đếm được) | IT | Gộp file dữ liệu rồi bỏ bản ghi cũ | 2026-12-01 | lesson |
+| 368 | counteroffer | counteroffers, counter-offer, counter, countered, countering, counterproposal, counterparty | noun (đếm được) | Business | đề nghị ngược lại / ra giá lại | 2026-12-01 | lesson |
+| 369 | impasse | impasses, reach an impasse, be at an impasse, break the impasse, at an impasse | noun (đếm được, thường số ít) | Business | bế tắc | 2026-12-01 | lesson |
+| 370 | spoiler | spoilers, spoil, spoiled, spoilt, spoiling, spoiler alert, spoiler-free, unspoiled | noun (đếm được) | Life | tiết lộ trước nội dung | 2026-12-01 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
