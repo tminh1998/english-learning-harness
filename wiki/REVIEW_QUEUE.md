@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-01: 350 từ** — toàn bộ vốn từ trừ lô của bài 01/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-02: 355 từ** — toàn bộ vốn từ trừ lô của bài 02/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -76,6 +76,7 @@
 - hạn 2026-11-24 — materialized view · atomic · triage · vendor · cram
 - hạn 2026-11-26 — hysteresis · jank · agenda · nice-to-have · muggy
 - hạn 2026-12-01 — bisect · straggler · reimburse · vet · hit the sack
+- hạn 2026-12-02 — coupling · compaction · counteroffer · impasse · spoiler
 
 _Ghi chú 2026-12-01 (buổi #71; bốc lại phần B ngày 30/11 sau khi xoá bài 26/11, 27/11, 28/11): phần A hỏi lại 5 từ của buổi 30/11 (bisect · straggler · reimburse · vet · hit the sack — đáp án `vet` chép lại câu ví dụ mới, mượn `quote` thay `shortlist`), phần B bốc lại bằng `sh tools/boc.sh 2026-12-01` trúng contingency · escape hatch · put up with · leeway · scope creep · boilerplate · polyfill · pencil in · contention · turnaround · drain · blow off steam · follow up · stay up · chatty · cadence · tombstone · ground rules · recap · on the fence — **không trùng một từ nào** với phần B mới của 30/11. `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
 
@@ -526,6 +527,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | counteroffer | 1 | 2026-12-02 | 0 | 0 | 2026-12-01 |
 | impasse | 1 | 2026-12-02 | 0 | 0 | 2026-12-01 |
 | spoiler | 1 | 2026-12-02 | 0 | 0 | 2026-12-01 |
+| optimistic update | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
+| data lineage | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
+| liability | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
+| escrow | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
+| brunch | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
 
 ## Đã thuộc (bậc 5, đúng)
 

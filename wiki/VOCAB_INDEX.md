@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 355 từ đã học** · IT 142 · Business 142 · Life 71 · ad-hoc 0
+**Tổng: 360 từ đã học** · IT 144 · Business 144 · Life 72 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 25 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-01 (buổi #71 — coupling · compaction · counteroffer · impasse · spoiler)
+**Cập nhật:** 2026-12-02 (buổi #72 — optimistic update · data lineage · liability · escrow · brunch)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -374,6 +374,11 @@
 | 353 | counteroffer | counteroffers, counter-offer, counter, countered, countering, counterproposal, counterparty | noun (đếm được) | Business | đề nghị ngược lại / ra giá lại | 2026-12-01 | lesson |
 | 354 | impasse | impasses, reach an impasse, be at an impasse, break the impasse, at an impasse | noun (đếm được, thường số ít) | Business | bế tắc | 2026-12-01 | lesson |
 | 355 | spoiler | spoilers, spoil, spoiled, spoilt, spoiling, spoiler alert, spoiler-free, unspoiled | noun (đếm được) | Life | tiết lộ trước nội dung | 2026-12-01 | lesson |
+| 356 | optimistic update | optimistic updates, optimistically, update optimistically, optimistic UI, optimistic rendering, optimism, optimistic locking | noun (đếm được) | IT | cập nhật UI ngay, server lỗi thì hoàn lại | 2026-12-02 | lesson |
+| 357 | data lineage | lineage, lineages, data lineage graph, column-level lineage, lineage tracking, lineage metadata | noun (không đếm được) | IT | nguồn gốc và đường đi của dữ liệu | 2026-12-02 | lesson |
+| 358 | liability | liabilities, liable, be liable for, liability cap, limitation of liability, product liability, liability insurance | noun (đếm được và không đếm được) | Business | trách nhiệm pháp lý / nợ phải trả | 2026-12-02 | lesson |
+| 359 | escrow | escrows, escrowed, escrowing, escrow account, escrow agent, in escrow, source code escrow | noun (không đếm được) | Business | ký quỹ, tiền do bên thứ ba giữ | 2026-12-02 | lesson |
+| 360 | brunch | brunches, brunching, Sunday brunch, bottomless brunch, brunch spot, brunch place | noun (không đếm được) | Life | bữa sáng muộn kiêm bữa trưa | 2026-12-02 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

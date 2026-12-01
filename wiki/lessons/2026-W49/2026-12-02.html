@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-02 — 5 từ mới</title>
+<link rel="stylesheet" href="../../assets/lesson.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">Tuần 2026-W49 · Buổi #72</div>
+  <h1>Thứ Tư, 2 tháng 12 năm 2026</h1>
+  <div class="mixline">
+    <span class="badge it">2 IT</span>
+    <span class="badge biz">2 Giao tiếp</span>
+    <span class="badge life">1 Đời sống</span>
+  </div>
+</header>
+
+<div class="toolbar">
+  <button id="quiz-mode" aria-pressed="false">🙈 Chế độ ôn tập</button>
+  <button id="theme">🌗 Theo hệ thống</button>
+  <span class="hint">Bấm 🔊 để nghe · chế độ ôn tập che nghĩa Việt, bấm vào chỗ mờ để hiện</span>
+</div>
+
+<section class="block warmup">
+  <details class="warm-toggle">
+    <summary>
+      <h2>Ôn nhanh đầu giờ <span class="cnt">25 từ</span></h2>
+      <span class="wt-state"></span>
+    </summary>
+
+    <p class="sub">Tự trả lời rồi mới bấm 👁 bên cạnh câu đó. Phần B là từ cũ lâu chưa gặp — quên vài từ là bình thường.</p>
+
+    <div class="warm-part">
+      <div class="wp-head"><span class="wp-tag a">A</span>5 từ của buổi trước — 2026-12-01</div>
+      <ol class="ex qa-list">
+        <li class="qa">
+          <span class="q">độ phụ thuộc lẫn nhau<span class="alt">sửa bên này là buộc phải sửa bên kia — tight coupling là dính chặt, loose coupling là rời nhau, đổi bên trong thoải mái miễn giữ nguyên giao kèo bên ngoài</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>coupling</b> — <em>"The coupling between the billing module and the email service is so tight that renaming one field turns into a breaking change for both."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">Gộp file dữ liệu rồi bỏ bản ghi cũ<span class="alt">kho kiểu ghi-thêm (LSM, log, Kafka, Cassandra) không sửa tại chỗ mà ghi bản mới đè lên, nên bản cũ dồn lại — job này chạy nền gộp file lại và bỏ hết phần đã bị thay, nhờ vậy nhẹ đĩa và đọc nhanh hơn</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>compaction</b> — <em>"The delete only marks the row — nothing is actually purged from disk until compaction runs that night."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">đề nghị ngược lại / ra giá lại<span class="alt">bên kia đưa giá hay điều kiện, mình không nhận nhưng cũng không bỏ cuộc — đưa lại con số hoặc điều kiện của mình để thương lượng tiếp</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>counteroffer</b> — <em>"(email khách) The scope in your RFP is not feasible at that budget, so I've attached a counteroffer that moves two of the five reports to phase two."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">bế tắc<span class="alt">hai bên bàn tới bàn lui mà không ai nhượng thêm, nên không chốt được gì — thường phải có người đứng giữa, hoặc một bên đưa điều kiện mới, mới đi tiếp được</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>impasse</b> — <em>"(email khách) We seem to be at an impasse on the warranty clause, so our legal team will vet your latest draft and come back to anh/chị on Thursday."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">tiết lộ trước nội dung<span class="alt">nói trước đoạn kết hay chỗ bất ngờ cho người chưa xem, chưa đọc — mất hết cái hay; muốn kể thì rào trước một câu spoiler alert</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>spoiler</b> — <em>"Don't open that thread before you finish season two — the top comment is a massive spoiler, and I'd rather you come across that scene on your own."</em></span>
+          </details>
+        </li>
+      </ol>
+    </div>
+
+    <div class="warm-part">
+      <div class="wp-head"><span class="wp-tag b">B</span>20 từ cũ dàn đều cả vốn từ</div>
+      <ol class="ex qa-list">
+        <li class="qa">
+          <span class="q">Parse dữ liệu rồi lưu lại<span class="alt">nhận, parse rồi ghi xuống kho — không chỉ là đọc file</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>ingest</b> — <em>"We ingest the vendor feed every night, so when one file arrives late we just backfill the gap the next morning."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">tín hiệu báo còn sống<span class="alt">gửi đều đặn; im mấy nhịp là bên kia coi như chết</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>heartbeat</b> — <em>"The standby node only takes over after three heartbeats in a row go missing, so one slow request never triggers a failover."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">sổ tay các bước xử lý<span class="alt">gặp sự cố thì mở ra làm theo, khỏi phải nhớ, khỏi phải gọi ai</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>runbook</b> — <em>"The on-call runbook says to turn on load shedding before scaling up, so checkout stays alive while the new nodes boot."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">tăng dần lên từng nấc<span class="alt">nâng dần quân số, tải, sản lượng</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>ramp up</b> — <em>"We'll ramp up traffic to the new version ten percent at a time and throttle anything that looks off."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">tách riêng ra một góc<span class="alt">cách ly cái đang hỏng để nó khỏi kéo theo phần còn lại</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>quarantine</b> — <em>"That spec is flaky, not broken — let's quarantine it this week and fix the timing properly after the release."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">cày phim một lèo<span class="alt">xem liền mấy tập không nghỉ, thường là cả buổi tối</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>binge-watch</b> — <em>"My weekend plan is simple: binge-watch the new season and put off everything else until Monday."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">Sự phung phí<span class="alt">chi hẳn một khoản to cho thứ mình thích, thường là tự thưởng</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>splurge</b> — <em>"The migration stayed on track all week, so on Friday I splurged on a proper monitor."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">bỏ qua, không đòi nữa<span class="alt">chủ động miễn một khoản phí hay một điều khoản mà mình có quyền đòi</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>waive</b> — <em>"They agreed to waive the late fee after we walked through the cause of the delay with them."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">nhượng một bước<span class="alt">bỏ bớt yêu cầu của mình để chốt được deal</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>concession</b> — <em>"As a concession we waived the setup fee, and the client signed the same afternoon."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">chạy thử, không ăn thật<span class="alt">diễn tập đủ các bước trước khi làm thật</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>dry run</b> — <em>"We'll do a dry run of the cutover on Saturday so nobody is guessing on the real night."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">chỗ còn mắc, chưa gỡ được<span class="alt">đúng một điểm làm cả cuộc bàn bạc đứng lại</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>sticking point</b> — <em>"Everything in the contract is fine; the only sticking point is how long we keep the old API backward compatible."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">tạm gác lại, bàn sau<span class="alt">đánh dấu chuyện này để quay lại — không bỏ, chỉ là chưa bàn bây giờ</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>put a pin in it</b> — <em>"Let's put a pin in the reporting module for now — the client is still on the fence about it."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">nút thắt cổ chai<span class="alt">chỗ nghẽn làm chậm cả hệ thống</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>bottleneck</b> — <em>"Profiling showed the N+1 query was the real bottleneck, not the network — it's still calling a deprecated helper in a loop."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">giảm thiểu tác động<span class="alt">dẹp hẳn thì chưa được, nhưng chặn bớt cho nó đỡ nặng — thêm retry, chừa đường lui, ghi rõ giới hạn trong hợp đồng</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>mitigate</b> — <em>"We can't remove the lock contention before the release, but we can mitigate it by moving the nightly report to a read replica."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">điều kiện tiên quyết<span class="alt">chưa có cái này thì chưa khởi động được cái kia — key, quyền truy cập, bản ký, một người duyệt</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>prerequisite</b> — <em>"The only prerequisite left on your side is the test credentials; without them we can't start the cutover rehearsal on Thursday."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">đi dạo<span class="alt">đi bộ chậm cho giãn người — không phải đi bộ thể dục cho đủ bước, cũng không phải đi cho nhanh tới chỗ nào</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>stroll</b> — <em>"I go for a twenty-minute stroll after lunch; on days when I'm swamped that's the only time my head is quiet."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">tạo xong là không sửa được nữa<span class="alt">ai cũng vậy, không riêng ai</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>immutable</b> — <em>"Keep that config object immutable — if two workers mutate it at runtime we're back to the race condition we fixed last sprint."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">tự thu thập dữ liệu gửi về<span class="alt">log, metric, trace, số lần crash… chương trình tự bắn về để bên mình theo dõi, không ai ngồi thu tay</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>telemetry</b> — <em>"We don't ship any telemetry until the user opts in, and the first week of data already showed the biggest pain point: nobody ever finds the export button."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">giao dịch phân tán / chuỗi bước có hoàn tác<span class="alt">nghiệp vụ dài chạy qua nhiều service, mỗi bước tự commit — bước sau hỏng thì chạy bước bù gỡ lại các bước trước</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>saga</b> — <em>"Checkout is a saga now: if the payment step fails, a compensating step puts the stock back, and every step is idempotent, so a retry never charges anyone twice."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">báo giá<span class="alt">con số bên mình đưa cho khách trước khi làm</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>quote</b> — <em>"Bear with us until Thursday — the supplier hasn't sent their numbers, so I can't put a final quote in front of you yet."</em></span>
+          </details>
+        </li>
+      </ol>
+    </div>
+  </details>
+</section>
+
+<article class="word" data-cat="it">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">1</span>optimistic update
+        <button class="say" data-say="an optimistic update on the like button" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˌɒp.tɪˈmɪs.tɪk ˈʌp.deɪt/ · <em>noun (đếm được)</em></div>
+    </div>
+    <span class="badge it">IT</span>
+  </div>
+
+  <p class="vi-quick hide-me">cập nhật UI ngay, server lỗi thì hoàn lại<span class="alt">bấm là thấy đổi liền, không chờ response — request vẫn chạy nền; fail thì trả màn hình về trạng thái cũ rồi mới báo lỗi</span></p>
+
+  <p class="def"><span class="tag">EN</span>A UI pattern where the screen shows the result of an action straight away, before the server has confirmed it, and puts the old state back if the request fails.
+    <span class="def-vi hide-me">→ Một cách làm UI: màn hình hiện luôn kết quả của hành động ngay lúc bấm, trước khi server xác nhận, và trả lại trạng thái cũ nếu request hỏng.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Chữ hay gặp trong React Query / SWR và trong review frontend: <code>let's make this optimistic</code>. Được cái màn hình nhanh, mất cái là phải tự lo đường lùi — fail thì trả lại trạng thái cũ và báo cho người dùng biết, nếu không họ tưởng đã lưu rồi. Vì vậy chỗ nào liên quan tiền hay dữ liệu không thể sửa lại thì đừng dùng. Đừng lẫn với <code>optimistic locking</code> — cái đó là chuyện hai transaction tranh nhau một row trong database, không phải chuyện màn hình.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">We do an <b>optimistic update</b> on the like button, so the heart fills instantly and a failed request just triggers a quiet <span class="rev">rollback</span>.</span>
+      <span class="vi hide-me">→ Bên mình làm optimistic update cho cái nút like, nên bấm là tim đỏ liền, request mà hỏng thì chỉ lùi lại trạng thái cũ, không ồn ào gì.</span>
+    </li>
+    <li>
+      <span class="en">An <b>optimistic update</b> hides most of the <span class="rev">latency</span> on that endpoint, but please don't put one on the payment step.</span>
+      <span class="vi hide-me">→ Optimistic update che được gần hết độ trễ của cái endpoint đó, nhưng bước trừ tiền thì đừng dùng nhé.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>do / apply an optimistic update</code> · <code>optimistic UI</code> · <code>optimistic rendering</code> · <code>roll back an optimistic update</code> · <code>update optimistically</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v">Đọc <code>optimistic</code> /ˌɒp.tɪˈmɪs.tɪk/ nhấn vần <strong>-mis-</strong>, đừng lẫn với <code>optimised</code>. Là cụm danh từ <strong>đếm được</strong>: <code>an optimistic update</code>, đừng bỏ mạo từ khi chỉ một cái. Trái nghĩa khi nói chuyện là <code>wait for the response</code> / <code>pessimistic update</code>, không phải "negative update".</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">optimistic updates, optimistically, update optimistically, optimistic UI, optimistic rendering, optimism, optimistic locking</span></div>
+  </div>
+</article>
+<article class="word" data-cat="it">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">2</span>data lineage
+        <button class="say" data-say="trace the data lineage" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˈdeɪ.tə ˈlɪn.i.ɪdʒ/ · <em>noun (không đếm được)</em></div>
+    </div>
+    <span class="badge it">IT</span>
+  </div>
+
+  <p class="vi-quick hide-me">nguồn gốc và đường đi của dữ liệu<span class="alt">con số trên báo cáo lấy từ bảng nào, qua job nào biến đổi, rồi mới thành ra nó — số sai thì lần theo đường đó để biết hỏng ở khâu nào</span></p>
+
+  <p class="def"><span class="tag">EN</span>A record of where a piece of data came from and every step that changed it before it reached the place you are reading it.
+    <span class="def-vi hide-me">→ Bản ghi nói một mẩu dữ liệu từ đâu ra và đi qua những bước biến đổi nào, trước khi tới chỗ mình đang đọc nó.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Chữ của dân data, nhưng dev nào bị khách hỏi "con số này ở đâu ra" là cũng phải trả lời được. Khác <code>audit trail</code>: audit trail ghi <strong>ai</strong> đã làm gì (người), lineage ghi <strong>dữ liệu</strong> đã đi qua đâu (đường ống). Mấy tool như dbt, Airflow, OpenLineage dựng sẵn cái sơ đồ này; chưa có tool thì một sơ đồ vẽ tay trong wiki đã đỡ được rất nhiều buổi truy số.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">The dashboard was a day behind, and the <b>data lineage</b> showed the nightly <span class="rev">ingest</span> job had been skipping one partition since Friday.</span>
+      <span class="vi hide-me">→ Dashboard chậm một ngày, lần theo đường đi của dữ liệu thì thấy job ingest chạy đêm bỏ sót một partition từ thứ Sáu.</span>
+    </li>
+    <li>
+      <span class="en">Without <b>data lineage</b> you spend two days hunting a <span class="rev">discrepancy</span> that one diagram would have explained in ten minutes.</span>
+      <span class="vi hide-me">→ Không có lineage thì mất hai ngày đi truy một chỗ vênh giữa hai con số, mà có cái sơ đồ thì mười phút là xong.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>trace / track data lineage</code> · <code>end-to-end lineage</code> · <code>lineage graph</code> · <code>column-level lineage</code> · <code>lineage metadata</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v"><code>lineage</code> đọc /ˈlɪn.i.ɪdʒ/ — "LIN-i-ịt", ba âm tiết, <strong>không</strong> đọc theo chữ <code>line</code> thành "lai-nịt". Không đếm được: đừng nói "a data lineage"; muốn chỉ một cái cụ thể thì nói <code>the lineage graph</code>. Và lineage không phải <code>audit trail</code>.</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">lineage, lineages, data lineage graph, column-level lineage, lineage tracking, lineage metadata</span></div>
+  </div>
+</article>
+<article class="word" data-cat="biz">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">3</span>liability
+        <button class="say" data-say="cap our liability for data loss" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˌlaɪ.əˈbɪl.ə.ti/ · <em>noun (đếm được và không đếm được)</em></div>
+    </div>
+    <span class="badge biz">Giao tiếp</span>
+  </div>
+
+  <p class="vi-quick hide-me">trách nhiệm pháp lý / nợ phải trả<span class="alt">hỏng việc, mất dữ liệu, trễ hạn thì bên nào phải đền và đền tối đa bao nhiêu — hợp đồng hay chốt sẵn một mức trần; trong sổ sách thì là khoản mình đang nợ</span></p>
+
+  <p class="def"><span class="tag">EN</span>Legal responsibility for a loss or damage, and the money a party can be made to pay for it.
+    <span class="def-vi hide-me">→ Trách nhiệm trước pháp luật về một thiệt hại, và khoản tiền mà một bên có thể bị buộc phải trả cho thiệt hại đó.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Chữ trang trọng, nằm trong hợp đồng và email với pháp chế; nói miệng với đồng nghiệp thì vẫn là <code>on the hook</code>. Chỗ hay phải thương lượng nhất là <code>liability cap</code> — mức trần, thường chốt bằng giá trị hợp đồng hoặc phí 12 tháng. Số nhiều <code>liabilities</code> gần như luôn là nghĩa kế toán (nợ phải trả trên bảng cân đối), đừng lẫn hai nghĩa trong cùng một câu.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">(email khách) Our legal team <span class="rev">redlined</span> the <b>liability</b> clause — we can't accept unlimited <b>liability</b> for data loss, but we're happy to cap it at the contract value.</span>
+      <span class="vi hide-me">→ Bên pháp chế của em có đánh dấu chỗ sửa ở điều khoản trách nhiệm ạ — bên em không nhận trách nhiệm vô hạn cho việc mất dữ liệu, nhưng chốt trần bằng giá trị hợp đồng thì bên em sẵn sàng.</span>
+    </li>
+    <li>
+      <span class="en">Nobody here will <span class="rev">sign off</span> on a <b>liability</b> cap of ten times the fee, so let's take that number back to them on Monday.</span>
+      <span class="vi hide-me">→ Ở đây chẳng ai duyệt cái mức trần trách nhiệm gấp mười lần phí đâu, nên thứ Hai mình mang con số đó trả lại cho họ.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>liability cap</code> · <code>cap / limit liability</code> · <code>unlimited liability</code> · <code>accept liability</code> · <code>liability for sth</code> · <code>limitation of liability clause</code> · <code>liability insurance</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v">Nhấn vần <strong>-bil-</strong>: /ˌlaɪ.əˈbɪl.ə.ti/, không nhấn vần đầu. Đi với <code>for</code>, không phải "of": <code>liability for data loss</code>. Tính từ là <code>liable</code>: <code>we are liable for</code>, đừng viết "we are liability for".</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">liabilities, liable, be liable for, liability cap, limitation of liability, product liability, liability insurance</span></div>
+  </div>
+</article>
+<article class="word" data-cat="biz">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">4</span>escrow
+        <button class="say" data-say="the first payment is in escrow" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˈes.krəʊ/ · <em>noun (không đếm được)</em></div>
+    </div>
+    <span class="badge biz">Giao tiếp</span>
+  </div>
+
+  <p class="vi-quick hide-me">ký quỹ, tiền do bên thứ ba giữ<span class="alt">khách chuyển tiền cho một bên trung gian giữ, xong việc đúng cam kết thì bên đó mới nhả tiền cho mình — chưa xong thì không ai rút được</span></p>
+
+  <p class="def"><span class="tag">EN</span>Money held by a neutral third party and released only after both sides have done what the contract says.
+    <span class="def-vi hide-me">→ Khoản tiền do một bên thứ ba trung lập giữ, chỉ được nhả ra sau khi cả hai bên đã làm đúng những gì hợp đồng ghi.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Gặp nhiều nhất trên Upwork / Fiverr, trong hợp đồng mua bán nhà, và trong <code>source code escrow</code> — gửi code cho bên thứ ba giữ, bên mình đóng cửa thì khách được lấy. Khác <code>retainer</code>: retainer là khoản khách trả định kỳ cho mình, còn escrow là tiền bị khoá lại tới lúc giao hàng. Nói escrow là nói "không bên nào phải tin bên nào", nên nó là nhượng bộ dễ đưa ra khi hai bên chưa làm việc với nhau lần nào.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">(email khách) We're happy to start once the first <span class="rev">milestone</span> amount is in <b>escrow</b> — that way neither side is carrying the risk alone.</span>
+      <span class="vi hide-me">→ Khi nào khoản của mốc đầu tiên vào ký quỹ thì bên em bắt tay vào làm luôn ạ — như vậy rủi ro không dồn hết về một bên.</span>
+    </li>
+    <li>
+      <span class="en">They pay <span class="rev">in arrears</span> for small jobs, but anything over twenty thousand goes through <b>escrow</b>.</span>
+      <span class="vi hide-me">→ Việc nhỏ thì họ trả sau, nhưng cái nào trên hai mươi nghìn là phải qua ký quỹ.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>in escrow</code> · <code>hold / place funds in escrow</code> · <code>escrow account</code> · <code>release the escrow</code> · <code>escrow agent</code> · <code>source code escrow</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v">Nhấn vần đầu /ˈes.krəʊ/ — "ÉT-crâu", không đọc "e-SCRÂU". Không đếm được và hay đi với <code>in</code>: <code>the money is in escrow</code>, đừng nói "an escrow". Không phải <code>deposit</code>: deposit là tiền cọc đã vào tay bên bán, còn escrow thì chưa bên nào lấy được.</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">escrows, escrowed, escrowing, escrow account, escrow agent, in escrow, source code escrow</span></div>
+  </div>
+</article>
+<article class="word" data-cat="life">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">5</span>brunch
+        <button class="say" data-say="let's go for brunch on Sunday" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/brʌntʃ/ · <em>noun (không đếm được)</em></div>
+    </div>
+    <span class="badge life">Đời sống</span>
+  </div>
+
+  <p class="vi-quick hide-me">bữa sáng muộn kiêm bữa trưa<span class="alt">dậy muộn nên ăn luôn một bữa thay cả sáng cả trưa, tầm mười giờ tới trưa, thường là cuối tuần với bạn bè</span></p>
+
+  <p class="def"><span class="tag">EN</span>A meal eaten late in the morning that takes the place of both breakfast and lunch, usually at the weekend.
+    <span class="def-vi hide-me">→ Bữa ăn vào lúc gần trưa, ăn thay cho cả bữa sáng lẫn bữa trưa, thường là vào cuối tuần.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Ghép từ <code>breakfast</code> + <code>lunch</code>. Nghe nhẹ và vui, có ý rủ nhau ngồi lâu — khác hẳn "ăn sáng muộn" một mình trước khi vào việc, cái đó chỉ là <code>a late breakfast</code>. Câu rủ quen nhất: <code>do you want to grab brunch on Sunday?</code> Ở Mỹ/Anh brunch cuối tuần là một kiểu hẹn gặp bạn bè, không chỉ là bữa ăn.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">We <span class="rev">slept in</span> on Sunday and went for <b>brunch</b> at eleven instead of cooking.</span>
+      <span class="vi hide-me">→ Chủ nhật bọn mình ngủ nướng, mười một giờ đi ăn brunch thay vì nấu.</span>
+    </li>
+    <li>
+      <span class="en">Let's do <b>brunch</b> at the weekend and <span class="rev">catch up</span> properly — the standup version doesn't count.</span>
+      <span class="vi hide-me">→ Cuối tuần đi ăn brunch rồi hàn huyên cho tử tế đi — kể chuyện trong standup thì không tính.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>go for brunch</code> · <code>do brunch</code> · <code>grab brunch</code> · <code>Sunday brunch</code> · <code>brunch spot</code> · <code>bottomless brunch</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v">Nguyên âm là /ʌ/ như trong <code>lunch</code> — "brănch", không đọc "brun" dài. Không đếm được: <code>have brunch</code>, <code>go for brunch</code> — đừng nói "a brunch" hay "eat a brunch". Và brunch chỉ dành cho khoảng sáng muộn; bữa gộp trưa với tối thì là <code>early dinner</code>.</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">brunches, brunching, Sunday brunch, bottomless brunch, brunch spot, brunch place</span></div>
+  </div>
+</article>
+
+<section class="block">
+  <h2>Mẩu đọc</h2>
+  <p class="sub">Tin nhắn gửi đồng nghiệp sau buổi gọi với khách</p>
+  <div class="passage">Two things from the client call before I forget. Their lawyer sent the contract back with the <b>liability</b> clause <span class="rev">redlined</span> again, and finance now wants the first payment held in <b>escrow</b> until we <span class="rev">hand over</span> the import tool. On our side that tool is nearly there: I put an <b>optimistic update</b> on the upload screen so it stops looking frozen, and I finally wrote down the <b>data lineage</b> for the revenue report, because nobody could say where those numbers came from. If all of that is out the door by Friday, <b>brunch</b> on me on Sunday.</div>
+  <details>
+    <summary>Bản dịch</summary>
+    <p class="hide-me">Hai việc từ buổi gọi với khách, nói luôn không lại quên. Luật sư bên họ gửi hợp đồng về, lại đánh dấu chỗ sửa ở điều khoản trách nhiệm, còn bên tài chính thì giờ muốn khoản thanh toán đầu tiên để trong ký quỹ tới lúc mình giao bàn cái tool import. Phía mình thì tool đó gần xong: mình gắn optimistic update cho màn hình upload để nó khỏi trông như treo, và cuối cùng cũng ghi lại được đường đi của dữ liệu cho cái báo cáo doanh thu, vì chẳng ai nói được mấy con số đó ở đâu ra. Xong hết mấy việc đó trước thứ Sáu thì Chủ nhật đi ăn brunch, mình mời.</p>
+  </details>
+</section>
+
+<section class="block">
+  <h2>Bài tập</h2>
+  <p class="sub">5 câu về từ vựng của buổi. Làm xong rồi mới mở đáp án.</p>
+  <ol class="ex">
+    <li>Điền từ: "Their lawyer won't accept unlimited ______ for data loss, so we offered to cap it at the contract value."</li>
+    <li>Sửa lỗi: "The money sits in a escrow until we handover the import tool."</li>
+    <li>Dịch Việt-Anh: "Bấm là thấy đổi liền, server lỗi thì màn hình tự trả về như cũ." (dùng <code>optimistic update</code>)</li>
+    <li>Chọn collocation: "Số trên báo cáo sai, bọn mình phải ______ the data lineage để biết hỏng ở khâu nào." — (a) trace (b) translate (c) deploy</li>
+    <li>Chọn từ đúng: "Chủ nhật dậy muộn, ăn một bữa thay cả sáng cả trưa — We ______ at eleven." — (a) had a brunch (b) had brunch (c) ate brunches</li>
+  </ol>
+  <details>
+    <summary>Đáp án</summary>
+    <ol>
+      <li><b>liability</b> — <code>unlimited liability for data loss</code>. Giới từ là <code>for</code>, và ở nghĩa này không chia số nhiều: "unlimited liabilities" là nói sang chuyện sổ sách.</li>
+      <li><b>"The money sits in escrow until we hand over the import tool."</b> — hai lỗi: <code>escrow</code> không đếm được nên không có <code>a</code>, cụm chuẩn là <code>in escrow</code>; và động từ là <code>hand over</code> (hai chữ), <code>handover</code> một chữ là danh từ.</li>
+      <li><b>"We do an optimistic update, so the screen changes right away and rolls back if the request fails."</b> — <code>optimistic update</code> là cụm danh từ đếm được nên phải có <code>an</code>; động từ đi kèm là <code>do</code> / <code>apply</code>, và <code>roll back</code> cho chỗ hoàn lại.</li>
+      <li><b>(a) trace</b> — <code>trace the data lineage</code> (hoặc <code>track</code>) là cụm chuẩn. <code>translate</code> là dịch, <code>deploy</code> là đưa code lên — không ai nói "deploy the lineage".</li>
+      <li><b>(b) had brunch</b> — <code>brunch</code> không đếm được: <code>have brunch</code>, <code>go for brunch</code>, <code>grab brunch</code>. "a brunch" và "brunches" đều sai trong câu này.</li>
+    </ol>
+  </details>
+</section>
+
+<footer>
+  Bản Markdown: <a href="2026-12-02.md">2026-12-02.md</a> ·
+  Toàn bộ từ đã học: <a href="../../VOCAB_INDEX.md">VOCAB_INDEX.md</a> ·
+  Lịch ôn: <a href="../../REVIEW_QUEUE.md">REVIEW_QUEUE.md</a>
+  <br>Cuối tuần gõ <code>/kiem-tra</code> để kiểm tra lại 15 từ của tuần 2026-W49.
+</footer>
+
+</div>
+<script src="../../assets/lesson.js"></script>
+</body>
+</html>

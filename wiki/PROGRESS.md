@@ -1,15 +1,15 @@
 # PROGRESS — Tiến độ học
 
-**Cập nhật:** 2026-12-01 (buổi #71 — xoá bài 26/11, 27/11, 28/11 ngày 30/11)
+**Cập nhật:** 2026-12-02 (buổi #72 — bài soạn trước một ngày, routine sáng 01/12)
 
 | Chỉ số               | Giá trị                                                                                 |
 | -------------------- | --------------------------------------------------------------------------------------- |
-| Tổng số từ đã học    | 355 · **đã biết sẵn** 25 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify — bảng cuối VOCAB_INDEX, không dạy lại) |
-| Phân bố              | IT 142 · Business 142 · Life 71                                                           |
-| Số buổi học          | 71                                                                                      |
-| Streak hiện tại      | 2 buổi (2026-11-30 → 2026-12-01 — 3 bài 26/11, 27/11, 28/11 đã xoá nên chuỗi từ 25/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
+| Tổng số từ đã học    | 360 · **đã biết sẵn** 25 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify — bảng cuối VOCAB_INDEX, không dạy lại) |
+| Phân bố              | IT 144 · Business 144 · Life 72                                                           |
+| Số buổi học          | 72                                                                                      |
+| Streak hiện tại      | 3 buổi (2026-11-30 → 2026-12-02 — 3 bài 26/11, 27/11, 28/11 đã xoá nên chuỗi từ 25/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
 | Streak dài nhất      | 26 buổi (2026-08-13 → 2026-09-11)                                                                                 |
-| Buổi gần nhất        | 2026-12-01 (Thứ Ba) — buổi #71 |
+| Buổi gần nhất        | 2026-12-02 (Thứ Tư) — buổi #72 |
 | Số quiz đã làm       | 0                                                                                       |
 | Điểm quiz trung bình | —                                                                                       |
 | Level                | B1+ reading / A2-B1 active (tự đánh giá — **chưa chốt**, chờ bài xếp loại ở lesson đầu) |
@@ -89,6 +89,7 @@
 | 2026-11-25 | 2026-W48 | #69 | hysteresis · jank · agenda · nice-to-have · muggy |
 | 2026-11-30 | 2026-W49 | #70 | bisect · straggler · reimburse · vet · hit the sack |
 | 2026-12-01 | 2026-W49 | #71 | coupling · compaction · counteroffer · impasse · spoiler |
+| 2026-12-02 | 2026-W49 | #72 | optimistic update · data lineage · liability · escrow · brunch |
 
 ## Kết quả quiz tuần
 
@@ -143,6 +144,8 @@ sắp phai. Luật đầy đủ: R9 trong [AGENTS.md](../AGENTS.md).
 ## Đang yếu
 
 _(chưa có dữ liệu về từ yếu — cần ít nhất 1 lượt ôn hoặc 1 bài quiz)_
+
+⚠️ **Cập nhật 2026-12-02:** vốn từ lên **360 từ**, nợ ôn tập **355/360 từ quá hạn**, vẫn toàn bộ ở bậc 1. Buổi #72 do routine 7h sáng 01/12 soạn trước một ngày. Khối ôn nhanh 25 từ: phần A hỏi lại 5 từ của buổi 01/12 (coupling · compaction · counteroffer · impasse · spoiler), phần B bốc bằng `sh tools/boc.sh` trúng ingest · heartbeat · runbook · ramp up · quarantine · binge-watch · splurge · waive · concession · dry run · sticking point · put a pin in it · bottleneck · mitigate · prerequisite · stroll · immutable · telemetry · saga · quote — cả 20 từ đều có ngày gặp cuối là 27/10, tức là vòng quay vốn từ đã về tới lô cũ nhất. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc, `soat-nghia.sh` in `KHOP-HET`. Khối này vẫn là hỏi-tự-trả-lời trên trang nên **không có từ nào lên bậc**. Hard gate R1 loại bốn ứng viên trong buổi này: `read replica` (đã dạy 29/10), `sunk cost` (đụng `cost` trong họ từ của `overrun`/`upfront`), `purchase order` (đụng `change order` trong họ từ của `change request`) và `write amplification` (đụng `write-ahead log`) — thay bằng `data lineage`, `liability`, `escrow`. Tuần 2026-W49 đã có 15 từ (30/11 → 02/12) và vẫn **chưa có điểm quiz** nào. Muốn có điểm thật thì gõ tay `/kiem-tra`, muốn nợ giảm thật thì gõ `/on-tap` (lô cũ nhất 14/08 → 16/08).
 
 ⚠️ **Cập nhật 2026-11-30 (xoá bài):** **3 bài 26/11, 27/11, 28/11 đã xoá hẳn** theo yêu cầu người học: gỡ file bài, gỡ 15 từ skeleton screen · N+1 query · velocity · definition of done · jam-packed · lockfile · fixture · point of contact · shortlist · doggy bag · flapping · teardown · lump sum · second-guess · staycation khỏi `VOCAB_INDEX.md` và `REVIEW_QUEUE.md` (sau này được phép dạy lại), đánh số lại VOCAB_INDEX. Bài 30/11 lùi thành **buổi #70** — phần A ôn nhanh đổi sang 5 từ của buổi 25/11, phần B bốc lại bằng `sh tools/boc.sh 2026-11-30`; câu ví dụ thứ hai của `reimburse` mượn `leeway` thay `point of contact`, câu ví dụ đầu của `vet` mượn `quote` thay `shortlist`. Bài 01/12 lùi thành **buổi #71** — phần A chép lại câu ví dụ mới của `vet`, phần B bốc lại bằng `sh tools/boc.sh 2026-12-01` (không trùng phần B mới của 30/11). Bảng ôn tuần `recap/2026-W48` còn **10 từ** (23/11 + 25/11); bảng ôn tháng/quý/nửa năm/năm sinh lại bằng `build-index.sh`. Vốn từ còn **355 từ** (IT 142 · Business 142 · Life 71), nợ ôn tập **350/355 từ quá hạn**, vẫn toàn bộ ở bậc 1. Streak còn **2 buổi** (30/11 → 01/12). Các ghi chú phía dưới nhắc tới buổi #72–#74 là số cũ trước khi xoá. `soat-nghia.sh` in `KHOP-HET` cho cả hai bài.
 
