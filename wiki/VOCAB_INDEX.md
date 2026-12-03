@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 365 từ đã học** · IT 146 · Business 146 · Life 73 · ad-hoc 0
+**Tổng: 370 từ đã học** · IT 148 · Business 148 · Life 74 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 25 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-03 (buổi #73 — checkpoint · fixture · confidentiality · pick up the slack · jet lag)
+**Cập nhật:** 2026-12-04 (buổi #74 — bloat · spill · point of contact · sunk cost · layover)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -384,6 +384,11 @@
 | 363 | confidentiality | confidential, confidentially, in confidence, confidentiality agreement, confidentiality clause, non-disclosure agreement (NDA) | noun (không đếm được) | Business | tính bảo mật, nghĩa vụ giữ kín thông tin | 2026-12-03 | lesson |
 | 364 | pick up the slack | picks up the slack, picked up the slack, picking up the slack, slack, slacker, slack off, cut sb some slack | idiom (cụm động từ) | Business | gánh phần việc người khác bỏ lại | 2026-12-03 | lesson |
 | 365 | jet lag | jet-lagged, jetlag, jet-lag, time difference, body clock | noun (không đếm được) | Life | mệt vì lệch múi giờ | 2026-12-03 | lesson |
+| 366 | bloat | bloats, bloated, bloating, bloat up, bloatware, code bloat | noun (không đếm được; cũng là verb) | IT | phình to vì thứ không ai dùng | 2026-12-04 | lesson |
+| 367 | spill | spills, spilled, spilt, spilling, spillover, spill over, a spill | verb (cũng là noun) | IT | hết RAM thì ghi tạm xuống disk | 2026-12-04 | lesson |
+| 368 | point of contact | points of contact, POC, single point of contact, contact, contact person | noun (đếm được) | Business | đầu mối liên hệ | 2026-12-04 | lesson |
+| 369 | sunk cost | sunk costs, sunk cost fallacy, sink, sank, sunk, sunken | noun (đếm được) | Business | chi phí chìm | 2026-12-04 | lesson |
+| 370 | layover | layovers, lay over, laid over, stopover, connecting flight | noun (đếm được) | Life | chặng chờ nối chuyến | 2026-12-04 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

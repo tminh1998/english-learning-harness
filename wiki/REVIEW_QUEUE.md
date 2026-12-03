@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-03: 360 từ** — toàn bộ vốn từ trừ lô của bài 03/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-04: 365 từ** — toàn bộ vốn từ trừ lô của bài 04/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -78,6 +78,7 @@
 - hạn 2026-12-01 — bisect · straggler · reimburse · vet · hit the sack
 - hạn 2026-12-02 — coupling · compaction · counteroffer · impasse · spoiler
 - hạn 2026-12-03 — optimistic update · data lineage · liability · escrow · brunch
+- hạn 2026-12-04 — checkpoint · fixture · confidentiality · pick up the slack · jet lag
 
 _Ghi chú 2026-12-03 (buổi #73; routine 7h sáng 02/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 02/12 (optimistic update · data lineage · liability · escrow · brunch), phần B bốc bằng `sh tools/boc.sh` trúng outbox · chores · pitch · downstream · lead time · rubber-stamp · action item · accommodate · firm up · play it by ear · breaking change · feature flag · saturation · window shopping · technical debt · skew · chip in · bulkhead · audit trail · settle in — **không trùng một từ nào** với phần B của 01/12 và 02/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
 
@@ -540,6 +541,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | confidentiality | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |
 | pick up the slack | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |
 | jet lag | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |
+| bloat | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
+| spill | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
+| point of contact | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
+| sunk cost | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
+| layover | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
 
 ## Đã thuộc (bậc 5, đúng)
 

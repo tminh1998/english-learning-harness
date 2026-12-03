@@ -1,15 +1,15 @@
 # PROGRESS — Tiến độ học
 
-**Cập nhật:** 2026-12-03 (buổi #73 — bài soạn trước một ngày, routine sáng 02/12)
+**Cập nhật:** 2026-12-04 (buổi #74 — bài soạn trước một ngày, routine sáng 03/12)
 
 | Chỉ số               | Giá trị                                                                                 |
 | -------------------- | --------------------------------------------------------------------------------------- |
-| Tổng số từ đã học    | 365 · **đã biết sẵn** 25 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify — bảng cuối VOCAB_INDEX, không dạy lại) |
-| Phân bố              | IT 146 · Business 146 · Life 73                                                           |
-| Số buổi học          | 73                                                                                      |
-| Streak hiện tại      | 4 buổi (2026-11-30 → 2026-12-03 — 3 bài 26/11, 27/11, 28/11 đã xoá nên chuỗi từ 25/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
+| Tổng số từ đã học    | 370 · **đã biết sẵn** 25 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify — bảng cuối VOCAB_INDEX, không dạy lại) |
+| Phân bố              | IT 148 · Business 148 · Life 74                                                           |
+| Số buổi học          | 74                                                                                      |
+| Streak hiện tại      | 5 buổi (2026-11-30 → 2026-12-04 — 3 bài 26/11, 27/11, 28/11 đã xoá nên chuỗi từ 25/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
 | Streak dài nhất      | 26 buổi (2026-08-13 → 2026-09-11)                                                                                 |
-| Buổi gần nhất        | 2026-12-03 (Thứ Năm) — buổi #73 |
+| Buổi gần nhất        | 2026-12-04 (Thứ Sáu) — buổi #74 |
 | Số quiz đã làm       | 0                                                                                       |
 | Điểm quiz trung bình | —                                                                                       |
 | Level                | B1+ reading / A2-B1 active (tự đánh giá — **chưa chốt**, chờ bài xếp loại ở lesson đầu) |
@@ -91,6 +91,7 @@
 | 2026-12-01 | 2026-W49 | #71 | coupling · compaction · counteroffer · impasse · spoiler |
 | 2026-12-02 | 2026-W49 | #72 | optimistic update · data lineage · liability · escrow · brunch |
 | 2026-12-03 | 2026-W49 | #73 | checkpoint · fixture · confidentiality · pick up the slack · jet lag |
+| 2026-12-04 | 2026-W49 | #74 | bloat · spill · point of contact · sunk cost · layover |
 
 ## Kết quả quiz tuần
 
