@@ -38,9 +38,9 @@
       <div class="wp-head"><span class="wp-tag a">A</span>5 từ của buổi trước — 2026-12-03</div>
       <ol class="ex qa-list">
         <li class="qa">
-          <span class="q">điểm lưu trạng thái, hỏng thì chạy lại từ đó<span class="alt">job chạy dài hay database ghi lại "tới đây rồi" theo chu kỳ — chết giữa đường thì bật lại từ mốc gần nhất, không làm lại từ đầu</span></span>
+          <span class="q">tạm ngưng hoạt động<span class="alt">chặn việc mới, chờ việc đang dở xong, rồi giữ hệ thống đứng yên mà không tắt — xong chuyện thì cho chạy tiếp, hay làm ngay trước khi backup</span></span>
           <details class="ans"><summary>đáp án</summary>
-            <span class="a hide-me"><b>checkpoint</b> — <em>"The job died at 3 a.m., but it only replayed the write-ahead log written after the last checkpoint, so recovery took four minutes."</em></span>
+            <span class="a hide-me"><b>quiesce</b> — <em>"We quiesce the database for about ten seconds before each snapshot, so no transaction is caught half-written."</em></span>
           </details>
         </li>
         <li class="qa">

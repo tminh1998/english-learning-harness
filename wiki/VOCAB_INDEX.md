@@ -14,7 +14,7 @@
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
 **Tổng: 370 từ đã học** · IT 148 · Business 148 · Life 74 · ad-hoc 0
-**Đã biết sẵn (không dạy):** 25 từ — xem bảng cuối file
+**Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
 **Cập nhật:** 2026-12-04 (buổi #74 — bloat · spill · point of contact · sunk cost · layover)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
@@ -379,7 +379,7 @@
 | 358 | liability | liabilities, liable, be liable for, liability cap, limitation of liability, product liability, liability insurance | noun (đếm được và không đếm được) | Business | trách nhiệm pháp lý / nợ phải trả | 2026-12-02 | lesson |
 | 359 | escrow | escrows, escrowed, escrowing, escrow account, escrow agent, in escrow, source code escrow | noun (không đếm được) | Business | ký quỹ, tiền do bên thứ ba giữ | 2026-12-02 | lesson |
 | 360 | brunch | brunches, brunching, Sunday brunch, bottomless brunch, brunch spot, brunch place | noun (không đếm được) | Life | bữa sáng muộn kiêm bữa trưa | 2026-12-02 | lesson |
-| 361 | checkpoint | checkpoints, checkpointed, checkpointing, checkpoint interval, checkpoint file, to checkpoint | noun (đếm được; cũng là verb) | IT | điểm lưu trạng thái, hỏng thì chạy lại từ đó | 2026-12-03 | lesson |
+| 361 | quiesce | quiesces, quiesced, quiescing, quiescent, quiescence, quiesce mode, unquiesce | verb (ngoại động từ) | IT | tạm ngưng hoạt động | 2026-12-03 | lesson |
 | 362 | fixture | fixtures, test fixture, fixture data, fixture file, fixtured, fix | noun (đếm được) | IT | dữ liệu mẫu chuẩn bị trước cho test | 2026-12-03 | lesson |
 | 363 | confidentiality | confidential, confidentially, in confidence, confidentiality agreement, confidentiality clause, non-disclosure agreement (NDA) | noun (không đếm được) | Business | tính bảo mật, nghĩa vụ giữ kín thông tin | 2026-12-03 | lesson |
 | 364 | pick up the slack | picks up the slack, picked up the slack, picking up the slack, slack, slacker, slack off, cut sb some slack | idiom (cụm động từ) | Business | gánh phần việc người khác bỏ lại | 2026-12-03 | lesson |
@@ -427,6 +427,7 @@
 | sandbox | sandboxes, sandboxed, sandboxing, sandbox mode, sandbox environment, sandboxed iframe, sandbox account, sandbox keys | noun (đếm được; cũng là verb) | IT | vùng chạy tách biệt | 2026-10-26 |
 | middleware | middlewares, a middleware layer, the middleware stack, middleware chain, middle tier | noun (thường không đếm được) | IT | lớp chen giữa request và handler | 2026-11-23 |
 | minify | minifies, minified, minifying, minification, minifier, unminified, minify-on-build | verb | IT | rút gọn code cho file nhỏ lại | 2026-11-25 |
+| checkpoint | checkpoints, checkpointed, checkpointing, checkpoint interval, checkpoint file, to checkpoint | noun (đếm được; cũng là verb) | IT | điểm lưu trạng thái, hỏng thì chạy lại từ đó | 2026-12-03 |
 
 <!--
 LUẬT GHI:

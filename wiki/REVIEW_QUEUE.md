@@ -78,7 +78,7 @@
 - hạn 2026-12-01 — bisect · straggler · reimburse · vet · hit the sack
 - hạn 2026-12-02 — coupling · compaction · counteroffer · impasse · spoiler
 - hạn 2026-12-03 — optimistic update · data lineage · liability · escrow · brunch
-- hạn 2026-12-04 — checkpoint · fixture · confidentiality · pick up the slack · jet lag
+- hạn 2026-12-04 — quiesce · fixture · confidentiality · pick up the slack · jet lag
 
 _Ghi chú 2026-12-03 (buổi #73; routine 7h sáng 02/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 02/12 (optimistic update · data lineage · liability · escrow · brunch), phần B bốc bằng `sh tools/boc.sh` trúng outbox · chores · pitch · downstream · lead time · rubber-stamp · action item · accommodate · firm up · play it by ear · breaking change · feature flag · saturation · window shopping · technical debt · skew · chip in · bulkhead · audit trail · settle in — **không trùng một từ nào** với phần B của 01/12 và 02/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
 
@@ -536,7 +536,7 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | liability | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
 | escrow | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
 | brunch | 1 | 2026-12-03 | 0 | 0 | 2026-12-02 |
-| checkpoint | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |
+| quiesce | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |
 | fixture | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |
 | confidentiality | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |
 | pick up the slack | 1 | 2026-12-04 | 0 | 0 | 2026-12-03 |

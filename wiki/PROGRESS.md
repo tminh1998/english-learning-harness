@@ -4,7 +4,7 @@
 
 | Chỉ số               | Giá trị                                                                                 |
 | -------------------- | --------------------------------------------------------------------------------------- |
-| Tổng số từ đã học    | 370 · **đã biết sẵn** 25 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify — bảng cuối VOCAB_INDEX, không dạy lại) |
+| Tổng số từ đã học    | 370 · **đã biết sẵn** 26 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify · checkpoint — bảng cuối VOCAB_INDEX, không dạy lại) |
 | Phân bố              | IT 148 · Business 148 · Life 74                                                           |
 | Số buổi học          | 74                                                                                      |
 | Streak hiện tại      | 5 buổi (2026-11-30 → 2026-12-04 — 3 bài 26/11, 27/11, 28/11 đã xoá nên chuỗi từ 25/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
@@ -90,7 +90,7 @@
 | 2026-11-30 | 2026-W49 | #70 | bisect · straggler · reimburse · vet · hit the sack |
 | 2026-12-01 | 2026-W49 | #71 | coupling · compaction · counteroffer · impasse · spoiler |
 | 2026-12-02 | 2026-W49 | #72 | optimistic update · data lineage · liability · escrow · brunch |
-| 2026-12-03 | 2026-W49 | #73 | checkpoint · fixture · confidentiality · pick up the slack · jet lag |
+| 2026-12-03 | 2026-W49 | #73 | quiesce · fixture · confidentiality · pick up the slack · jet lag |
 | 2026-12-04 | 2026-W49 | #74 | bloat · spill · point of contact · sunk cost · layover |
 
 ## Kết quả quiz tuần
@@ -146,6 +146,8 @@ sắp phai. Luật đầy đủ: R9 trong [AGENTS.md](../AGENTS.md).
 ## Đang yếu
 
 _(chưa có dữ liệu về từ yếu — cần ít nhất 1 lượt ôn hoặc 1 bài quiz)_
+
+🔁 **Sửa lại 2026-12-03 (sau khi user xem bài):** user báo đã biết sẵn `checkpoint` — một suất IT của buổi #73. Theo R1.b: từ chuyển xuống bảng **Đã biết sẵn** ở cuối `VOCAB_INDEX.md` (nay 26 từ), thay bằng `quiesce` (`lease` bị loại vì đã nằm trong họ từ của `leader election`). Bài 03/12 viết lại khối từ #1, một câu mẩu đọc, bài tập 1 + đáp án, ghi chú phát âm; ví dụ mượn `snapshot` và `cutover`. Bài 04/12 đổi câu 1 phần A. Tổng số từ giữ nguyên 370.
 
 ⚠️ **Cập nhật 2026-12-03:** vốn từ lên **365 từ**, nợ ôn tập **360/365 từ quá hạn**, vẫn toàn bộ ở bậc 1. Buổi #73 do routine 7h sáng 02/12 soạn trước một ngày. Khối ôn nhanh 25 từ: phần A hỏi lại 5 từ của buổi 02/12 (optimistic update · data lineage · liability · escrow · brunch), phần B bốc bằng `sh tools/boc.sh` trúng outbox · chores · pitch · downstream · lead time · rubber-stamp · action item · accommodate · firm up · play it by ear · breaking change · feature flag · saturation · window shopping · technical debt · skew · chip in · bulkhead · audit trail · settle in — vòng quay vốn từ đang ở lô gặp cuối 27/10 → 28/10, nên không trùng từ nào với phần B của hai buổi trước. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc, `soat-nghia.sh` in `KHOP-HET`. Khối này vẫn là hỏi-tự-trả-lời trên trang nên **không có từ nào lên bậc**. Hard gate R1 loại năm ứng viên trong buổi này: `tail latency` (đụng `latency`, đã dạy 05/09), `grace period` (đụng `gracefully` trong họ từ của `graceful degradation`), `proof of concept` (đụng `onus of proof` trong họ từ của `onus`), `read the room` (đụng `wiggle room` trong họ từ của `leeway`) và `touchpoint` (đụng `touch base`) — thay bằng `checkpoint`, `confidentiality`, `pick up the slack`. Tuần 2026-W49 đã có 20 từ (30/11 → 03/12) và vẫn **chưa có điểm quiz** nào. Muốn có điểm thật thì gõ tay `/kiem-tra`, muốn nợ giảm thật thì gõ `/on-tap` (lô cũ nhất 14/08 → 16/08).
 
