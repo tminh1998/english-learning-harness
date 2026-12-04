@@ -124,10 +124,15 @@ suất cao trong ngữ cảnh dev/khách hàng**, và ưu tiên dạy **collocat
 ### R5 — Một ngày một bài, không tự sinh thêm
 
 ⭐ **Bài soạn trước một ngày** (chốt 2026-11-02, user yêu cầu): `/hoc` sinh bài của ngày
-`D = ngayhoc` — ngày mai giờ VN; mai là Chủ nhật thì Thứ Hai. Hôm nay user xem trước,
+`D = ngayhoc` — ngày mai giờ VN; mai là Thứ Bảy / Chủ nhật thì Thứ Hai. Hôm nay user xem trước,
 sửa nghĩa nếu cần, tới ngày `D` chỉ việc học. Tên file, tuần ISO, `Ngày học`,
 `next_review` (= `D` + 1), nhật ký buổi học và commit đều theo `D`, không theo ngày
 chạy lệnh. Trong các luật, "bài hôm nay" của Flow A nghĩa là bài ngày `D`.
+
+⛔ **Chỉ học từ mới Thứ Hai → Thứ Sáu; Thứ Bảy, Chủ nhật chỉ ôn** (chốt 2026-12-04, user
+yêu cầu). Không sinh bài cho ngày cuối tuần, routine cũng không sinh bài vào cuối tuần:
+sáng Thứ Sáu soạn luôn bài Thứ Hai. Cuối tuần đọc bảng ôn tuần (Flow D), `/on-tap`,
+`/kiem-tra`. Hai ngày này là ngày nghỉ theo lịch, **không làm đứt streak**.
 
 Ngày `D` đã có file `{lessons}/<tuần của D>/<D>*.md` → **DỪNG, không sinh bài mới.**
 Kể cả khi user gõ lại `/hoc`. Kể cả khi user đưa kèm chủ đề. Kể cả khi bài đó
@@ -439,7 +444,7 @@ Phase 6  Từ sai -> reset interval về bậc 1 trong {reviewQueue}
 Phase 7  daylen "kiem-tra: <tuần> — <điểm>"  (R6)
 ```
 
-### Flow D — Bảng ôn tuần (đọc Chủ nhật, routine soạn sẵn 7h sáng Thứ Bảy)
+### Flow D — Bảng ôn tuần (đọc Thứ Bảy + Chủ nhật, routine soạn sẵn 7h sáng Thứ Bảy)
 
 ```text
 Phase 0  Auto-discovery + xác định tuần ISO cần ôn

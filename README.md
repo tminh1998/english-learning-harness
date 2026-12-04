@@ -1,6 +1,6 @@
 # ENGLISH — Harness học tiếng Anh cho dev
 
-Mỗi ngày 5 từ mới, ghi vào wiki, cuối tuần kiểm tra lại, **không bao giờ trùng từ cũ**.
+Thứ Hai đến Thứ Sáu mỗi ngày 5 từ mới, ghi vào wiki; Thứ Bảy, Chủ nhật chỉ ôn và kiểm tra lại, **không bao giờ trùng từ cũ**.
 
 ## Dùng thế nào
 
@@ -8,7 +8,7 @@ Mở Claude Code tại thư mục này rồi gõ:
 
 | Lệnh | Làm gì |
 |---|---|
-| `/hoc` | Soạn sẵn bài ngày mai — 5 từ mới (2 IT + 2 giao tiếp khách hàng + 1 đời sống), tự mở trang HTML |
+| `/hoc` | Soạn sẵn bài ngày học kế tiếp (T2–T6; Thứ Sáu soạn bài Thứ Hai) — 5 từ mới (2 IT + 2 giao tiếp khách hàng + 1 đời sống), tự mở trang HTML |
 | `/on-tap` | Ôn nhanh các từ tới hạn theo lịch spaced repetition (có chấm điểm) |
 | `/on-tap-tuan` | **Bảng ôn tuần** — mọi từ trong tuần, nghĩa Việt ngay cạnh từ, để đọc lướt |
 | `/tra-tu <từ/câu>` | Gặp từ lạ khi đọc doc, email khách, phim, truyện → tra và lưu lại |
@@ -31,11 +31,11 @@ Không cần gõ gì, không cần bật máy — hai routine chạy trên cloud
 
 | Khi nào | Chạy gì | Kết quả |
 |---|---|---|
-| **7h sáng CN–T6** | `/hoc` | bài của **ngày hôm sau**, đẩy thẳng lên GitHub |
-| **7h sáng T7** | `/on-tap-tuan` | bảng ôn cả tuần cho Chủ nhật (Chủ nhật không học từ mới) |
+| **7h sáng T2–T6** | `/hoc` | bài của **ngày học kế tiếp** (Thứ Sáu soạn bài Thứ Hai), đẩy thẳng lên GitHub |
+| **7h sáng T7** | `/on-tap-tuan` | bảng ôn cả tuần cho T7 + CN (hai ngày này chỉ ôn, không học từ mới) |
 
 Sáng mở [trang đọc](https://tminh1998.github.io/english-learning-harness) là có sẵn bài
-của ngày mai để xem trước và sửa nghĩa, tới hôm sau chỉ việc học. Xem/sửa/tắt lịch tại
+của ngày học kế tiếp để xem trước và sửa nghĩa, tới hôm đó chỉ việc học. Xem/sửa/tắt lịch tại
 [claude.ai/code/routines](https://claude.ai/code/routines).
 
 Hai việc **vẫn phải tự gõ** vì cần bạn trả lời: `/on-tap` và `/kiem-tra`. Máy không

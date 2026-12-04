@@ -45,11 +45,15 @@ _la_git() { g rev-parse --git-dir >/dev/null 2>&1; }
 hnay() { date "+${1:-%Y-%m-%d}"; }
 
 # ngayhoc — ngày của bài CẦN SOẠN: bài luôn được soạn trước một ngày (chốt 2026-11-02)
-# để user xem trước, hôm sau chỉ việc học. = ngày mai giờ VN; mai là Chủ nhật (không
-# học từ mới) thì nhảy sang Thứ Hai. `date -v` là BSD (macOS), `date -d` là GNU (Linux).
+# để user xem trước, hôm sau chỉ việc học. = ngày mai giờ VN; mai là Thứ Bảy / Chủ nhật
+# (chỉ ôn, không học từ mới — chốt 2026-12-04) thì nhảy sang Thứ Hai, tức Thứ Sáu soạn
+# bài Thứ Hai. `date -v` là BSD (macOS), `date -d` là GNU (Linux).
 ngayhoc() {
-  n=1
-  [ "$(date +%u)" = 6 ] && n=2
+  case "$(date +%u)" in
+    5) n=3 ;;
+    6) n=2 ;;
+    *) n=1 ;;
+  esac
   date -v+"$n"d +%Y-%m-%d 2>/dev/null || date -d "+$n day" +%Y-%m-%d
 }
 

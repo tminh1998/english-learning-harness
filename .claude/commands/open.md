@@ -1,5 +1,5 @@
 ---
-description: Mở trang HTML bài học hôm nay trong trình duyệt (không sinh bài mới); /open mai = bài đã soạn sẵn cho ngày mai
+description: Mở trang HTML bài học hôm nay trong trình duyệt (không sinh bài mới); /open mai = bài đã soạn sẵn cho ngày học kế tiếp
 argument-hint: "[mai | ngày YYYY-MM-DD — bỏ trống = hôm nay]"
 ---
 

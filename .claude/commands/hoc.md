@@ -1,5 +1,5 @@
 ---
-description: Soạn sẵn bài của ngày học kế tiếp (ngày mai) — 5 từ (2 IT + 2 giao tiếp + 1 đời sống), sinh trang HTML và mở trong trình duyệt
+description: Soạn sẵn bài của ngày học kế tiếp (T2–T6; Thứ Sáu soạn bài Thứ Hai) — 5 từ (2 IT + 2 giao tiếp + 1 đời sống), sinh trang HTML và mở trong trình duyệt
 argument-hint: "[chủ đề tuỳ chọn, vd: docker, email khách hàng]"
 ---
 
@@ -9,7 +9,7 @@ Chủ đề ưu tiên (có thể rỗng): $ARGUMENTS
 Nếu có chủ đề, vẫn giữ nguyên tỷ lệ 2 IT + 2 business + 1 life và vẫn phải qua hard gate.
 
 ⭐ **Bài soạn trước một ngày** (chốt 2026-11-02): lệnh này sinh bài của **ngày `D` = `ngayhoc`**
-(ngày mai giờ VN; mai là Chủ nhật thì Thứ Hai), để user xem trước, tới ngày đó chỉ việc
+(ngày mai giờ VN; mai là Thứ Bảy / Chủ nhật thì Thứ Hai — cuối tuần chỉ ôn, chốt 2026-12-04), để user xem trước, tới ngày đó chỉ việc
 học. Tên file, tuần ISO, tiêu đề trang, `Ngày học`, `next_review`, nhật ký buổi học và
 commit **đều theo `D`**, không theo ngày chạy lệnh. Chữ "hôm nay / hôm qua" trong file
 này và trong trang bài học tính từ ngày `D`.

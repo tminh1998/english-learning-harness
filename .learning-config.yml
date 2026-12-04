@@ -45,7 +45,7 @@ paths:
   quiz: "./wiki/quiz" # đề + kết quả kiểm tra tuần: quiz/YYYY-Www.md
   recap: "./wiki/recap" # ⭐ bảng ôn tuần: recap/YYYY-Www.md + .html — trang ĐỂ ĐỌC,
   # gom mọi từ trong tuần, nghĩa Việt HIỆN SẴN ngay cột kế bên (khác quiz: quiz giấu
-  # đáp án để chấm điểm). Sinh 7h sáng Thứ Bảy để đọc Chủ nhật, xem Flow D trong AGENTS.md.
+  # đáp án để chấm điểm). Sinh 7h sáng Thứ Bảy để đọc T7 + CN, xem Flow D trong AGENTS.md.
   # Cùng thư mục: bảng ôn THÁNG / QUÝ / NỬA NĂM / NĂM (YYYY-MM · YYYY-Qn · YYYY-Hn ·
   # YYYY .html) — SINH MÁY bởi tools/build-recap.sh mỗi lần build-index, đừng sửa tay.
   memory: "./wiki/memory" # rule đã học VỀ CÁCH HỌC của learner
@@ -79,6 +79,9 @@ placement:
 # ── Luật ra bài hằng ngày ──
 daily:
   wordsPerDay: 5
+  # Học từ mới T2–T6; T7 + CN chỉ ôn (chốt 2026-12-04). Luật thật nằm ở `ngayhoc`
+  # trong tools/openit.sh — đổi ở đây thì sửa cả hàm đó và cron của routine.
+  learningDays: "Mon-Fri"
   # ⛔ MỘT NGÀY MỘT BÀI. Đã có file bài học của hôm nay -> agent KHÔNG được tự
   # sinh bài thứ hai, kể cả khi user gõ lại `/hoc`. Chỉ sinh buổi #2 khi user
   # nói rõ ở LƯỢT SAU rằng muốn học thêm. Xem luật R5 trong AGENTS.md.

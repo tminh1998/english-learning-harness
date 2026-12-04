@@ -4,7 +4,7 @@
 > Nguồn: buổi <liệt kê ngày> — <a> IT · <b> Business · <c> Life
 
 <!--
-  KHUÔN BẢNG ÔN TUẦN (.md). Sinh bởi /on-tap-tuan, mỗi Chủ nhật.
+  KHUÔN BẢNG ÔN TUẦN (.md). Sinh bởi /on-tap-tuan, mỗi sáng Thứ Bảy.
   Nguồn dữ liệu DUY NHẤT: các file {lessons}/<tuần>/*.md của chính tuần đó.
   Không bịa thêm từ, không kéo từ tuần khác vào — đây là bản ôn, không phải bài mới.
   Xoá hết comment hướng dẫn khi ghi file thật.

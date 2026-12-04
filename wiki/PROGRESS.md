@@ -1,15 +1,15 @@
 # PROGRESS — Tiến độ học
 
-**Cập nhật:** 2026-12-05 (buổi #75 — bài soạn trước một ngày, routine sáng 04/12)
+**Cập nhật:** 2026-12-04 (buổi #74 — bài soạn trước một ngày, routine sáng 03/12)
 
 | Chỉ số               | Giá trị                                                                                 |
 | -------------------- | --------------------------------------------------------------------------------------- |
-| Tổng số từ đã học    | 375 · **đã biết sẵn** 26 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify · checkpoint — bảng cuối VOCAB_INDEX, không dạy lại) |
-| Phân bố              | IT 150 · Business 150 · Life 75                                                           |
-| Số buổi học          | 75                                                                                      |
-| Streak hiện tại      | 6 buổi (2026-11-30 → 2026-12-05 — 3 bài 26/11, 27/11, 28/11 đã xoá nên chuỗi từ 25/11 đứt; Chủ nhật là ngày nghỉ theo lịch, không tính đứt) |
+| Tổng số từ đã học    | 370 · **đã biết sẵn** 26 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify · checkpoint — bảng cuối VOCAB_INDEX, không dạy lại) |
+| Phân bố              | IT 148 · Business 148 · Life 74                                                           |
+| Số buổi học          | 74                                                                                      |
+| Streak hiện tại      | 5 buổi (2026-11-30 → 2026-12-04 — 3 bài 26/11, 27/11, 28/11 đã xoá nên chuỗi từ 25/11 đứt; T7 + CN là ngày nghỉ theo lịch từ 2026-12-04, không tính đứt) |
 | Streak dài nhất      | 26 buổi (2026-08-13 → 2026-09-11)                                                                                 |
-| Buổi gần nhất        | 2026-12-05 (Thứ Bảy) — buổi #75 |
+| Buổi gần nhất        | 2026-12-04 (Thứ Sáu) — buổi #74 |
 | Số quiz đã làm       | 0                                                                                       |
 | Điểm quiz trung bình | —                                                                                       |
 | Level                | B1+ reading / A2-B1 active (tự đánh giá — **chưa chốt**, chờ bài xếp loại ở lesson đầu) |
@@ -92,7 +92,6 @@
 | 2026-12-02 | 2026-W49 | #72 | optimistic update · data lineage · liability · escrow · brunch |
 | 2026-12-03 | 2026-W49 | #73 | quiesce · fixture · confidentiality · pick up the slack · jet lag |
 | 2026-12-04 | 2026-W49 | #74 | bloat · spill · point of contact · sunk cost · layover |
-| 2026-12-05 | 2026-W49 | #75 | mock · percentile · out of pocket · indemnity · aisle seat |
 
 ## Kết quả quiz tuần
 
@@ -148,9 +147,9 @@ sắp phai. Luật đầy đủ: R9 trong [AGENTS.md](../AGENTS.md).
 
 _(chưa có dữ liệu về từ yếu — cần ít nhất 1 lượt ôn hoặc 1 bài quiz)_
 
-⚠️ **Cập nhật 2026-12-05 (soạn sẵn sáng 04/12):** vốn từ lên **375 từ** (IT 150 · Business 150 · Life 75), nợ ôn tập **370/375 từ quá hạn**, vẫn toàn bộ ở bậc 1. Buổi #75 do routine 7h sáng Thứ Sáu 04/12 soạn trước một ngày cho Thứ Bảy 05/12, vẫn trong tuần **2026-W49**. Ôn nhanh 25 từ: phần A hỏi lại 5 từ của buổi 04/12 (bloat · spill · point of contact · sunk cost · layover), phần B bốc bằng `sh tools/boc.sh` trúng retrospective · circuit breaker · dogfooding · sanity check · white-label · roadmap · align · granular · checksum · resilient · get the hang of · sort out · backpressure · hotspot · spike · read replica · outstanding · iron out · call out · reconcile — toàn bộ ở mốc "gặp lần cuối" 2026-10-29 → 2026-10-30, không trùng từ nào với phần B của mấy buổi gần đây. Câu hỏi chép nguyên `.vi-quick` của bài gốc qua `tools/nghia.sh`, không từ nào báo `LOI`; `soat-nghia.sh` in **KHOP-HET (125 chỗ khớp)** ngay lần soát đầu. Khối này vẫn là hỏi-tự-trả-lời trên trang nên **không có từ nào lên bậc**. Hard gate R1 loại khá nhiều ứng viên buổi này, phần lớn vì cột họ từ: `rate limit` (đụng `rate-limit` trong họ từ của `throttle`) · `cascading failure` (đụng `single point of failure` và `failover`) · `quota` (đụng `quotation` trong họ từ của `quote`) · `lazy loading` và `code splitting` (đụng `load` trong họ từ của `payload` / `load shedding`, và `split the difference`) · `red flag` (đụng `flag` trong họ từ của `feature flag`) · `handoff` (đụng `handover` — cùng nghĩa "bàn giao") · `rolling restart` (đụng `rolling back`) · `red-eye` (đụng `eye` trong họ từ của `keep an eye on`) · `hit the road` (đụng `roadmap`); `goodwill` bị loại không phải vì trùng chữ mà vì nghĩa gọn sẽ trùng `good faith` → `thiện chí` (quy luật 5 trong sổ dịch của user). Nghĩa gọn viết theo `memory/cach-dich-cua-user.md`: **quy luật 1 + 2** cho `percentile` → `phân vị` và `indemnity` → `cam kết bồi thường` (dùng đúng tên Việt chuẩn, phần giải thích dồn xuống `PHU`; `cam kết bồi thường` không đụng `liability` → `trách nhiệm pháp lý / nợ phải trả`, đúng **quy luật 5**) · **quy luật 1** cho `aisle seat` → `ghế cạnh lối đi` · **quy luật 4 + 3** cho `out of pocket` → `tự bỏ tiền túi ra trả / bận không liên lạc được` (từ hai nghĩa thì ghi cả hai, nghĩa hay gặp hơn đứng trước) · **quy luật 5** cho `mock` → `giả lập một phần hệ thống khi test` (đổi danh từ đầu để không trùng `stub` → `bản giả tạm, chờ bản thật`). Tuần 2026-W49 nay có **30 từ** (30/11 → 05/12) và vẫn **chưa có điểm quiz** nào. Muốn có điểm thật thì gõ tay `/kiem-tra`, muốn nợ giảm thật thì gõ `/on-tap` (lô cũ nhất 14/08 → 16/08).
-
 🔁 **Sửa lại 2026-12-03 (sau khi user xem bài):** user báo đã biết sẵn `checkpoint` — một suất IT của buổi #73. Theo R1.b: từ chuyển xuống bảng **Đã biết sẵn** ở cuối `VOCAB_INDEX.md` (nay 26 từ), thay bằng `quiesce` (`lease` bị loại vì đã nằm trong họ từ của `leader election`). Bài 03/12 viết lại khối từ #1, một câu mẩu đọc, bài tập 1 + đáp án, ghi chú phát âm; ví dụ mượn `snapshot` và `cutover`. Bài 04/12 đổi câu 1 phần A. Tổng số từ giữ nguyên 370.
+
+⚠️ **Cập nhật 2026-12-04 (xoá bài + đổi lịch):** **bài Thứ Bảy 05/12 đã xoá hẳn** theo yêu cầu người học: gỡ file bài, gỡ 5 từ mock · percentile · out of pocket · indemnity · aisle seat khỏi `VOCAB_INDEX.md` và `REVIEW_QUEUE.md` (sau này được phép dạy lại). Đây là bài mới nhất nên không bài nào khác bị ảnh hưởng. Vốn từ về **370 từ**, 74 buổi. **Từ nay chỉ học từ mới Thứ Hai → Thứ Sáu; Thứ Bảy, Chủ nhật chỉ ôn** — sáng Thứ Sáu soạn bài Thứ Hai.
 
 ⚠️ **Cập nhật 2026-12-03:** vốn từ lên **365 từ**, nợ ôn tập **360/365 từ quá hạn**, vẫn toàn bộ ở bậc 1. Buổi #73 do routine 7h sáng 02/12 soạn trước một ngày. Khối ôn nhanh 25 từ: phần A hỏi lại 5 từ của buổi 02/12 (optimistic update · data lineage · liability · escrow · brunch), phần B bốc bằng `sh tools/boc.sh` trúng outbox · chores · pitch · downstream · lead time · rubber-stamp · action item · accommodate · firm up · play it by ear · breaking change · feature flag · saturation · window shopping · technical debt · skew · chip in · bulkhead · audit trail · settle in — vòng quay vốn từ đang ở lô gặp cuối 27/10 → 28/10, nên không trùng từ nào với phần B của hai buổi trước. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc, `soat-nghia.sh` in `KHOP-HET`. Khối này vẫn là hỏi-tự-trả-lời trên trang nên **không có từ nào lên bậc**. Hard gate R1 loại năm ứng viên trong buổi này: `tail latency` (đụng `latency`, đã dạy 05/09), `grace period` (đụng `gracefully` trong họ từ của `graceful degradation`), `proof of concept` (đụng `onus of proof` trong họ từ của `onus`), `read the room` (đụng `wiggle room` trong họ từ của `leeway`) và `touchpoint` (đụng `touch base`) — thay bằng `checkpoint`, `confidentiality`, `pick up the slack`. Tuần 2026-W49 đã có 20 từ (30/11 → 03/12) và vẫn **chưa có điểm quiz** nào. Muốn có điểm thật thì gõ tay `/kiem-tra`, muốn nợ giảm thật thì gõ `/on-tap` (lô cũ nhất 14/08 → 16/08).
 

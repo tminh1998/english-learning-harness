@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-05: 370 từ** — toàn bộ vốn từ trừ lô của bài 05/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-04: 365 từ** — toàn bộ vốn từ trừ lô của bài 04/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -546,11 +546,6 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | point of contact | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
 | sunk cost | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
 | layover | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
-| mock | 1 | 2026-12-06 | 0 | 0 | 2026-12-05 |
-| percentile | 1 | 2026-12-06 | 0 | 0 | 2026-12-05 |
-| out of pocket | 1 | 2026-12-06 | 0 | 0 | 2026-12-05 |
-| indemnity | 1 | 2026-12-06 | 0 | 0 | 2026-12-05 |
-| aisle seat | 1 | 2026-12-06 | 0 | 0 | 2026-12-05 |
 
 ## Đã thuộc (bậc 5, đúng)
 

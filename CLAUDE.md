@@ -8,7 +8,7 @@
 ## Harness này là gì
 
 Không phải project code. Đây là hệ thống học tiếng Anh có lưu vết cho **một dev
-người Việt**: mỗi ngày 5 từ mới (2 IT + 2 giao tiếp khách hàng + 1 đời sống), ghi
+người Việt**: mỗi ngày T2–T6 5 từ mới (2 IT + 2 giao tiếp khách hàng + 1 đời sống), ghi
 vào `wiki/`, cuối tuần kiểm tra lại, không bao giờ ra trùng từ cũ.
 
 Harness frontend VCBF cũ đã được archive ở `.archive-fe-harness/` — **không đọc,
@@ -42,7 +42,7 @@ ENGLISH/                          ← {harness}
     ├── assets/lesson.css + .js   ← giao diện DÙNG CHUNG cho mọi trang bài học
     ├── lessons/YYYY-Www/YYYY-MM-DD.md  + .html   ← bản đọc nhanh + bản trình bày
     ├── quiz/YYYY-Www.md  +  YYYY-Www-key.md     ← đề và đáp án TÁCH FILE (R2)
-    ├── recap/YYYY-Www.md + .html ← bảng ôn tuần (agent soạn sẵn Thứ Bảy, đọc Chủ nhật)
+    ├── recap/YYYY-Www.md + .html ← bảng ôn tuần (agent soạn sẵn Thứ Bảy, đọc T7 + CN)
     ├── recap/YYYY-MM · -Qn · -Hn · YYYY .html ← bảng ôn tháng/quý/nửa năm/năm — SINH MÁY
     ├── memory/MEMORY.md          ← rule đã học về cách học của user
     └── _templates/               ← khuôn lesson.md / lesson.html / quiz / memory
@@ -66,9 +66,13 @@ nhưng vẫn giữ nguyên tỷ lệ 2/2/1 và vẫn phải qua hard gate chốn
 
 ⭐ **Bài soạn trước một ngày** (user chốt 2026-11-02, bài đầu tiên: 2026-11-03). `/hoc`
 không sinh bài hôm nay nữa mà sinh bài của **`D=$(ngayhoc)`**: ngày mai giờ VN, mai là
-Chủ nhật thì Thứ Hai. Hôm nay user xem trước và sửa nghĩa, tới ngày `D` chỉ việc học.
+Thứ Bảy / Chủ nhật thì Thứ Hai. Hôm nay user xem trước và sửa nghĩa, tới ngày `D` chỉ việc học.
 Tên file, tuần ISO, `Ngày học`, `next_review` (= `D` + 1), nhật ký và commit đều theo
 `D`. `sh tools/boc.sh` không tham số tự bốc cho `D`.
+
+⛔ **Chỉ học từ mới Thứ Hai → Thứ Sáu; Thứ Bảy, Chủ nhật chỉ ôn** (user chốt 2026-12-04).
+Không có bài nào mang ngày cuối tuần và không sinh bài vào cuối tuần: sáng Thứ Sáu soạn
+luôn bài Thứ Hai. T7 + CN nghỉ theo lịch, không làm đứt streak. Bài T7 đã học trước đó giữ nguyên.
 
 ⛔ **Harness này KHÔNG dạy ngữ pháp** (bỏ từ 2026-08-26). Không sinh khối "Ngữ pháp
 hôm nay", không khối "Tự viết", không nhãn `.pattern-tag`, không thư mục
@@ -239,11 +243,11 @@ trong repo — sửa luật ở đây không tự đổi prompt của routine, p
 
 | Cron (UTC) | Giờ VN | Chạy | Ghi chú |
 |---|---|---|---|
-| `0 0 * * 0-5` | 7h CN–T6 | `/hoc` | soạn bài **ngày hôm sau** (T2–T7); Chủ nhật **không** học từ mới |
-| `0 0 * * 6` | 7h Thứ Bảy | `/on-tap-tuan` | gom cả tuần thành bảng ôn, để đọc Chủ nhật |
+| `0 0 * * 1-5` | 7h T2–T6 | `/hoc` | soạn bài **ngày học kế tiếp** (T2–T6; Thứ Sáu soạn bài Thứ Hai) |
+| `0 0 * * 6` | 7h Thứ Bảy | `/on-tap-tuan` | gom cả tuần thành bảng ôn, để đọc T7 + CN |
 
-Mỗi sáng đúng một routine chạy, nên hai routine không bao giờ cùng push `index.html`.
-Bảng ôn tuần chạy Thứ Bảy vẫn đủ từ: bài Thứ Bảy đã được soạn từ sáng Thứ Sáu.
+Mỗi sáng nhiều nhất một routine chạy (Chủ nhật không có), nên hai routine không bao giờ
+cùng push `index.html`. Bảng ôn tuần chạy Thứ Bảy vẫn đủ từ: bài cuối tuần là bài Thứ Sáu.
 
 Cả hai chạy khi **không có ai trả lời**, nên prompt của chúng dặn thêm: gặp gate R5
 thì dừng im lặng (đừng hỏi), phần "ôn nhanh đầu giờ" viết thẳng vào file thay vì hỏi
@@ -268,6 +272,10 @@ chữ "câu gợi nhớ", câu hỏi ôn nhanh = NGHIA + PHU, đáp án = VD, v�
 ✅ **2026-11-02 — prompt + lịch CẢ HAI routine ĐÃ sửa** cho luật "soạn trước một ngày": `/hoc`
 chạy `0 0 * * 0-5` và sinh bài của `ngayhoc`; `/on-tap-tuan` chạy `0 0 * * 6`. Lần đầu theo
 lịch mới: `/hoc` sáng **2026-11-03** (sinh bài 04/11; bài 03/11 soạn tay ngày 02/11).
+
+✅ **2026-12-04 — prompt + lịch CẢ HAI routine ĐÃ sửa** cho luật "T2–T6 học, T7 + CN chỉ ôn":
+`/hoc` chạy `0 0 * * 1-5`, Thứ Sáu soạn bài Thứ Hai; `/on-tap-tuan` giữ lịch, chỉ sửa chữ.
+Lần đầu theo lịch mới: `/hoc` sáng **2026-12-07** (sinh bài 08/12).
 
 ⚠️ Prompt routine **không nằm trong repo** — cứ đổi luật ở đây là phải sửa tay bên kia,
 nếu không bài do routine 7h sáng sinh ra sẽ theo luật cũ.
@@ -304,7 +312,7 @@ macOS lẫn Linux, không phụ thuộc `bash`/`node`/`python`. Sửa chúng th�
 sh tools/build-index.sh                                    # phải in DA-DUNG-RECAP rồi DA-DUNG-INDEX
 TZ=Pacific/Midway sh -c '. ./tools/openit.sh; hnay'        # phải ra ngày giờ VN
 sh tools/nghia.sh "purge"                                  # phải in TU / NGHIA / PHU / VD / DICH / DNVI
-sh -c '. ./tools/openit.sh; ngayhoc'                       # phải ra ngày mai giờ VN (Thứ Bảy thì ra Thứ Hai)
+sh -c '. ./tools/openit.sh; ngayhoc'                       # phải ra ngày mai giờ VN (T6, T7, CN thì ra Thứ Hai)
 sh tools/boc.sh -v                                         # 20 dòng, ngày gặp cuối tăng dần
 sh tools/soat-nghia.sh                                     # phải in KHOP-HET (mọi bài từ 04/09 + bảng ôn tuần)
 awk -F'|' '/^\| [0-9]+ \|/{print $3}' wiki/VOCAB_INDEX.md \
