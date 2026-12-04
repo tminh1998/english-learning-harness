@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 370 từ đã học** · IT 148 · Business 148 · Life 74 · ad-hoc 0
+**Tổng: 375 từ đã học** · IT 150 · Business 150 · Life 75 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-04 (buổi #74 — bloat · spill · point of contact · sunk cost · layover)
+**Cập nhật:** 2026-12-05 (buổi #75 — mock · percentile · out of pocket · indemnity · aisle seat)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -389,6 +389,11 @@
 | 368 | point of contact | points of contact, POC, single point of contact, contact, contact person | noun (đếm được) | Business | đầu mối liên hệ | 2026-12-04 | lesson |
 | 369 | sunk cost | sunk costs, sunk cost fallacy, sink, sank, sunk, sunken | noun (đếm được) | Business | chi phí chìm | 2026-12-04 | lesson |
 | 370 | layover | layovers, lay over, laid over, stopover, connecting flight | noun (đếm được) | Life | chặng chờ nối chuyến | 2026-12-04 | lesson |
+| 371 | mock | mocks, mocked, mocking, a mock, mock-up, mock out, mockery, mock server, mock data | verb (cũng là noun) | IT | giả lập một phần hệ thống khi test | 2026-12-05 | lesson |
+| 372 | percentile | percentiles, percentile rank, p50, p95, p99, percent, percentage, per cent, quartile | noun (đếm được) | IT | phân vị | 2026-12-05 | lesson |
+| 373 | out of pocket | out-of-pocket, out-of-pocket expenses, out-of-pocket cost, pay out of pocket, pocket, pocketed, deep pockets | idiom (cụm tính từ) | Business | tự bỏ tiền túi ra trả / bận không liên lạc được | 2026-12-05 | lesson |
+| 374 | indemnity | indemnities, indemnify, indemnified, indemnifying, indemnification, indemnity clause, hold harmless | noun (đếm được và không đếm được) | Business | cam kết bồi thường | 2026-12-05 | lesson |
+| 375 | aisle seat | aisle seats, aisle, aisles, aisle-side, window seat, middle seat, down the aisle | noun (đếm được) | Life | ghế cạnh lối đi | 2026-12-05 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
