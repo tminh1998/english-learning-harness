@@ -6,7 +6,7 @@ created: 2026-09-29
 evidence: 2026-09-29 — user yêu cầu "học hỏi cách dịch của tôi cho các bài sau", tạo lệnh /dich để tự dịch lại từ trong bài
 ---
 
-**Cập nhật:** 2026-11-04 · **Số bản dịch đã ghi:** 27 (24 đổi · 3 giữ — observability đổi ý từ giữ sang đổi)
+**Cập nhật:** 2026-12-04 · **Số bản dịch đã ghi:** 28 (25 đổi · 3 giữ — observability đổi ý từ giữ sang đổi)
 
 **Rule:** Trước khi viết `.vi-quick`, cột `Nghĩa gọn`, và các câu tiếng Việt khác cho
 bài mới, đọc mục **Quy luật rút ra** rồi viết theo đúng các quy luật đó. Nghĩa gọn
@@ -119,6 +119,13 @@ Liên quan: [[dich-tu-nhien]] · [[R7]]
    tính từ khó (`transitive`) thì nói bằng chức năng (`được cài kèm`) chứ đừng dịch gốc
    chữ (`bắc cầu`) — cùng hướng ⚠️ của luật 6 (`đo xa`).
 
+8. **Bỏ vế phủ định, gọi thẳng tên thứ đang nói tới.** Đừng tả bằng "không ai…",
+   "không xin", "không khai" — tìm chữ khẳng định chỉ đúng thứ đó.
+   - `phình to vì thứ không ai dùng` → **`phình to vì phần thừa`** (bloat)
+   - `làm thừa cái khách không xin` → **`Làm thừa cái khách yêu cầu`** (gold-plating)
+   - `… / package cài kèm chứ mình không khai` → **`dependency được cài kèm`** (transitive dependency)
+   _(3 lần, 2026-10-19 → 2026-12-04.)_
+
 **Cách áp dụng khi viết nghĩa gọn:** hỏi trước "người Việt, hay sách tiếng Việt, gọi
 cái này là gì?". Có câu trả lời → ghi đúng từ đó. Một chữ chưa đủ → thêm vế thứ hai
 sau ` / `. Không có từ nào → mới viết một cụm diễn giải ngắn.
@@ -140,7 +147,7 @@ sau ` / `. Không có từ nào → mới viết một cụm diễn giải ngắ
   thói quen gõ, **không** phải luật: bài mới vẫn viết thường, còn bản của user thì
   giữ nguyên đúng chữ user gõ — kể cả khoảng trắng quanh `/` (`quá bận rộn/quá tải`).
 
-- **Bỏ phủ định, đổi khẩu ngữ sang chữ chuẩn của dự án.** `gold-plating`: `làm thừa cái khách không xin` → `Làm thừa cái khách yêu cầu` — thay `không xin` bằng `yêu cầu` (chữ hay dùng trong spec/hợp đồng). Cùng hướng với `give or take` (`xê xích` → `xấp xỉ`) và `splurge` (`vung tay` → `phung phí`): user hay đổi khẩu ngữ sang chữ chuẩn hơn — nhưng `sweet tooth` thì ngược lại (`hảo ngọt` → `thích ăn đồ ngọt`), nên chưa thành luật. Gặp thêm một lần bỏ phủ định thì nâng thành luật.
+- **Bỏ phủ định, đổi khẩu ngữ sang chữ chuẩn của dự án.** `gold-plating`: `làm thừa cái khách không xin` → `Làm thừa cái khách yêu cầu` — thay `không xin` bằng `yêu cầu` (chữ hay dùng trong spec/hợp đồng). Cùng hướng với `give or take` (`xê xích` → `xấp xỉ`) và `splurge` (`vung tay` → `phung phí`): user hay đổi khẩu ngữ sang chữ chuẩn hơn — nhưng `sweet tooth` thì ngược lại (`hảo ngọt` → `thích ăn đồ ngọt`), nên chưa thành luật. (Phần bỏ phủ định đã lên luật 8, 2026-12-04.)
 - **Nghĩa gọn nói theo vai trò, chi tiết kỹ thuật để dòng PHU.** `flame graph`: `hàm nào ngốn CPU` → `tác nhân ngốn cpu` — bỏ đơn vị cụ thể `hàm`, dùng danh từ khái quát `tác nhân`. 1 lần.
 
 ## Nhật ký bản dịch
@@ -179,3 +186,4 @@ Mới nhất ở cuối. `Giữ` = user thấy bản của agent ổn, không đ
 | 2026-10-30 | call out | nói thẳng ra chỗ đó · chỉ đích danh một điểm cho mọi người cùng thấy — khen hay nhắc lỗi đều dùng được | chỉ đích danh | nhắn thẳng trong chat — lấy đúng **cụm đầu dòng PHU** của agent lên dòng đậm (như `sweet tooth`, `nail down`); bỏ cụm khẩu ngữ 5 chữ `nói thẳng ra chỗ đó`, chọn **thành ngữ Việt có sẵn** 3 chữ chỉ đúng hành động (luật 1); giữ nguyên dòng PHU |
 | 2026-10-30 | reconcile | đối chiếu rồi sửa chỗ lệch · so hai bên xem khác nhau ở đâu, rồi kéo cho về khớp — không chỉ là "so sánh", so xong là sửa luôn | tra soát | nhắn thẳng trong chat — bỏ cụm kể hai bước 6 chữ, dùng **thuật ngữ Hán-Việt chuẩn 2 chữ** (ngân hàng / kế toán dùng `tra soát giao dịch`) — luật 1 + 2; hai bước "so → sửa" để ở dòng PHU. Ngược hướng luật 6: từ chỉ quá trình nhưng **đã có tên Việt chuẩn** thì gọi tên, không kể bước |
 | 2026-11-04 | flame graph | biểu đồ chỉ ra hàm nào ngốn CPU · mỗi thanh là một hàm, thanh càng rộng càng ăn nhiều thời gian chạy; xếp tầng lên nhau theo thứ tự gọi nhau | biểu đồ chỉ ra tác nhân ngốn cpu | nhắn thẳng trong chat — giữ khung câu của agent, chỉ đổi `hàm nào` → **`tác nhân`**: nói rộng theo vai trò (cái gây ra việc ngốn CPU) thay vì khoá vào một đơn vị code cụ thể; chi tiết "mỗi thanh là một hàm" vẫn ở `PHU`. User gõ `cpu` thường — giữ nguyên; giữ nguyên dòng PHU |
+| 2026-12-04 | bloat | phình to vì thứ không ai dùng · bundle, bảng, image… cứ lớn dần vì toàn thứ không cần tới — chậm đi, nặng thêm mà chẳng được gì | phình to vì phần thừa | nhắn thẳng trong chat — giữ khung `phình to vì…`, đổi vế phủ định `thứ không ai dùng` thành danh từ khẳng định `phần thừa`, ngắn hơn 2 chữ; giữ nguyên dòng PHU — lần 3 bỏ phủ định → nâng thành quy luật 8 |
