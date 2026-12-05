@@ -1,0 +1,1187 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ôn tuần 2026-W49 — 25 từ</title>
+    <link rel="stylesheet" href="../assets/lesson.css" />
+    <link rel="stylesheet" href="../assets/recap.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <div class="eyebrow">Bảng ôn tuần · 30/11–06/12/2026</div>
+        <h1>Tuần 2026-W49</h1>
+        <div class="mixline">
+          <span class="badge it">10 IT</span>
+          <span class="badge biz">10 Giao tiếp</span>
+          <span class="badge life">5 Đời sống</span>
+          <span class="badge">5 buổi học</span>
+        </div>
+      </header>
+
+      <div class="toolbar">
+        <button id="quiz-mode" aria-pressed="false">🙈 Chế độ ôn tập</button>
+        <button id="theme">🌗 Theo hệ thống</button>
+        <span class="hint"
+          >Bấm 🔊 để nghe · bật chế độ ôn tập để che cột tiếng Việt, bấm vào chỗ mờ
+          để hiện lại</span
+        >
+      </div>
+
+      <!-- ══════ 1. BẢNG TRA NHANH — phần chính ══════ -->
+
+      <h2>Tra nhanh cả tuần</h2>
+      <p class="passage">
+        25 từ của 5 buổi trong tuần, nghĩa Việt nằm ngay cột kế bên. Đọc lướt cả bảng
+        trước, thấy từ nào không nhớ nổi nghĩa thì kéo xuống mục <b>Chi tiết</b> đọc kỹ
+        đúng từ đó.
+      </p>
+
+      <table class="tra-nhanh">
+        <thead>
+          <tr>
+            <th class="c-tu">Từ</th>
+            <th class="c-vi">Nghĩa tiếng Việt</th>
+            <th class="c-cum">Cụm hay đi kèm</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>bisect</b>
+                <button class="say" data-say="bisect">🔊</button></span
+              >
+              <span class="ipa">/baɪˈsekt/ · verb</span>
+            </td>
+            <td class="c-vi hide-me">
+              chia đôi dần để truy ra commit gây lỗi
+              <span class="phu">đánh dấu một bản còn tốt với một bản đã hỏng rồi thử bản ở giữa — mỗi lượt loại được một nửa số commit, nên cả nghìn commit cũng chỉ mất chừng mười lượt</span>
+            </td>
+            <td class="c-cum">
+              <code>git bisect</code><code>bisect the history</code><code>bisect down to one commit</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>straggler</b>
+                <button class="say" data-say="straggler">🔊</button></span
+              >
+              <span class="ipa">/ˈstræɡ.lər/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              task chậm nhất làm cả lô phải chờ
+              <span class="phu">99 phần việc xong rồi mà một phần còn lê, cả job vẫn tính là chưa xong — cách chữa quen nhất là chạy thêm một bản song song rồi lấy bản nào về trước</span>
+            </td>
+            <td class="c-cum">
+              <code>a straggler task</code><code>straggler mitigation</code><code>wait on one straggler</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>coupling</b>
+                <button class="say" data-say="coupling">🔊</button></span
+              >
+              <span class="ipa">/ˈkʌp.lɪŋ/ · noun (không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              độ phụ thuộc lẫn nhau
+              <span class="phu">sửa bên này là buộc phải sửa bên kia — tight coupling là dính chặt, loose coupling là rời nhau, đổi bên trong thoải mái miễn giữ nguyên giao kèo bên ngoài</span>
+            </td>
+            <td class="c-cum">
+              <code>tight coupling</code><code>loosely coupled</code><code>coupling between A and B</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>compaction</b>
+                <button class="say" data-say="compaction">🔊</button></span
+              >
+              <span class="ipa">/kəmˈpæk.ʃən/ · noun (không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              Gộp file dữ liệu rồi bỏ bản ghi cũ
+              <span class="phu">kho kiểu ghi-thêm (LSM, log, Kafka, Cassandra) không sửa tại chỗ mà ghi bản mới đè lên, nên bản cũ dồn lại — job này chạy nền gộp file lại và bỏ hết phần đã bị thay, nhờ vậy nhẹ đĩa và đọc nhanh hơn</span>
+            </td>
+            <td class="c-cum">
+              <code>run / trigger compaction</code><code>log compaction</code><code>compaction falls behind</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>optimistic update</b>
+                <button class="say" data-say="optimistic update">🔊</button></span
+              >
+              <span class="ipa">/ˌɒp.tɪˈmɪs.tɪk ˈʌp.deɪt/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              cập nhật UI ngay, server lỗi thì hoàn lại
+              <span class="phu">bấm là thấy đổi liền, không chờ response — request vẫn chạy nền; fail thì trả màn hình về trạng thái cũ rồi mới báo lỗi</span>
+            </td>
+            <td class="c-cum">
+              <code>do / apply an optimistic update</code><code>optimistic UI</code><code>roll back an optimistic update</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>data lineage</b>
+                <button class="say" data-say="data lineage">🔊</button></span
+              >
+              <span class="ipa">/ˈdeɪ.tə ˈlɪn.i.ɪdʒ/ · noun (không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              nguồn gốc và đường đi của dữ liệu
+              <span class="phu">con số trên báo cáo lấy từ bảng nào, qua job nào biến đổi, rồi mới thành ra nó — số sai thì lần theo đường đó để biết hỏng ở khâu nào</span>
+            </td>
+            <td class="c-cum">
+              <code>trace / track data lineage</code><code>end-to-end lineage</code><code>lineage graph</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>quiesce</b>
+                <button class="say" data-say="quiesce">🔊</button></span
+              >
+              <span class="ipa">/kwiˈes/ · verb (ngoại động từ)</span>
+            </td>
+            <td class="c-vi hide-me">
+              tạm ngưng hoạt động
+              <span class="phu">chặn việc mới, chờ việc đang dở xong, rồi giữ hệ thống đứng yên mà không tắt — xong chuyện thì cho chạy tiếp, hay làm ngay trước khi backup</span>
+            </td>
+            <td class="c-cum">
+              <code>quiesce the database</code><code>quiesce before a backup</code><code>a quiesced state</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>fixture</b>
+                <button class="say" data-say="fixture">🔊</button></span
+              >
+              <span class="ipa">/ˈfɪks.tʃə/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              dữ liệu mẫu chuẩn bị trước cho test
+              <span class="phu">bộ dữ liệu và trạng thái dựng lên trước mỗi lần chạy test, chạy xong thì dọn đi — để test nào cũng khởi đầu từ cùng một chỗ</span>
+            </td>
+            <td class="c-cum">
+              <code>test fixture</code><code>load / set up a fixture</code><code>tear down the fixture</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>bloat</b>
+                <button class="say" data-say="bloat">🔊</button></span
+              >
+              <span class="ipa">/bləʊt/ · noun (không đếm được; cũng là verb)</span>
+            </td>
+            <td class="c-vi hide-me">
+              phình to vì phần thừa
+              <span class="phu">bundle, bảng, image… cứ lớn dần vì toàn thứ không cần tới — chậm đi, nặng thêm mà chẳng được gì</span>
+            </td>
+            <td class="c-cum">
+              <code>bundle bloat</code><code>table / index bloat</code><code>cut / trim the bloat</code>
+            </td>
+          </tr>
+          <tr data-cat="it">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>spill</b>
+                <button class="say" data-say="spill">🔊</button></span
+              >
+              <span class="ipa">/spɪl/ · verb (cũng là noun)</span>
+            </td>
+            <td class="c-vi hide-me">
+              hết RAM thì ghi tạm xuống disk
+              <span class="phu">nghĩa gốc là đổ, tràn ra ngoài — sort hay join quá to thì phần dư đổ sang disk, job vẫn chạy xong nhưng chậm hẳn; spill over còn dùng cho họp, cho việc lấn sang giờ khác</span>
+            </td>
+            <td class="c-cum">
+              <code>spill to disk</code><code>spill over into sth</code><code>memory spill</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>reimburse</b>
+                <button class="say" data-say="reimburse">🔊</button></span
+              >
+              <span class="ipa">/ˌriː.ɪmˈbɜːs/ · verb</span>
+            </td>
+            <td class="c-vi hide-me">
+              hoàn lại khoản đã ứng
+              <span class="phu">bên mình bỏ tiền ra trước — licence, vé, server — rồi gửi chứng từ để bên kia trả lại đúng khoản đó; không phải tăng giá hợp đồng</span>
+            </td>
+            <td class="c-cum">
+              <code>reimburse sb for sth</code><code>be reimbursed in full</code><code>a reimbursement request</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>vet</b>
+                <button class="say" data-say="vet">🔊</button></span
+              >
+              <span class="ipa">/vet/ · verb</span>
+            </td>
+            <td class="c-vi hide-me">
+              thẩm định kỹ trước khi chọn
+              <span class="phu">soi hồ sơ, năng lực, tham chiếu của một bên hay một người — xong rồi mới cho vào danh sách rút gọn hoặc mới ký</span>
+            </td>
+            <td class="c-cum">
+              <code>vet a vendor / a candidate</code><code>the vetting process</code><code>a vetted supplier</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>counteroffer</b>
+                <button class="say" data-say="counteroffer">🔊</button></span
+              >
+              <span class="ipa">/ˈkaʊn.tərˌɒf.ər/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              đề nghị ngược lại / ra giá lại
+              <span class="phu">bên kia đưa giá hay điều kiện, mình không nhận nhưng cũng không bỏ cuộc — đưa lại con số hoặc điều kiện của mình để thương lượng tiếp</span>
+            </td>
+            <td class="c-cum">
+              <code>send a counteroffer</code><code>come back with a counteroffer</code><code>counter with sth</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>impasse</b>
+                <button class="say" data-say="impasse">🔊</button></span
+              >
+              <span class="ipa">/ɪmˈpæs/ · noun (đếm được, thường số ít)</span>
+            </td>
+            <td class="c-vi hide-me">
+              bế tắc
+              <span class="phu">hai bên bàn tới bàn lui mà không ai nhượng thêm, nên không chốt được gì — thường phải có người đứng giữa, hoặc một bên đưa điều kiện mới, mới đi tiếp được</span>
+            </td>
+            <td class="c-cum">
+              <code>reach an impasse</code><code>be at an impasse</code><code>break / resolve the impasse</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>liability</b>
+                <button class="say" data-say="liability">🔊</button></span
+              >
+              <span class="ipa">/ˌlaɪ.əˈbɪl.ə.ti/ · noun (đếm được và không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              trách nhiệm pháp lý / nợ phải trả
+              <span class="phu">hỏng việc, mất dữ liệu, trễ hạn thì bên nào phải đền và đền tối đa bao nhiêu — hợp đồng hay chốt sẵn một mức trần; trong sổ sách thì là khoản mình đang nợ</span>
+            </td>
+            <td class="c-cum">
+              <code>liability cap</code><code>cap / limit liability</code><code>liability for sth</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>escrow</b>
+                <button class="say" data-say="escrow">🔊</button></span
+              >
+              <span class="ipa">/ˈes.krəʊ/ · noun (không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              ký quỹ, tiền do bên thứ ba giữ
+              <span class="phu">khách chuyển tiền cho một bên trung gian giữ, xong việc đúng cam kết thì bên đó mới nhả tiền cho mình — chưa xong thì không ai rút được</span>
+            </td>
+            <td class="c-cum">
+              <code>in escrow</code><code>hold / place funds in escrow</code><code>escrow account</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>confidentiality</b>
+                <button class="say" data-say="confidentiality">🔊</button></span
+              >
+              <span class="ipa">/ˌkɒn.fɪ.den.ʃiˈæl.ə.ti/ · noun (không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              tính bảo mật, nghĩa vụ giữ kín thông tin
+              <span class="phu">cái gì khách đưa cho mình thì không được đưa ra ngoài — code, dữ liệu, giá, cả chuyện mình đang làm cho ai</span>
+            </td>
+            <td class="c-cum">
+              <code>confidentiality agreement</code><code>confidentiality clause</code><code>breach of confidentiality</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>pick up the slack</b>
+                <button class="say" data-say="pick up the slack">🔊</button></span
+              >
+              <span class="ipa">/ˌpɪk ʌp ðə ˈslæk/ · idiom (cụm động từ)</span>
+            </td>
+            <td class="c-vi hide-me">
+              gánh phần việc người khác bỏ lại
+              <span class="phu">có người nghỉ, hụt người, hoặc ai đó làm không kịp — người còn lại nhận thêm cho việc chung không đứng lại</span>
+            </td>
+            <td class="c-cum">
+              <code>pick up the slack for sb</code><code>pick up the slack on sth</code><code>have to pick up the slack</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>point of contact</b>
+                <button class="say" data-say="point of contact">🔊</button></span
+              >
+              <span class="ipa">/ˌpɔɪnt əv ˈkɒn.tækt/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              đầu mối liên hệ
+              <span class="phu">một người duy nhất để hai bên hỏi gì cũng qua đó — khỏi mỗi việc lại phải tìm xem nên hỏi ai</span>
+            </td>
+            <td class="c-cum">
+              <code>your main point of contact</code><code>act as the point of contact</code><code>the point of contact for sth</code>
+            </td>
+          </tr>
+          <tr data-cat="biz">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>sunk cost</b>
+                <button class="say" data-say="sunk cost">🔊</button></span
+              >
+              <span class="ipa">/ˌsʌŋk ˈkɒst/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              chi phí chìm
+              <span class="phu">tiền, giờ, công đã bỏ ra và không lấy lại được — nên đừng tính nó vào quyết định bây giờ; tiếc công rồi cố theo tới cùng gọi là sunk cost fallacy</span>
+            </td>
+            <td class="c-cum">
+              <code>treat sth as a sunk cost</code><code>write sth off as a sunk cost</code><code>the sunk cost fallacy</code>
+            </td>
+          </tr>
+          <tr data-cat="life">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>hit the sack</b>
+                <button class="say" data-say="hit the sack">🔊</button></span
+              >
+              <span class="ipa">/ˌhɪt ðə ˈsæk/ · idiom (cụm động từ)</span>
+            </td>
+            <td class="c-vi hide-me">
+              đi ngủ
+              <span class="phu">giọng suồng sã, ý là mệt rồi, dẹp đấy đi ngủ — nói với bạn bè hay đồng nghiệp thân, đừng viết vào email khách</span>
+            </td>
+            <td class="c-cum">
+              <code>I&#x27;m going to hit the sack</code><code>hit the sack early</code><code>hit the hay</code>
+            </td>
+          </tr>
+          <tr data-cat="life">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>spoiler</b>
+                <button class="say" data-say="spoiler">🔊</button></span
+              >
+              <span class="ipa">/ˈspɔɪ.lər/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              tiết lộ trước nội dung
+              <span class="phu">nói trước đoạn kết hay chỗ bất ngờ cho người chưa xem, chưa đọc — mất hết cái hay; muốn kể thì rào trước một câu spoiler alert</span>
+            </td>
+            <td class="c-cum">
+              <code>spoiler alert</code><code>no spoilers</code><code>spoiler-free review</code>
+            </td>
+          </tr>
+          <tr data-cat="life">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>brunch</b>
+                <button class="say" data-say="brunch">🔊</button></span
+              >
+              <span class="ipa">/brʌntʃ/ · noun (không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              bữa sáng muộn kiêm bữa trưa
+              <span class="phu">dậy muộn nên ăn luôn một bữa thay cả sáng cả trưa, tầm mười giờ tới trưa, thường là cuối tuần với bạn bè</span>
+            </td>
+            <td class="c-cum">
+              <code>go for brunch</code><code>grab brunch</code><code>Sunday brunch</code>
+            </td>
+          </tr>
+          <tr data-cat="life">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>jet lag</b>
+                <button class="say" data-say="jet lag">🔊</button></span
+              >
+              <span class="ipa">/ˈdʒet ˌlæɡ/ · noun (không đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              mệt vì lệch múi giờ
+              <span class="phu">bay qua mấy múi giờ, đồng hồ sinh học chưa theo kịp — đêm thì tỉnh như sáo, ban ngày thì buồn ngủ rũ, mất vài ngày mới lại bình thường</span>
+            </td>
+            <td class="c-cum">
+              <code>have jet lag</code><code>get over jet lag</code><code>be jet-lagged</code>
+            </td>
+          </tr>
+          <tr data-cat="life">
+            <td class="c-tu">
+              <span class="tu"
+                ><b>layover</b>
+                <button class="say" data-say="layover">🔊</button></span
+              >
+              <span class="ipa">/ˈleɪ.əʊ.vər/ · noun (đếm được)</span>
+            </td>
+            <td class="c-vi hide-me">
+              chặng chờ nối chuyến
+              <span class="phu">khoảng ngồi chờ giữa hai chuyến bay — vài tiếng thì ngồi sân bay, lâu hơn thì ra ngoài chơi được</span>
+            </td>
+            <td class="c-cum">
+              <code>a long / short layover</code><code>a six-hour layover</code><code>an overnight layover</code>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- ══════ 2. CHỖ DỄ SAI — rút từ mục Bẫy của các bài trong tuần ══════ -->
+
+      <h2>21 chỗ dễ sai</h2>
+      <p class="passage">
+        Rút từ mục <b>Bẫy</b> của các buổi học trong tuần. Nhớ nghĩa thì dễ, dùng
+        đúng mới khó.
+      </p>
+
+      <table class="de-nham">
+        <tbody>
+          <tr>
+            <td class="dung"><b>bisect</b> the history</td>
+            <td class="sai"><b>bisect for</b> the bug · <b>dissect</b> the history</td>
+            <td class="visao hide-me">
+              Có tân ngữ trực tiếp — <i>bisect the history</i>, đừng thêm <code>for</code>. Đừng lẫn với <b>dissect</b> (mổ ra xem từng phần). Danh từ là <b>bisection</b>, không có <i>a bisect</i>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">a lot of <b>coupling</b> · <b>tightly</b> coupled</td>
+            <td class="sai"><b>a coupling</b> · <b>tight</b> coupled</td>
+            <td class="visao hide-me">
+              Nghĩa phần mềm <b>không đếm được</b>; <i>a coupling</i> là cái khớp nối cơ khí. Trạng từ phải có <code>-ly</code>: <b>tightly / loosely coupled</b>. Trái nghĩa là <b>decoupling</b>, không phải <i>cohesion</i>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung"><b>compaction</b> gộp file rồi bỏ bản ghi cũ · <b>compact</b> the SSTables</td>
+            <td class="sai">dùng <b>compression</b> thay cho <b>compaction</b> · <i>to compaction</i></td>
+            <td class="visao hide-me">
+              Hai từ khác hẳn: compaction là gộp file lại rồi bỏ phần đã bị thay, <b>compression</b> là nén cho nhỏ. Động từ là <b>compact</b>, không có <i>to compaction</i>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung"><b>spill to</b> disk · <b>spill over into</b> Monday</td>
+            <td class="sai">spill <b>into</b> disk · spill <b>to</b> Monday</td>
+            <td class="visao hide-me">
+              Xuống disk thì <b>to</b>, lấn sang ngày/giờ khác thì <b>over into</b>. Quá khứ <b>spilled</b> dùng được mọi nơi; <b>spilt</b> là lối Anh, chủ yếu cho nước đổ.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">a lot of <b>bloat</b> · a <b>bloated</b> bundle</td>
+            <td class="sai">many <b>bloats</b> · a <b>bloat</b> bundle</td>
+            <td class="visao hide-me">
+              Không đếm được nên không thêm <code>-s</code>. Muốn dùng như tính từ thì là <b>bloated</b>. Và <b>overhead</b> là phần hao bắt buộc, <b>bloat</b> là phần thừa — đừng thay nhau.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung"><b>quiesce the database</b></td>
+            <td class="sai"><b>quiesce</b> (không tân ngữ) · <b>shut down</b> the database</td>
+            <td class="visao hide-me">
+              Ngoại động từ, theo sau phải là thứ cần ngưng. Hệ thống đã <b>quiesce</b> vẫn còn bật, chỉ đứng yên — <b>shut down</b> là tắt hẳn, khác chuyện.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">one <b>straggler</b> task</td>
+            <td class="sai">one <b>stranger</b> task · <i>straggler</i> trần không mạo từ</td>
+            <td class="visao hide-me">
+              <code>strag-</code> có âm /g/: <b>straggler</b> (task lê lại) khác hẳn <b>stranger</b> (người lạ). Đếm được nên phải có <b>a / one</b>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">an <b>optimistic update</b> · a <b>test fixture</b></td>
+            <td class="sai"><i>optimistic update</i> trần · <i>a data lineage</i></td>
+            <td class="visao hide-me">
+              Cả hai đều là cụm danh từ <b>đếm được</b> nên phải có <b>a / an</b>; ngược lại <b>data lineage</b> thì <b>không</b> đếm được — muốn chỉ một cái cụ thể thì nói <b>the lineage graph</b>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">reimburse me <b>for</b> the ticket</td>
+            <td class="sai">reimburse <b>back</b> · reimburse me the ticket</td>
+            <td class="visao hide-me">
+              <code>reimburse</code> đã mang nghĩa trả lại rồi, thêm <b>back</b> là thừa. Theo sau là người thì giới từ là <b>for</b>. Danh từ là <b>reimbursement</b>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">we <b>vetted</b> five agencies</td>
+            <td class="sai">we <b>veted</b> five agencies</td>
+            <td class="visao hide-me">
+              Gấp đôi phụ âm: <b>vetted</b>, <b>vetting</b>. Và <code>vet</code> còn là danh từ <i>bác sĩ thú y</i>, nên khi dùng làm động từ phải có tân ngữ rõ ràng.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">a <b>counteroffer</b> · they <b>countered</b> with 15%</td>
+            <td class="sai">a <b>counter offer</b> · they <b>counteroffered</b></td>
+            <td class="visao hide-me">
+              Viết liền <b>counteroffer</b> (hoặc gạch nối <code>counter-offer</code>), đừng tách rời hai chữ. Động từ thường dùng là <b>counter</b>, không phải <i>counteroffer</i>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung"><b>be at an</b> impasse · <b>reach</b> an impasse</td>
+            <td class="sai"><b>make</b> an impasse · be at <b>impasse</b></td>
+            <td class="visao hide-me">
+              Đếm được nên phải có <b>an</b>. Đi với <b>reach / hit / be at</b>, không ai nói <i>make an impasse</i>. Và <b>impasse</b> là bế tắc giữa <b>người</b> đang bàn; hai tiến trình giữ khoá của nhau mới là <b>deadlock</b>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">liability <b>for</b> data loss · we are <b>liable</b> for</td>
+            <td class="sai">liability <b>of</b> data loss · we are <b>liability</b> for</td>
+            <td class="visao hide-me">
+              Giới từ là <b>for</b>, không phải <i>of</i>. Tính từ là <b>liable</b>. Số nhiều <b>liabilities</b> gần như luôn là nghĩa kế toán (nợ phải trả), đừng dùng khi nói về một điều khoản hợp đồng.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">the money is <b>in escrow</b></td>
+            <td class="sai"><b>an escrow</b> · gọi nó là <b>deposit</b></td>
+            <td class="visao hide-me">
+              Không đếm được, và hay đi với <b>in</b>. Khác <b>deposit</b>: deposit là tiền đặt cọc đã vào tay bên bán, <b>escrow</b> thì chưa bên nào lấy được.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">a <b>confidentiality agreement</b> · a <b>confidential</b> document</td>
+            <td class="sai">a <b>confidentiality</b> document · <i>a confidentiality</i></td>
+            <td class="visao hide-me">
+              Không đếm được — muốn chỉ tờ giấy thì nói <b>a confidentiality agreement</b>. Tính từ là <b>confidential</b>. Và <b>confidence</b> là sự tự tin; chỉ riêng cụm <i>in confidence</i> mới mang nghĩa giữ kín.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">pick up <b>the</b> slack</td>
+            <td class="sai">pick up slack · <b>cut sb some slack</b> (nghĩa khác)</td>
+            <td class="visao hide-me">
+              Luôn đủ <b>the</b>. Và <b>cut sb some slack</b> là <i>nới tay, thông cảm</i> — gần như ngược nghĩa với gánh việc hộ. <code>slack</code> ở đây là chỗ việc bị hụt, không liên quan gì tới Slack cái app.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung"><b>points of contact</b> · point of contact <b>for</b> billing</td>
+            <td class="sai"><b>point of contacts</b> · point of contact <b>of</b> billing</td>
+            <td class="visao hide-me">
+              Số nhiều đổi chữ đầu: <b>points of contact</b>. Giới từ là <b>for</b>. Trong email trang trọng thì giữ nguyên cả cụm, đừng rút thành <i>contact point</i>.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">a <b>sunk</b> cost</td>
+            <td class="sai">a <b>sinked</b> cost · a <b>sinking</b> cost</td>
+            <td class="visao hide-me">
+              <code>sink / sank / sunk</code> — bất quy tắc. Và khác <b>fixed cost</b> (vẫn đang chi hằng tháng): sunk cost là đã chi xong, không lấy lại được.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">hit <b>the</b> sack</td>
+            <td class="sai">hit sack · <i>"hit the sack!"</i> (ra lệnh cho người khác)</td>
+            <td class="visao hide-me">
+              Luôn đủ <b>the</b>. Cụm này nói về chính mình đi ngủ, đừng dùng để sai người khác đi ngủ. Quá khứ của <code>hit</code> không đổi.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">don't <b>spoil</b> the ending · <b>no spoilers</b></td>
+            <td class="sai">don't <b>spoiler</b> it · <b>no spoiler</b></td>
+            <td class="visao hide-me">
+              Danh từ là <b>spoiler</b>, động từ là <b>spoil</b>. Đếm được nên số nhiều có <code>-s</code>. Và <code>spoiler</code> còn nghĩa cánh gió trên xe — nhìn ngữ cảnh mà hiểu.
+            </td>
+          </tr>
+          <tr>
+            <td class="dung">I'm <b>jet-lagged</b> · a <b>layover in</b> Doha</td>
+            <td class="sai">I'm <b>jet lag</b> · a layover <b>at</b> Doha</td>
+            <td class="visao hide-me">
+              Nói về người thì phải dùng tính từ có gạch nối <b>jet-lagged</b>; <code>jet lag</code> không đếm được nên không có <i>a jet lag</i>. Với layover thì <b>in</b> + thành phố, <code>at</code> thì phải là sân bay (<i>at Doha airport</i>) — và danh từ viết liền <b>layover</b>, động từ tách <b>lay over</b>.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- ══════ 3. CHI TIẾT TỪNG TỪ ══════ -->
+
+      <h2>Chi tiết — mỗi từ một câu thật</h2>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">1</span>
+          <h2>bisect</h2>
+          <span class="ipa">/baɪˈsekt/ <em>verb</em></span>
+          <button class="say" data-say="bisect">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">chia đôi dần để truy ra commit gây lỗi<span class="alt">đánh dấu một bản còn tốt với một bản đã hỏng rồi thử bản ở giữa — mỗi lượt loại được một nửa số commit, nên cả nghìn commit cũng chỉ mất chừng mười lượt</span></p>
+        <p class="def">
+          To find the commit that introduced a bug by testing the commit halfway between a known good one and a known bad one, throwing away half the history each round.
+          <span class="def-vi hide-me">→ Tìm ra commit làm sinh ra lỗi bằng cách thử cái commit nằm giữa một bản biết là còn tốt và một bản biết là đã hỏng, mỗi lượt bỏ đi một nửa lịch sử.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">The slowdown is a regression, so I'll <b>bisect</b> between Friday's tag and main instead of reading twelve diffs by hand.
+              <span class="hide-me">→ Vụ chậm này là lỗi quay lại ở chỗ vốn đang chạy ổn, nên mình sẽ chia đôi dần từ cái tag hôm thứ Sáu tới main, chứ không ngồi đọc tay mười hai cái diff.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">2</span>
+          <h2>straggler</h2>
+          <span class="ipa">/ˈstræɡ.lər/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="straggler">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">task chậm nhất làm cả lô phải chờ<span class="alt">99 phần việc xong rồi mà một phần còn lê, cả job vẫn tính là chưa xong — cách chữa quen nhất là chạy thêm một bản song song rồi lấy bản nào về trước</span></p>
+        <p class="def">
+          In a job split across many workers, the one task that is still running long after the rest have finished, so the whole job has to wait for it.
+          <span class="def-vi hide-me">→ Trong một job chia ra cho nhiều worker, đó là cái task vẫn còn chạy rất lâu sau khi những cái khác đã xong, nên cả job phải chờ nó.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">We fan out to two hundred workers, and then one <b>straggler</b> keeps the whole batch from closing for another half hour.
+              <span class="hide-me">→ Bọn mình toả việc ra hai trăm worker, rồi đúng một task lê lại giữ cả lô không chốt được thêm nửa tiếng nữa.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">3</span>
+          <h2>coupling</h2>
+          <span class="ipa">/ˈkʌp.lɪŋ/ <em>noun (không đếm được)</em></span>
+          <button class="say" data-say="coupling">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">độ phụ thuộc lẫn nhau<span class="alt">sửa bên này là buộc phải sửa bên kia — tight coupling là dính chặt, loose coupling là rời nhau, đổi bên trong thoải mái miễn giữ nguyên giao kèo bên ngoài</span></p>
+        <p class="def">
+          How strongly two parts of a system depend on each other, so that changing one forces you to change the other.
+          <span class="def-vi hide-me">→ Mức độ hai phần của một hệ thống phụ thuộc vào nhau chặt tới đâu, chặt tới mức đổi phần này là buộc phải đổi luôn phần kia.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">The <b>coupling</b> between the billing module and the email service is so tight that renaming one field turns into a breaking change for both.
+              <span class="hide-me">→ Phần tính tiền với service gửi mail dính nhau chặt tới mức đổi tên một field thôi là thành thay đổi phá tương thích cho cả hai bên.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">4</span>
+          <h2>compaction</h2>
+          <span class="ipa">/kəmˈpæk.ʃən/ <em>noun (không đếm được)</em></span>
+          <button class="say" data-say="compaction">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">Gộp file dữ liệu rồi bỏ bản ghi cũ<span class="alt">kho kiểu ghi-thêm (LSM, log, Kafka, Cassandra) không sửa tại chỗ mà ghi bản mới đè lên, nên bản cũ dồn lại — job này chạy nền gộp file lại và bỏ hết phần đã bị thay, nhờ vậy nhẹ đĩa và đọc nhanh hơn</span></p>
+        <p class="def">
+          A background job that rewrites stored data into fewer, tidier files and throws away the entries that newer writes or deletes have already replaced.
+          <span class="def-vi hide-me">→ Một job chạy nền ghi lại dữ liệu đang lưu thành ít file hơn và gọn hơn, rồi bỏ đi những bản ghi mà lần ghi mới hoặc lần xoá mới đã thay thế.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">The delete only marks the row — nothing is actually purged from disk until <b>compaction</b> runs that night.
+              <span class="hide-me">→ Lệnh xoá chỉ đánh dấu cái dòng đó thôi — phải tới đêm compaction chạy thì mới thật sự xoá sạch khỏi đĩa.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">5</span>
+          <h2>optimistic update</h2>
+          <span class="ipa">/ˌɒp.tɪˈmɪs.tɪk ˈʌp.deɪt/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="optimistic update">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">cập nhật UI ngay, server lỗi thì hoàn lại<span class="alt">bấm là thấy đổi liền, không chờ response — request vẫn chạy nền; fail thì trả màn hình về trạng thái cũ rồi mới báo lỗi</span></p>
+        <p class="def">
+          A UI pattern where the screen shows the result of an action straight away, before the server has confirmed it, and puts the old state back if the request fails.
+          <span class="def-vi hide-me">→ Một cách làm UI: màn hình hiện luôn kết quả của hành động ngay lúc bấm, trước khi server xác nhận, và trả lại trạng thái cũ nếu request hỏng.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">We do an <b>optimistic update</b> on the like button, so the heart fills instantly and a failed request just triggers a quiet rollback.
+              <span class="hide-me">→ Bên mình làm optimistic update cho cái nút like, nên bấm là tim đỏ liền, request mà hỏng thì chỉ lùi lại trạng thái cũ, không ồn ào gì.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">6</span>
+          <h2>data lineage</h2>
+          <span class="ipa">/ˈdeɪ.tə ˈlɪn.i.ɪdʒ/ <em>noun (không đếm được)</em></span>
+          <button class="say" data-say="data lineage">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">nguồn gốc và đường đi của dữ liệu<span class="alt">con số trên báo cáo lấy từ bảng nào, qua job nào biến đổi, rồi mới thành ra nó — số sai thì lần theo đường đó để biết hỏng ở khâu nào</span></p>
+        <p class="def">
+          A record of where a piece of data came from and every step that changed it before it reached the place you are reading it.
+          <span class="def-vi hide-me">→ Bản ghi nói một mẩu dữ liệu từ đâu ra và đi qua những bước biến đổi nào, trước khi tới chỗ mình đang đọc nó.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">The dashboard was a day behind, and the <b>data lineage</b> showed the nightly ingest job had been skipping one partition since Friday.
+              <span class="hide-me">→ Dashboard chậm một ngày, lần theo đường đi của dữ liệu thì thấy job ingest chạy đêm bỏ sót một partition từ thứ Sáu.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">7</span>
+          <h2>quiesce</h2>
+          <span class="ipa">/kwiˈes/ <em>verb (ngoại động từ)</em></span>
+          <button class="say" data-say="quiesce">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">tạm ngưng hoạt động<span class="alt">chặn việc mới, chờ việc đang dở xong, rồi giữ hệ thống đứng yên mà không tắt — xong chuyện thì cho chạy tiếp, hay làm ngay trước khi backup</span></p>
+        <p class="def">
+          To pause a system or part of it in a safe, still state, with nothing half-done, so you can work on it and then let it carry on.
+          <span class="def-vi hide-me">→ Cho một hệ thống hoặc một phần của nó tạm dừng ở trạng thái an toàn, không có gì dang dở, để mình làm việc trên đó rồi cho nó chạy tiếp.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">We <b>quiesce</b> the database for about ten seconds before each snapshot, so no transaction is caught half-written.
+              <span class="hide-me">→ Bọn mình tạm ngưng database chừng mười giây trước mỗi lần chụp snapshot, để không transaction nào bị chụp lúc mới ghi được một nửa.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">8</span>
+          <h2>fixture</h2>
+          <span class="ipa">/ˈfɪks.tʃə/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="fixture">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">dữ liệu mẫu chuẩn bị trước cho test<span class="alt">bộ dữ liệu và trạng thái dựng lên trước mỗi lần chạy test, chạy xong thì dọn đi — để test nào cũng khởi đầu từ cùng một chỗ</span></p>
+        <p class="def">
+          The data and state a test sets up before it runs, so every run starts from exactly the same place.
+          <span class="def-vi hide-me">→ Dữ liệu và trạng thái mà một bài test dựng lên trước khi chạy, để mọi lần chạy đều khởi đầu từ đúng cùng một chỗ.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">That spec is flaky because the <b>fixture</b> leaves one row behind, so the second run reads data the first run wrote.
+              <span class="hide-me">→ Cái spec đó chập chờn vì fixture để sót lại một dòng, nên lần chạy thứ hai đọc phải dữ liệu lần đầu vừa ghi.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">9</span>
+          <h2>bloat</h2>
+          <span class="ipa">/bləʊt/ <em>noun (không đếm được; cũng là verb)</em></span>
+          <button class="say" data-say="bloat">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">phình to vì phần thừa<span class="alt">bundle, bảng, image… cứ lớn dần vì toàn thứ không cần tới — chậm đi, nặng thêm mà chẳng được gì</span></p>
+        <p class="def">
+          The extra size a program, a file or a table picks up from parts nobody actually needs, which makes it slower and heavier without making it better.
+          <span class="def-vi hide-me">→ Phần kích thước thừa mà một chương trình, một file hay một bảng mang thêm vì những thứ chẳng ai cần tới, làm nó chậm đi và nặng thêm mà không tốt hơn.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">Every chart library we wire up for one dashboard adds to the bundle <b>bloat</b>, and the first paint is two seconds slower than last month.
+              <span class="hide-me">→ Mỗi cái thư viện chart mình đấu nối vào chỉ để vẽ đúng một dashboard lại làm bundle phình to vì phần thừa, giờ lần render đầu chậm hơn tháng trước hai giây.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="it">
+        <div class="word-head">
+          <span class="num">10</span>
+          <h2>spill</h2>
+          <span class="ipa">/spɪl/ <em>verb (cũng là noun)</em></span>
+          <button class="say" data-say="spill">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">hết RAM thì ghi tạm xuống disk<span class="alt">nghĩa gốc là đổ, tràn ra ngoài — sort hay join quá to thì phần dư đổ sang disk, job vẫn chạy xong nhưng chậm hẳn; spill over còn dùng cho họp, cho việc lấn sang giờ khác</span></p>
+        <p class="def">
+          To send what no longer fits in one place over into another — in computing, usually out of memory and onto disk.
+          <span class="def-vi hide-me">→ Đẩy phần không còn chỗ chứa ở nơi này sang một nơi khác — trong máy tính thì thường là từ RAM xuống disk.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">The join <b>spills</b> to disk as soon as the result set outgrows the memory limit, so the job still finishes but our throughput halves.
+              <span class="hide-me">→ Cái join bắt đầu ghi tạm xuống disk ngay khi kết quả vượt quá mức RAM cho phép, nên job vẫn xong nhưng số việc chạy được mỗi giây tụt một nửa.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">11</span>
+          <h2>reimburse</h2>
+          <span class="ipa">/ˌriː.ɪmˈbɜːs/ <em>verb</em></span>
+          <button class="say" data-say="reimburse">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">hoàn lại khoản đã ứng<span class="alt">bên mình bỏ tiền ra trước — licence, vé, server — rồi gửi chứng từ để bên kia trả lại đúng khoản đó; không phải tăng giá hợp đồng</span></p>
+        <p class="def">
+          To pay someone back money they have already spent on your behalf, usually after they show the receipts.
+          <span class="def-vi hide-me">→ Trả lại cho ai đó khoản tiền họ đã chi hộ mình, thường là sau khi họ đưa chứng từ ra.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">(email khách) We paid for the two extra licences upfront so the demo could go ahead — could you <b>reimburse</b> them on the November invoice?
+              <span class="hide-me">→ Hai licence thêm bên em trả trước để buổi demo chạy được ạ — anh/chị hoàn lại giúp em vào hóa đơn tháng Mười Một nhé?</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">12</span>
+          <h2>vet</h2>
+          <span class="ipa">/vet/ <em>verb</em></span>
+          <button class="say" data-say="vet">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">thẩm định kỹ trước khi chọn<span class="alt">soi hồ sơ, năng lực, tham chiếu của một bên hay một người — xong rồi mới cho vào danh sách rút gọn hoặc mới ký</span></p>
+        <p class="def">
+          To check a person, company or document carefully before accepting them, to make sure nothing is wrong.
+          <span class="def-vi hide-me">→ Kiểm tra kỹ một người, một công ty hay một tài liệu trước khi nhận, để chắc là không có gì sai sót.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">We <b>vetted</b> five agencies before asking for a quote, and only two made it through.
+              <span class="hide-me">→ Bọn mình thẩm định năm agency trước rồi mới xin báo giá, cuối cùng chỉ hai bên qua được.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">13</span>
+          <h2>counteroffer</h2>
+          <span class="ipa">/ˈkaʊn.tərˌɒf.ər/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="counteroffer">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">đề nghị ngược lại / ra giá lại<span class="alt">bên kia đưa giá hay điều kiện, mình không nhận nhưng cũng không bỏ cuộc — đưa lại con số hoặc điều kiện của mình để thương lượng tiếp</span></p>
+        <p class="def">
+          A different price or set of terms that you send back after turning down what the other side first proposed.
+          <span class="def-vi hide-me">→ Một mức giá hay một bộ điều kiện khác mà mình gửi lại sau khi đã không nhận cái bên kia chào lúc đầu.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">(email khách) The scope in your RFP is not feasible at that budget, so I've attached a <b>counteroffer</b> that moves two of the five reports to phase two.
+              <span class="hide-me">→ Phạm vi trong RFP của anh/chị với mức ngân sách đó thì bên em không kham nổi ạ, nên em gửi kèm một bản đề nghị ngược lại, đẩy hai trong năm báo cáo sang giai đoạn hai.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">14</span>
+          <h2>impasse</h2>
+          <span class="ipa">/ɪmˈpæs/ <em>noun (đếm được, thường số ít)</em></span>
+          <button class="say" data-say="impasse">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">bế tắc<span class="alt">hai bên bàn tới bàn lui mà không ai nhượng thêm, nên không chốt được gì — thường phải có người đứng giữa, hoặc một bên đưa điều kiện mới, mới đi tiếp được</span></p>
+        <p class="def">
+          A point in a discussion where neither side will move any further, so nothing can be agreed until something changes.
+          <span class="def-vi hide-me">→ Cái điểm trong một cuộc bàn bạc mà không bên nào chịu nhượng thêm nữa, nên chẳng chốt được gì cho tới khi có cái gì đó thay đổi.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">(email khách) We seem to be at an <b>impasse</b> on the warranty clause, so our legal team will vet your latest draft and come back to anh/chị on Thursday.
+              <span class="hide-me">→ Em thấy hai bên đang bế tắc ở điều khoản bảo hành ạ, nên bên em để pháp chế thẩm định kỹ bản mới nhất của anh/chị, thứ Năm em phản hồi lại.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">15</span>
+          <h2>liability</h2>
+          <span class="ipa">/ˌlaɪ.əˈbɪl.ə.ti/ <em>noun (đếm được và không đếm được)</em></span>
+          <button class="say" data-say="liability">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">trách nhiệm pháp lý / nợ phải trả<span class="alt">hỏng việc, mất dữ liệu, trễ hạn thì bên nào phải đền và đền tối đa bao nhiêu — hợp đồng hay chốt sẵn một mức trần; trong sổ sách thì là khoản mình đang nợ</span></p>
+        <p class="def">
+          Legal responsibility for a loss or damage, and the money a party can be made to pay for it.
+          <span class="def-vi hide-me">→ Trách nhiệm trước pháp luật về một thiệt hại, và khoản tiền mà một bên có thể bị buộc phải trả cho thiệt hại đó.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">(email khách) Our legal team redlined the <b>liability</b> clause — we can't accept unlimited liability for data loss, but we're happy to cap it at the contract value.
+              <span class="hide-me">→ Bên pháp chế của em có đánh dấu chỗ sửa ở điều khoản trách nhiệm ạ — bên em không nhận trách nhiệm vô hạn cho việc mất dữ liệu, nhưng chốt trần bằng giá trị hợp đồng thì bên em sẵn sàng.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">16</span>
+          <h2>escrow</h2>
+          <span class="ipa">/ˈes.krəʊ/ <em>noun (không đếm được)</em></span>
+          <button class="say" data-say="escrow">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">ký quỹ, tiền do bên thứ ba giữ<span class="alt">khách chuyển tiền cho một bên trung gian giữ, xong việc đúng cam kết thì bên đó mới nhả tiền cho mình — chưa xong thì không ai rút được</span></p>
+        <p class="def">
+          Money held by a neutral third party and released only after both sides have done what the contract says.
+          <span class="def-vi hide-me">→ Khoản tiền do một bên thứ ba trung lập giữ, chỉ được nhả ra sau khi cả hai bên đã làm đúng những gì hợp đồng ghi.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">(email khách) We're happy to start once the first milestone amount is in <b>escrow</b> — that way neither side is carrying the risk alone.
+              <span class="hide-me">→ Khi nào khoản của mốc đầu tiên vào ký quỹ thì bên em bắt tay vào làm luôn ạ — như vậy rủi ro không dồn hết về một bên.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">17</span>
+          <h2>confidentiality</h2>
+          <span class="ipa">/ˌkɒn.fɪ.den.ʃiˈæl.ə.ti/ <em>noun (không đếm được)</em></span>
+          <button class="say" data-say="confidentiality">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">tính bảo mật, nghĩa vụ giữ kín thông tin<span class="alt">cái gì khách đưa cho mình thì không được đưa ra ngoài — code, dữ liệu, giá, cả chuyện mình đang làm cho ai</span></p>
+        <p class="def">
+          The duty to keep information you were given private, and not pass it to anyone outside the agreement.
+          <span class="def-vi hide-me">→ Nghĩa vụ giữ kín thông tin người ta đưa cho mình, và không chuyển nó cho ai ngoài phạm vi đã thoả thuận.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">(email khách) We can share the architecture diagrams as soon as both sides have signed off on the <b>confidentiality</b> agreement.
+              <span class="hide-me">→ Hai bên duyệt xong bản cam kết bảo mật là bên em gửi sơ đồ kiến trúc ngay ạ.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">18</span>
+          <h2>pick up the slack</h2>
+          <span class="ipa">/ˌpɪk ʌp ðə ˈslæk/ <em>idiom (cụm động từ)</em></span>
+          <button class="say" data-say="pick up the slack">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">gánh phần việc người khác bỏ lại<span class="alt">có người nghỉ, hụt người, hoặc ai đó làm không kịp — người còn lại nhận thêm cho việc chung không đứng lại</span></p>
+        <p class="def">
+          To take on the work someone else is not doing, so the job as a whole still gets finished.
+          <span class="def-vi hide-me">→ Nhận làm phần việc mà người khác đang không làm, để cả đầu việc vẫn xong.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">Half the team is under the weather this week, so the two of us are <b>picking up the slack</b> on code review.
+              <span class="hide-me">→ Tuần này nửa team người ngâm ngẩm cả, nên còn hai đứa mình gánh nốt phần review.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">19</span>
+          <h2>point of contact</h2>
+          <span class="ipa">/ˌpɔɪnt əv ˈkɒn.tækt/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="point of contact">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">đầu mối liên hệ<span class="alt">một người duy nhất để hai bên hỏi gì cũng qua đó — khỏi mỗi việc lại phải tìm xem nên hỏi ai</span></p>
+        <p class="def">
+          The one person each side goes to with questions about a project, so nothing has to be chased through several people.
+          <span class="def-vi hide-me">→ Một người duy nhất mà mỗi bên tìm tới khi có thắc mắc về dự án, để không việc gì phải đi hỏi lòng vòng qua nhiều người.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">(email khách) While I'm away next week, please loop in Mai — she's your <b>point of contact</b> for anything on the payment flow.
+              <span class="hide-me">→ Tuần sau em đi vắng, anh/chị kéo chị Mai vào cùng nhé — chị ấy là đầu mối liên hệ cho mọi việc liên quan tới luồng thanh toán ạ.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="biz">
+        <div class="word-head">
+          <span class="num">20</span>
+          <h2>sunk cost</h2>
+          <span class="ipa">/ˌsʌŋk ˈkɒst/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="sunk cost">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">chi phí chìm<span class="alt">tiền, giờ, công đã bỏ ra và không lấy lại được — nên đừng tính nó vào quyết định bây giờ; tiếc công rồi cố theo tới cùng gọi là sunk cost fallacy</span></p>
+        <p class="def">
+          Money or time already spent that cannot be got back, so it should not weigh on what you decide to do next.
+          <span class="def-vi hide-me">→ Tiền hoặc thời gian đã bỏ ra rồi và không lấy lại được, nên nó không được phép ảnh hưởng tới việc mình quyết định làm gì tiếp.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">We paid for that licence last year, but it's a <b>sunk cost</b> — moving to the open-source one is still a no-brainer.
+              <span class="hide-me">→ Cái licence đó năm ngoái trả tiền rồi, nhưng đó là chi phí chìm — chuyển sang bản open-source vẫn là chuyện khỏi phải cân nhắc.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="life">
+        <div class="word-head">
+          <span class="num">21</span>
+          <h2>hit the sack</h2>
+          <span class="ipa">/ˌhɪt ðə ˈsæk/ <em>idiom (cụm động từ)</em></span>
+          <button class="say" data-say="hit the sack">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">đi ngủ<span class="alt">giọng suồng sã, ý là mệt rồi, dẹp đấy đi ngủ — nói với bạn bè hay đồng nghiệp thân, đừng viết vào email khách</span></p>
+        <p class="def">
+          To go to bed, especially when you are tired and want to stop whatever you are doing.
+          <span class="def-vi hide-me">→ Đi ngủ, nhất là lúc đã mệt và muốn dẹp việc đang làm lại.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">I'll wrap up the migration notes in the morning — I'm going to <b>hit the sack</b>.
+              <span class="hide-me">→ Mai sáng mình làm nốt phần ghi chú vụ migration — giờ mình đi ngủ.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="life">
+        <div class="word-head">
+          <span class="num">22</span>
+          <h2>spoiler</h2>
+          <span class="ipa">/ˈspɔɪ.lər/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="spoiler">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">tiết lộ trước nội dung<span class="alt">nói trước đoạn kết hay chỗ bất ngờ cho người chưa xem, chưa đọc — mất hết cái hay; muốn kể thì rào trước một câu spoiler alert</span></p>
+        <p class="def">
+          A piece of information about how a story ends that ruins the surprise for someone who has not read or watched it yet.
+          <span class="def-vi hide-me">→ Một mẩu thông tin về chuyện kết thúc thế nào, làm mất luôn cái bất ngờ của người chưa đọc hay chưa xem.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">Don't open that thread before you finish season two — the top comment is a massive <b>spoiler</b>, and I'd rather you come across that scene on your own.
+              <span class="hide-me">→ Đừng mở cái thread đó trước khi cậu xem hết phần hai — bình luận trên cùng tiết lộ trước luôn đoạn hay nhất, mình muốn cậu tự bắt gặp cảnh đó hơn.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="life">
+        <div class="word-head">
+          <span class="num">23</span>
+          <h2>brunch</h2>
+          <span class="ipa">/brʌntʃ/ <em>noun (không đếm được)</em></span>
+          <button class="say" data-say="brunch">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">bữa sáng muộn kiêm bữa trưa<span class="alt">dậy muộn nên ăn luôn một bữa thay cả sáng cả trưa, tầm mười giờ tới trưa, thường là cuối tuần với bạn bè</span></p>
+        <p class="def">
+          A meal eaten late in the morning that takes the place of both breakfast and lunch, usually at the weekend.
+          <span class="def-vi hide-me">→ Bữa ăn vào lúc gần trưa, ăn thay cho cả bữa sáng lẫn bữa trưa, thường là vào cuối tuần.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">We slept in on Sunday and went for <b>brunch</b> at eleven instead of cooking.
+              <span class="hide-me">→ Chủ nhật bọn mình ngủ nướng, mười một giờ đi ăn brunch thay vì nấu.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="life">
+        <div class="word-head">
+          <span class="num">24</span>
+          <h2>jet lag</h2>
+          <span class="ipa">/ˈdʒet ˌlæɡ/ <em>noun (không đếm được)</em></span>
+          <button class="say" data-say="jet lag">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">mệt vì lệch múi giờ<span class="alt">bay qua mấy múi giờ, đồng hồ sinh học chưa theo kịp — đêm thì tỉnh như sáo, ban ngày thì buồn ngủ rũ, mất vài ngày mới lại bình thường</span></p>
+        <p class="def">
+          The tired, out-of-step feeling you get for a few days after flying across several time zones.
+          <span class="def-vi hide-me">→ Cái cảm giác mệt và lệch nhịp kéo dài vài ngày sau khi bay qua mấy múi giờ.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">The <b>jet lag</b> had me awake at four, so I slept in the next morning and missed standup.
+              <span class="hide-me">→ Lệch múi giờ làm tớ tỉnh từ bốn giờ, thế là sáng hôm sau ngủ nướng, trượt luôn buổi standup.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="word" data-cat="life">
+        <div class="word-head">
+          <span class="num">25</span>
+          <h2>layover</h2>
+          <span class="ipa">/ˈleɪ.əʊ.vər/ <em>noun (đếm được)</em></span>
+          <button class="say" data-say="layover">🔊</button>
+        </div>
+        <p class="vi-quick hide-me">chặng chờ nối chuyến<span class="alt">khoảng ngồi chờ giữa hai chuyến bay — vài tiếng thì ngồi sân bay, lâu hơn thì ra ngoài chơi được</span></p>
+        <p class="def">
+          The wait between two flights of the same trip, when you stay at the airport or go into the city before flying on.
+          <span class="def-vi hide-me">→ Khoảng chờ giữa hai chuyến bay của cùng một hành trình, lúc mình ở lại sân bay hoặc ra thành phố trước khi bay tiếp.</span>
+        </p>
+        <div class="rows">
+          <div class="r">
+            <span class="k">Câu thật</span>
+            <span class="v">I've got a six-hour <b>layover</b> in Taipei, so I might head out of the airport and find a bowl of noodles.
+              <span class="hide-me">→ Mình có chặng chờ nối chuyến sáu tiếng ở Đài Bắc, nên có thể rời sân bay ra ngoài tìm bát mì.</span></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- ══════ 4. TỰ KIỂM TRA ══════ -->
+
+      <h2>Tự kiểm tra — 9 câu</h2>
+      <p class="passage">
+        Trả lời trong đầu trước, rồi mới mở đáp án. Sai câu nào thì quay lên bảng đọc
+        lại đúng từ đó.
+      </p>
+
+      <ol>
+        <li>Chọn giới từ: <i>Could you reimburse me ___ the two extra licences?</i> (for / back / of)</li>
+        <li>Điền một từ: <i>The delete only marks the row — nothing actually leaves disk until ______ runs tonight.</i></li>
+        <li>Chọn từ: <i>The money sits in ______ until the first milestone is signed off, so neither side is holding it.</i> (escrow / deposit)</li>
+        <li>Sửa lỗi: <i>We are at impasse on the warranty clause, so legal wants to make an impasse meeting on Thursday.</i></li>
+        <li>Sửa lỗi: <i>Half the team is out, so we're picking up slack on code review this week.</i></li>
+        <li><i>layover</i> hay <i>lay over</i>? Và <code>in</code> hay <code>at</code>? <i>I've got a six-hour ______ ___ Taipei.</i></li>
+        <li>Sửa lỗi: <i>I'm jet lag after that flight, so I slept in and missed standup.</i></li>
+        <li>Chọn từ: <i>Renaming one field broke both services — the ______ between them is far too tight.</i> (coupling / cohesion / compaction)</li>
+        <li>Dịch sang tiếng Anh: “Cái licence đó năm ngoái trả tiền rồi, nhưng đó là chi phí chìm — chuyển sang bản open-source vẫn là chuyện khỏi phải cân nhắc.”</li>
+      </ol>
+
+      <details>
+        <summary>Đáp án</summary>
+        <ol>
+          <li><b>for</b> — theo sau <code>reimburse</code> là người thì giới từ là <i>for</i>: <i>reimburse me for the ticket</i>. <i>reimburse back</i> là thừa, vì bản thân từ đã mang nghĩa trả lại rồi.</li>
+          <li><b>compaction</b> — job chạy nền gộp file lại rồi bỏ bản ghi đã bị thay. Đừng viết <i>compression</i>: compression là nén cho nhỏ, chuyện khác hẳn.</li>
+          <li><b>escrow</b> — tiền do bên thứ ba trung lập giữ, chưa bên nào rút được. <i>deposit</i> là tiền đặt cọc <b>đã vào tay bên bán</b> rồi. Và nhớ cụm là <i>in escrow</i>, không có <i>an escrow</i>.</li>
+          <li><b>We are at an impasse on the warranty clause, so legal wants to break the impasse on Thursday.</b> — <code>impasse</code> đếm được nên phải có <i>an</i>; và cụm đúng là <i>reach / hit / be at / break an impasse</i>, không ai nói <i>make an impasse</i>.</li>
+          <li><b>…we're picking up the slack on code review…</b> — cụm luôn đủ <i>the</i>. Đừng lẫn với <i>cut sb some slack</i> (nới tay, thông cảm) — nghĩa gần như ngược lại.</li>
+          <li><b>a six-hour layover in Taipei</b> — danh từ viết liền một chữ <b>layover</b> (tách <i>lay over</i> chỉ khi là động từ), và <code>in</code> + thành phố; <code>at</code> thì phải là sân bay: <i>at Taipei airport</i>.</li>
+          <li><b>I'm jet-lagged after that flight…</b> — nói về người thì dùng tính từ có gạch nối <i>jet-lagged</i>. Danh từ <i>jet lag</i> không đếm được: <i>I have jet lag</i>, không phải <i>a jet lag</i>.</li>
+          <li><b>coupling</b> — độ phụ thuộc lẫn nhau giữa hai phần. <i>cohesion</i> là độ gắn kết <b>bên trong</b> một phần (không phải trái nghĩa của coupling — trái nghĩa là <i>decoupling</i>), còn <i>compaction</i> là chuyện gộp file dữ liệu.</li>
+          <li><b>We paid for that licence last year, but it's a sunk cost — moving to the open-source one is still a no-brainer.</b> — là <i>sunk</i>, không phải <i>sinked</i> hay <i>sinking</i> (<code>sink / sank / sunk</code>). Và khác <i>fixed cost</i> — fixed cost là khoản vẫn đang chi hằng tháng.</li>
+        </ol>
+      </details>
+
+      <div class="toolbar" style="margin-top: 28px">
+        <span class="hint" style="margin-left: 0"
+          >Nguồn: 2026-11-30 · 2026-12-01 · 2026-12-02 · 2026-12-03 · 2026-12-04 ·
+          Muốn chấm điểm và cập nhật lịch ôn thì gõ <code>/on-tap</code> hoặc
+          <code>/kiem-tra</code></span
+        >
+      </div>
+    </div>
+    <script src="../assets/lesson.js"></script>
+  </body>
+</html>
