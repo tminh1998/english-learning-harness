@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 370 từ đã học** · IT 148 · Business 148 · Life 74 · ad-hoc 0
+**Tổng: 375 từ đã học** · IT 150 · Business 150 · Life 75 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-04 (buổi #74 — bloat · spill · point of contact · sunk cost · layover)
+**Cập nhật:** 2026-12-08 (buổi #75 — supersede · clamp · circulate · slippage · tidy up)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -389,6 +389,11 @@
 | 368 | point of contact | points of contact, POC, single point of contact, contact, contact person | noun (đếm được) | Business | đầu mối liên hệ | 2026-12-04 | lesson |
 | 369 | sunk cost | sunk costs, sunk cost fallacy, sink, sank, sunk, sunken | noun (đếm được) | Business | chi phí chìm | 2026-12-04 | lesson |
 | 370 | layover | layovers, lay over, laid over, stopover, connecting flight | noun (đếm được) | Life | chặng chờ nối chuyến | 2026-12-04 | lesson |
+| 371 | supersede | supersedes, superseded, superseding, supersession, supersedure, supercede (viết sai) | verb | IT | thay thế, bản cũ hết hiệu lực | 2026-12-08 | lesson |
+| 372 | clamp | clamps, clamped, clamping, clamp down, clamp down on, a clamp, clamping | verb (cũng là noun) | IT | giới hạn giá trị trong một khoảng | 2026-12-08 | lesson |
+| 373 | circulate | circulates, circulated, circulating, circulation, recirculate, in circulation | verb | Business | gửi cho mọi người cùng xem | 2026-12-08 | lesson |
+| 374 | slippage | slip, slips, slipped, slipping, slippage in sth, schedule slippage, slippery | noun (không đếm được) | Business | trễ tiến độ | 2026-12-08 | lesson |
+| 375 | tidy up | tidies up, tidied up, tidying up, tidy, untidy, tidy away, a tidy-up | phrasal verb | Life | dọn dẹp cho gọn lại | 2026-12-08 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
