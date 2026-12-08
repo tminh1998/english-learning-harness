@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 375 từ đã học** · IT 150 · Business 150 · Life 75 · ad-hoc 0
+**Tổng: 380 từ đã học** · IT 152 · Business 152 · Life 76 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-08 (buổi #75 — supersede · clamp · circulate · slippage · tidy up)
+**Cập nhật:** 2026-12-09 (buổi #76 — flapping · parity · elaborate · reservations · get-together)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -394,6 +394,11 @@
 | 373 | circulate | circulates, circulated, circulating, circulation, recirculate, in circulation | verb | Business | gửi cho mọi người cùng xem | 2026-12-08 | lesson |
 | 374 | slippage | slip, slips, slipped, slipping, slippage in sth, schedule slippage, slippery | noun (không đếm được) | Business | trễ tiến độ | 2026-12-08 | lesson |
 | 375 | tidy up | tidies up, tidied up, tidying up, tidy, untidy, tidy away, a tidy-up | phrasal verb | Life | dọn dẹp cho gọn lại | 2026-12-08 | lesson |
+| 376 | flapping | flap, flaps, flapped, flapping detection, route flapping, flap damping | noun (dạng -ing của động từ flap) | IT | chập chờn, lên xuống liên tục | 2026-12-09 | lesson |
+| 377 | parity | feature parity, at parity, parity gap, parity bit, disparity | noun (không đếm được) | IT | ngang bằng về tính năng | 2026-12-09 | lesson |
+| 378 | elaborate | elaborates, elaborated, elaborating, elaboration, elaborately, elaborate (adj) | verb | Business | nói rõ thêm | 2026-12-09 | lesson |
+| 379 | reservations | reservation, reserve, reserved, unreserved, without reservation, make a reservation | noun (ở nghĩa này luôn số nhiều) | Business | điều còn băn khoăn, chưa yên tâm | 2026-12-09 | lesson |
+| 380 | get-together | get-togethers, get together (v), got together, getting together | noun (đếm được) | Life | buổi tụ họp | 2026-12-09 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

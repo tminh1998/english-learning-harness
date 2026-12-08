@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-08: 370 từ** — toàn bộ vốn từ trừ lô của bài 08/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-09: 375 từ** — toàn bộ vốn từ trừ lô của bài 09/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -79,7 +79,11 @@
 - hạn 2026-12-02 — coupling · compaction · counteroffer · impasse · spoiler
 - hạn 2026-12-03 — optimistic update · data lineage · liability · escrow · brunch
 - hạn 2026-12-04 — quiesce · fixture · confidentiality · pick up the slack · jet lag
+- hạn 2026-12-05 — bloat · spill · point of contact · sunk cost · layover
 - hạn 2026-12-09 — supersede · clamp · circulate · slippage · tidy up
+- hạn 2026-12-10 — flapping · parity · elaborate · reservations · get-together
+
+_Ghi chú 2026-12-09 (buổi #76; routine 7h sáng 08/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 08/12 (supersede · clamp · circulate · slippage · tidy up), phần B bốc bằng `sh tools/boc.sh` trúng creature of habit · on track · addendum · reconcile · turnkey · wrap up · fed up · headcount · outstanding · coalesce · walk back · milestone · read replica · iron out · call out · hand over · put off · postmortem · loop in · deprecate — "gặp lần cuối" dồn hết ở 30/10, **không trùng một từ nào** với phần B của 04/12 và 08/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc. (Dọn kèm: bổ sung dòng `hạn 2026-12-05` cho lô 04/12 — lần cập nhật trước bỏ sót dòng này, số tổng thì vẫn đúng.)_
 
 _Ghi chú 2026-12-08 (buổi #75; routine 7h sáng 07/12 soạn trước một ngày — buổi đầu chạy lịch mới T2–T6): phần A hỏi lại 5 từ của buổi 04/12 (bloat · spill · point of contact · sunk cost · layover), phần B bốc bằng `sh tools/boc.sh` trúng resilient · retrospective · align · spike · circuit breaker · backpressure · hotspot · sanity check · dogfooding · get the hang of · white-label · granular · sort out · roadmap · checksum · fan-out · chaos engineering · propagate · carve out · sleep in — "gặp lần cuối" dồn ở 29/10 và 30/10, **không trùng một từ nào** với phần B của 03/12 và 04/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc. Ngày 07/12 (Thứ Hai) không có bài: đổi cron sang `1-5` nên không còn lần chạy Chủ nhật soạn bài Thứ Hai._
 
@@ -554,6 +558,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | circulate | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
 | slippage | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
 | tidy up | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
+| flapping | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
+| parity | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
+| elaborate | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
+| reservations | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
+| get-together | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
 
 ## Đã thuộc (bậc 5, đúng)
 
