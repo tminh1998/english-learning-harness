@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 380 từ đã học** · IT 152 · Business 152 · Life 76 · ad-hoc 0
+**Tổng: 385 từ đã học** · IT 154 · Business 154 · Life 77 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-09 (buổi #76 — flapping · parity · elaborate · reservations · get-together)
+**Cập nhật:** 2026-12-10 (buổi #77 — percentile · obfuscate · second-guess · arbitration · drizzle)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -399,6 +399,11 @@
 | 378 | elaborate | elaborates, elaborated, elaborating, elaboration, elaborately, elaborate (adj) | verb | Business | nói rõ thêm | 2026-12-09 | lesson |
 | 379 | reservations | reservation, reserve, reserved, unreserved, without reservation, make a reservation | noun (ở nghĩa này luôn số nhiều) | Business | điều còn băn khoăn, chưa yên tâm | 2026-12-09 | lesson |
 | 380 | get-together | get-togethers, get together (v), got together, getting together | noun (đếm được) | Life | buổi tụ họp | 2026-12-09 | lesson |
+| 381 | percentile | percentiles, percentile rank, the 95th percentile, p95, p99, percentile-based | noun (đếm được) | IT | phân vị — p95 là mốc mà 95% số đo nằm dưới | 2026-12-10 | lesson |
+| 382 | obfuscate | obfuscates, obfuscated, obfuscating, obfuscation, obfuscator, deobfuscate | verb | IT | làm rối cho khó đọc | 2026-12-10 | lesson |
+| 383 | second-guess | second-guesses, second-guessed, second-guessing, second guess (n), no second-guessing | verb | Business | nghi lại quyết định đã chốt | 2026-12-10 | lesson |
+| 384 | arbitration | arbitrate, arbitrated, arbitrator, arbitral, binding arbitration, arbitration clause | noun (không đếm được) | Business | phân xử bằng trọng tài | 2026-12-10 | lesson |
+| 385 | drizzle | drizzles, drizzled, drizzling, drizzly, a light drizzle | noun (cũng là verb) | Life | mưa phùn, mưa lâm thâm | 2026-12-10 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

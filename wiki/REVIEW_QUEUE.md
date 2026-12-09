@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-09: 375 từ** — toàn bộ vốn từ trừ lô của bài 09/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-10: 380 từ** — toàn bộ vốn từ trừ lô của bài 10/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -82,6 +82,9 @@
 - hạn 2026-12-05 — bloat · spill · point of contact · sunk cost · layover
 - hạn 2026-12-09 — supersede · clamp · circulate · slippage · tidy up
 - hạn 2026-12-10 — flapping · parity · elaborate · reservations · get-together
+- hạn 2026-12-11 — percentile · obfuscate · second-guess · arbitration · drizzle
+
+_Ghi chú 2026-12-10 (buổi #77; routine 7h sáng 09/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 09/12 (flapping · parity · elaborate · reservations · get-together), phần B bốc bằng `sh tools/boc.sh` trúng prorate · watchdog · take ownership · verbose · expedite · workaround · clobber · backoff · comfort food · spin up · regression · come across · red tape · minutes · power nap · bus factor · de-risk · tentative · stipulate · cutover — "gặp lần cuối" dồn hết ở 02/11, **không trùng một từ nào** với phần B của 08/12 và 09/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Không từ nào lên bậc._
 
 _Ghi chú 2026-12-09 (buổi #76; routine 7h sáng 08/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 08/12 (supersede · clamp · circulate · slippage · tidy up), phần B bốc bằng `sh tools/boc.sh` trúng creature of habit · on track · addendum · reconcile · turnkey · wrap up · fed up · headcount · outstanding · coalesce · walk back · milestone · read replica · iron out · call out · hand over · put off · postmortem · loop in · deprecate — "gặp lần cuối" dồn hết ở 30/10, **không trùng một từ nào** với phần B của 04/12 và 08/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc. (Dọn kèm: bổ sung dòng `hạn 2026-12-05` cho lô 04/12 — lần cập nhật trước bỏ sót dòng này, số tổng thì vẫn đúng.)_
 
@@ -563,6 +566,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | elaborate | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
 | reservations | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
 | get-together | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
+| percentile | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
+| obfuscate | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
+| second-guess | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
+| arbitration | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
+| drizzle | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
 
 ## Đã thuộc (bậc 5, đúng)
 
