@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-10: 380 từ** — toàn bộ vốn từ trừ lô của bài 10/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-11: 385 từ** — toàn bộ vốn từ trừ lô của bài 11/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -83,6 +83,9 @@
 - hạn 2026-12-09 — supersede · clamp · circulate · slippage · tidy up
 - hạn 2026-12-10 — flapping · parity · elaborate · reservations · get-together
 - hạn 2026-12-11 — percentile · obfuscate · second-guess · arbitration · drizzle
+- hạn 2026-12-12 — cursor pagination · nondeterministic · flesh out · recourse · sore throat
+
+_Ghi chú 2026-12-11 (buổi #78; routine 7h sáng 10/12 soạn trước một ngày — Thứ Sáu, bài cuối của tuần W50): phần A hỏi lại 5 từ của buổi 10/12 (percentile · obfuscate · second-guess · arbitration · drizzle), phần B bốc bằng `sh tools/boc.sh` trúng thrash · idle · commute · prioritize · transitive dependency · takeaway · fleet · deep dive · stakeholder · draw the line · nail down · culprit · rain check · onus · tree shaking · stub · stale · single point of failure · shard · on the same page — "gặp lần cuối" dồn hết ở 02/11 và 03/11, **không trùng một từ nào** với phần B của 09/12 và 10/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET` (125 chỗ khớp). Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-10 (buổi #77; routine 7h sáng 09/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 09/12 (flapping · parity · elaborate · reservations · get-together), phần B bốc bằng `sh tools/boc.sh` trúng prorate · watchdog · take ownership · verbose · expedite · workaround · clobber · backoff · comfort food · spin up · regression · come across · red tape · minutes · power nap · bus factor · de-risk · tentative · stipulate · cutover — "gặp lần cuối" dồn hết ở 02/11, **không trùng một từ nào** với phần B của 08/12 và 09/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Không từ nào lên bậc._
 
@@ -571,6 +574,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | second-guess | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
 | arbitration | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
 | drizzle | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
+| cursor pagination | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
+| nondeterministic | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
+| flesh out | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
+| recourse | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
+| sore throat | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
 
 ## Đã thuộc (bậc 5, đúng)
 

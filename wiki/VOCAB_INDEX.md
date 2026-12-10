@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 385 từ đã học** · IT 154 · Business 154 · Life 77 · ad-hoc 0
+**Tổng: 390 từ đã học** · IT 156 · Business 156 · Life 78 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-10 (buổi #77 — percentile · obfuscate · second-guess · arbitration · drizzle)
+**Cập nhật:** 2026-12-11 (buổi #78 — cursor pagination · nondeterministic · flesh out · recourse · sore throat)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -404,6 +404,11 @@
 | 383 | second-guess | second-guesses, second-guessed, second-guessing, second guess (n), no second-guessing | verb | Business | nghi lại quyết định đã chốt | 2026-12-10 | lesson |
 | 384 | arbitration | arbitrate, arbitrated, arbitrator, arbitral, binding arbitration, arbitration clause | noun (không đếm được) | Business | phân xử bằng trọng tài | 2026-12-10 | lesson |
 | 385 | drizzle | drizzles, drizzled, drizzling, drizzly, a light drizzle | noun (cũng là verb) | Life | mưa phùn, mưa lâm thâm | 2026-12-10 | lesson |
+| 386 | cursor pagination | cursor, cursors, cursor-based, keyset pagination, paginate, paginated, paginating, page token | noun (không đếm được) | IT | phân trang bằng cursor | 2026-12-11 | lesson |
+| 387 | nondeterministic | non-deterministic, nondeterminism, nondeterministically, deterministic, determinism, determine | adjective | IT | chạy lại ra kết quả khác, không đơn định | 2026-12-11 | lesson |
+| 388 | flesh out | fleshes out, fleshed out, fleshing out, flesh sth out, a fleshed-out draft, needs fleshing out | phrasal verb (tách được) | Business | thêm chi tiết cho đủ | 2026-12-11 | lesson |
+| 389 | recourse | have recourse to, without recourse, legal recourse, no recourse, non-recourse, recourse loan | noun (không đếm được) | Business | quyền truy đòi | 2026-12-11 | lesson |
+| 390 | sore throat | sore, soreness, sore muscles, sore eyes, a sore loser, throat, clear your throat | noun (đếm được) | Life | đau họng | 2026-12-11 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
