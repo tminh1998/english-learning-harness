@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-11: 385 từ** — toàn bộ vốn từ trừ lô của bài 11/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-14: 390 từ** — toàn bộ vốn từ trừ lô của bài 14/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -84,6 +84,9 @@
 - hạn 2026-12-10 — flapping · parity · elaborate · reservations · get-together
 - hạn 2026-12-11 — percentile · obfuscate · second-guess · arbitration · drizzle
 - hạn 2026-12-12 — cursor pagination · nondeterministic · flesh out · recourse · sore throat
+- hạn 2026-12-15 — readiness probe · least privilege · amend · leverage · shiver
+
+_Ghi chú 2026-12-14 (buổi #79; routine 7h sáng 11/12 soạn trước một ngày — Thứ Sáu soạn luôn bài Thứ Hai, bài mở tuần W51): phần A hỏi lại 5 từ của buổi 11/12 (cursor pagination · nondeterministic · flesh out · recourse · sore throat), phần B bốc bằng `sh tools/boc.sh` trúng drift · sound out · onboarding · thundering herd · toil · bandwidth · declutter · stuffed · leftovers · cabin fever · overrun · churn · off the table · preflight · split the difference · potluck · circle back · sidecar · deliverable · truncate — "gặp lần cuối" dồn hết ở 03/11 và 04/11, **không trùng một từ nào** với phần B của 10/12 và 11/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-11 (buổi #78; routine 7h sáng 10/12 soạn trước một ngày — Thứ Sáu, bài cuối của tuần W50): phần A hỏi lại 5 từ của buổi 10/12 (percentile · obfuscate · second-guess · arbitration · drizzle), phần B bốc bằng `sh tools/boc.sh` trúng thrash · idle · commute · prioritize · transitive dependency · takeaway · fleet · deep dive · stakeholder · draw the line · nail down · culprit · rain check · onus · tree shaking · stub · stale · single point of failure · shard · on the same page — "gặp lần cuối" dồn hết ở 02/11 và 03/11, **không trùng một từ nào** với phần B của 09/12 và 10/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET` (125 chỗ khớp). Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
@@ -579,6 +582,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | flesh out | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
 | recourse | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
 | sore throat | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
+| readiness probe | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
+| least privilege | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
+| amend | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
+| leverage | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
+| shiver | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
 
 ## Đã thuộc (bậc 5, đúng)
 

@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 390 từ đã học** · IT 156 · Business 156 · Life 78 · ad-hoc 0
+**Tổng: 395 từ đã học** · IT 158 · Business 158 · Life 79 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-11 (buổi #78 — cursor pagination · nondeterministic · flesh out · recourse · sore throat)
+**Cập nhật:** 2026-12-14 (buổi #79 — readiness probe · least privilege · amend · leverage · shiver)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -409,6 +409,11 @@
 | 388 | flesh out | fleshes out, fleshed out, fleshing out, flesh sth out, a fleshed-out draft, needs fleshing out | phrasal verb (tách được) | Business | thêm chi tiết cho đủ | 2026-12-11 | lesson |
 | 389 | recourse | have recourse to, without recourse, legal recourse, no recourse, non-recourse, recourse loan | noun (không đếm được) | Business | quyền truy đòi | 2026-12-11 | lesson |
 | 390 | sore throat | sore, soreness, sore muscles, sore eyes, a sore loser, throat, clear your throat | noun (đếm được) | Life | đau họng | 2026-12-11 | lesson |
+| 391 | readiness probe | readiness probes, readiness, ready, readiness check, readiness endpoint, liveness probe, startup probe, probe, health check | noun (đếm được) | IT | dò xem service đã sẵn sàng nhận request chưa | 2026-12-14 | lesson |
+| 392 | least privilege | least-privilege, principle of least privilege, PoLP, privilege, privileges, privileged, over-privileged, privilege escalation, deny by default | noun (không đếm được) | IT | nguyên tắc đặc quyền tối thiểu | 2026-12-14 | lesson |
+| 393 | amend | amends, amended, amending, amendment, amendments, an amended draft, as amended, make amends | verb | Business | sửa đổi bản đã ký | 2026-12-14 | lesson |
+| 394 | leverage | leverages, leveraged, leveraging, leverage over sb, bargaining leverage, high-leverage, lever, leveraged buyout | verb (cũng là noun không đếm được) | Business | tận dụng cái đang có / thế mạnh khi mặc cả | 2026-12-14 | lesson |
+| 395 | shiver | shivers, shivered, shivering, shivery, a shiver down your spine, give sb the shivers, shudder, tremble | verb (cũng là noun đếm được) | Life | run vì lạnh / rùng mình | 2026-12-14 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
