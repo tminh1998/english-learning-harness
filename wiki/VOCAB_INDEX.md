@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 395 từ đã học** · IT 158 · Business 158 · Life 79 · ad-hoc 0
+**Tổng: 400 từ đã học** · IT 160 · Business 160 · Life 80 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-14 (buổi #79 — readiness probe · least privilege · amend · leverage · shiver)
+**Cập nhật:** 2026-12-15 (buổi #80 — rotate · prune · chime in · earmark · haggle)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -414,6 +414,11 @@
 | 393 | amend | amends, amended, amending, amendment, amendments, an amended draft, as amended, make amends | verb | Business | sửa đổi bản đã ký | 2026-12-14 | lesson |
 | 394 | leverage | leverages, leveraged, leveraging, leverage over sb, bargaining leverage, high-leverage, lever, leveraged buyout | verb (cũng là noun không đếm được) | Business | tận dụng cái đang có / thế mạnh khi mặc cả | 2026-12-14 | lesson |
 | 395 | shiver | shivers, shivered, shivering, shivery, a shiver down your spine, give sb the shivers, shudder, tremble | verb (cũng là noun đếm được) | Life | run vì lạnh / rùng mình | 2026-12-14 | lesson |
+| 396 | rotate | rotates, rotated, rotating, rotation, rotational, rotate out, rotate in, key rotation, log rotation, auto-rotate | verb | IT | đổi key định kỳ / luân chuyển log | 2026-12-15 | lesson |
+| 397 | prune | prunes, pruned, pruning, pruner, prune back, prune down, auto-prune, a prune | verb | IT | tỉa bớt phần đã hết việc | 2026-12-15 | lesson |
+| 398 | chime in | chimes in, chimed in, chiming in, chime in with, chime in on, chime | phrasal verb | Business | góp thêm một câu | 2026-12-15 | lesson |
+| 399 | earmark | earmarks, earmarked, earmarking, earmarked for, an earmark, ear, mark | verb | Business | dành riêng tiền, người cho một việc | 2026-12-15 | lesson |
+| 400 | haggle | haggles, haggled, haggling, haggler, haggle over, haggle down, a haggle | verb | Life | mặc cả giá | 2026-12-15 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
