@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-16: 400 từ** — toàn bộ vốn từ trừ lô của bài 16/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-16: 375 từ** — toàn bộ vốn từ trừ lô của bài 16/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -80,25 +80,17 @@
 - hạn 2026-12-03 — optimistic update · data lineage · liability · escrow · brunch
 - hạn 2026-12-04 — quiesce · fixture · confidentiality · pick up the slack · jet lag
 - hạn 2026-12-05 — bloat · spill · point of contact · sunk cost · layover
-- hạn 2026-12-09 — supersede · clamp · circulate · slippage · tidy up
-- hạn 2026-12-10 — flapping · parity · elaborate · reservations · get-together
-- hạn 2026-12-11 — percentile · obfuscate · second-guess · arbitration · drizzle
-- hạn 2026-12-12 — cursor pagination · nondeterministic · flesh out · recourse · sore throat
-- hạn 2026-12-15 — readiness probe · least privilege · amend · leverage · shiver
 - hạn 2026-12-16 — rotate · prune · chime in · earmark · haggle
 - hạn 2026-12-17 — cascade · poll · stall · itemize · queasy
 
-_Ghi chú 2026-12-16 (buổi #81; routine 7h sáng 15/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 15/12 (rotate · prune · chime in · earmark · haggle), phần B bốc bằng `sh tools/boc.sh` trúng footprint · strangler fig · scale back · catch up · homesick · instrument · renewal · backport · procurement · overhead · stateless · in the weeds · flame graph · guardrail · cut it close · push back · bottom line · on the hook · gold-plating · discrepancy — "gặp lần cuối" dồn hết ở 12/11, **không trùng một từ nào** với phần B của 14/12 và 15/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
+_Ghi chú 2026-12-15 (xoá bài): xoá hẳn bài 08/12 → 11/12 và 14/12 theo yêu cầu người học — gỡ 25 dòng của 5 lô đó khỏi bảng và khỏi danh sách tới hạn (còn 375 từ quá hạn). Bài 15/12 đổi phần A sang 5 từ buổi 04/12 và bốc lại phần B bằng `sh tools/boc.sh 2026-12-15`; bài 16/12 bốc lại phần B bằng `sh tools/boc.sh 2026-12-16`. Không từ nào lên bậc._
 
-_Ghi chú 2026-12-14 (buổi #79; routine 7h sáng 11/12 soạn trước một ngày — Thứ Sáu soạn luôn bài Thứ Hai, bài mở tuần W51): phần A hỏi lại 5 từ của buổi 11/12 (cursor pagination · nondeterministic · flesh out · recourse · sore throat), phần B bốc bằng `sh tools/boc.sh` trúng drift · sound out · onboarding · thundering herd · toil · bandwidth · declutter · stuffed · leftovers · cabin fever · overrun · churn · off the table · preflight · split the difference · potluck · circle back · sidecar · deliverable · truncate — "gặp lần cuối" dồn hết ở 03/11 và 04/11, **không trùng một từ nào** với phần B của 10/12 và 11/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
+_Ghi chú 2026-12-16 (buổi #76; routine 7h sáng 15/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 15/12 (rotate · prune · chime in · earmark · haggle), phần B bốc bằng `sh tools/boc.sh` trúng iron out · turnkey · on track · hand over · loop in · read replica · deprecate · coalesce · addendum · put off · fed up · creature of habit · call out · fan-out · postmortem · wrap up · sleep in · outstanding · propagate · milestone — **bốc lại 2026-12-15** sau khi xoá bài 08/12 → 11/12 và 14/12, không trùng một từ nào với phần B của 15/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
-_Ghi chú 2026-12-11 (buổi #78; routine 7h sáng 10/12 soạn trước một ngày — Thứ Sáu, bài cuối của tuần W50): phần A hỏi lại 5 từ của buổi 10/12 (percentile · obfuscate · second-guess · arbitration · drizzle), phần B bốc bằng `sh tools/boc.sh` trúng thrash · idle · commute · prioritize · transitive dependency · takeaway · fleet · deep dive · stakeholder · draw the line · nail down · culprit · rain check · onus · tree shaking · stub · stale · single point of failure · shard · on the same page — "gặp lần cuối" dồn hết ở 02/11 và 03/11, **không trùng một từ nào** với phần B của 09/12 và 10/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET` (125 chỗ khớp). Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
-_Ghi chú 2026-12-10 (buổi #77; routine 7h sáng 09/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 09/12 (flapping · parity · elaborate · reservations · get-together), phần B bốc bằng `sh tools/boc.sh` trúng prorate · watchdog · take ownership · verbose · expedite · workaround · clobber · backoff · comfort food · spin up · regression · come across · red tape · minutes · power nap · bus factor · de-risk · tentative · stipulate · cutover — "gặp lần cuối" dồn hết ở 02/11, **không trùng một từ nào** với phần B của 08/12 và 09/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Không từ nào lên bậc._
 
-_Ghi chú 2026-12-09 (buổi #76; routine 7h sáng 08/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 08/12 (supersede · clamp · circulate · slippage · tidy up), phần B bốc bằng `sh tools/boc.sh` trúng creature of habit · on track · addendum · reconcile · turnkey · wrap up · fed up · headcount · outstanding · coalesce · walk back · milestone · read replica · iron out · call out · hand over · put off · postmortem · loop in · deprecate — "gặp lần cuối" dồn hết ở 30/10, **không trùng một từ nào** với phần B của 04/12 và 08/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc. (Dọn kèm: bổ sung dòng `hạn 2026-12-05` cho lô 04/12 — lần cập nhật trước bỏ sót dòng này, số tổng thì vẫn đúng.)_
 
-_Ghi chú 2026-12-08 (buổi #75; routine 7h sáng 07/12 soạn trước một ngày — buổi đầu chạy lịch mới T2–T6): phần A hỏi lại 5 từ của buổi 04/12 (bloat · spill · point of contact · sunk cost · layover), phần B bốc bằng `sh tools/boc.sh` trúng resilient · retrospective · align · spike · circuit breaker · backpressure · hotspot · sanity check · dogfooding · get the hang of · white-label · granular · sort out · roadmap · checksum · fan-out · chaos engineering · propagate · carve out · sleep in — "gặp lần cuối" dồn ở 29/10 và 30/10, **không trùng một từ nào** với phần B của 03/12 và 04/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc. Ngày 07/12 (Thứ Hai) không có bài: đổi cron sang `1-5` nên không còn lần chạy Chủ nhật soạn bài Thứ Hai._
+
 
 _Ghi chú 2026-12-03 (buổi #73; routine 7h sáng 02/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 02/12 (optimistic update · data lineage · liability · escrow · brunch), phần B bốc bằng `sh tools/boc.sh` trúng outbox · chores · pitch · downstream · lead time · rubber-stamp · action item · accommodate · firm up · play it by ear · breaking change · feature flag · saturation · window shopping · technical debt · skew · chip in · bulkhead · audit trail · settle in — **không trùng một từ nào** với phần B của 01/12 và 02/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET`. Không từ nào lên bậc._
 
@@ -566,31 +558,6 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | point of contact | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
 | sunk cost | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
 | layover | 1 | 2026-12-05 | 0 | 0 | 2026-12-04 |
-| supersede | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
-| clamp | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
-| circulate | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
-| slippage | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
-| tidy up | 1 | 2026-12-09 | 0 | 0 | 2026-12-08 |
-| flapping | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
-| parity | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
-| elaborate | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
-| reservations | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
-| get-together | 1 | 2026-12-10 | 0 | 0 | 2026-12-09 |
-| percentile | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
-| obfuscate | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
-| second-guess | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
-| arbitration | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
-| drizzle | 1 | 2026-12-11 | 0 | 0 | 2026-12-10 |
-| cursor pagination | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
-| nondeterministic | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
-| flesh out | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
-| recourse | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
-| sore throat | 1 | 2026-12-12 | 0 | 0 | 2026-12-11 |
-| readiness probe | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
-| least privilege | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
-| amend | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
-| leverage | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
-| shiver | 1 | 2026-12-15 | 0 | 0 | 2026-12-14 |
 | rotate | 1 | 2026-12-16 | 0 | 0 | 2026-12-15 |
 | prune | 1 | 2026-12-16 | 0 | 0 | 2026-12-15 |
 | chime in | 1 | 2026-12-16 | 0 | 0 | 2026-12-15 |

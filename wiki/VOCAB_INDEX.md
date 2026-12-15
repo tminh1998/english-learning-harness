@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 405 từ đã học** · IT 162 · Business 162 · Life 81 · ad-hoc 0
+**Tổng: 380 từ đã học** · IT 152 · Business 152 · Life 76 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-16 (buổi #81 — cascade · poll · stall · itemize · queasy)
+**Cập nhật:** 2026-12-16 (buổi #76 — cascade · poll · stall · itemize · queasy)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -389,41 +389,16 @@
 | 368 | point of contact | points of contact, POC, single point of contact, contact, contact person | noun (đếm được) | Business | đầu mối liên hệ | 2026-12-04 | lesson |
 | 369 | sunk cost | sunk costs, sunk cost fallacy, sink, sank, sunk, sunken | noun (đếm được) | Business | chi phí chìm | 2026-12-04 | lesson |
 | 370 | layover | layovers, lay over, laid over, stopover, connecting flight | noun (đếm được) | Life | chặng chờ nối chuyến | 2026-12-04 | lesson |
-| 371 | supersede | supersedes, superseded, superseding, supersession, supersedure, supercede (viết sai) | verb | IT | thay thế, bản cũ hết hiệu lực | 2026-12-08 | lesson |
-| 372 | clamp | clamps, clamped, clamping, clamp down, clamp down on, a clamp, clamping | verb (cũng là noun) | IT | giới hạn giá trị trong một khoảng | 2026-12-08 | lesson |
-| 373 | circulate | circulates, circulated, circulating, circulation, recirculate, in circulation | verb | Business | gửi cho mọi người cùng xem | 2026-12-08 | lesson |
-| 374 | slippage | slip, slips, slipped, slipping, slippage in sth, schedule slippage, slippery | noun (không đếm được) | Business | trễ tiến độ | 2026-12-08 | lesson |
-| 375 | tidy up | tidies up, tidied up, tidying up, tidy, untidy, tidy away, a tidy-up | phrasal verb | Life | dọn dẹp cho gọn lại | 2026-12-08 | lesson |
-| 376 | flapping | flap, flaps, flapped, flapping detection, route flapping, flap damping | noun (dạng -ing của động từ flap) | IT | chập chờn, lên xuống liên tục | 2026-12-09 | lesson |
-| 377 | parity | feature parity, at parity, parity gap, parity bit, disparity | noun (không đếm được) | IT | ngang bằng về tính năng | 2026-12-09 | lesson |
-| 378 | elaborate | elaborates, elaborated, elaborating, elaboration, elaborately, elaborate (adj) | verb | Business | nói rõ thêm | 2026-12-09 | lesson |
-| 379 | reservations | reservation, reserve, reserved, unreserved, without reservation, make a reservation | noun (ở nghĩa này luôn số nhiều) | Business | điều còn băn khoăn, chưa yên tâm | 2026-12-09 | lesson |
-| 380 | get-together | get-togethers, get together (v), got together, getting together | noun (đếm được) | Life | buổi tụ họp | 2026-12-09 | lesson |
-| 381 | percentile | percentiles, percentile rank, the 95th percentile, p95, p99, percentile-based | noun (đếm được) | IT | phân vị — p95 là mốc mà 95% số đo nằm dưới | 2026-12-10 | lesson |
-| 382 | obfuscate | obfuscates, obfuscated, obfuscating, obfuscation, obfuscator, deobfuscate | verb | IT | làm rối cho khó đọc | 2026-12-10 | lesson |
-| 383 | second-guess | second-guesses, second-guessed, second-guessing, second guess (n), no second-guessing | verb | Business | nghi lại quyết định đã chốt | 2026-12-10 | lesson |
-| 384 | arbitration | arbitrate, arbitrated, arbitrator, arbitral, binding arbitration, arbitration clause | noun (không đếm được) | Business | phân xử bằng trọng tài | 2026-12-10 | lesson |
-| 385 | drizzle | drizzles, drizzled, drizzling, drizzly, a light drizzle | noun (cũng là verb) | Life | mưa phùn, mưa lâm thâm | 2026-12-10 | lesson |
-| 386 | cursor pagination | cursor, cursors, cursor-based, keyset pagination, paginate, paginated, paginating, page token | noun (không đếm được) | IT | phân trang bằng cursor | 2026-12-11 | lesson |
-| 387 | nondeterministic | non-deterministic, nondeterminism, nondeterministically, deterministic, determinism, determine | adjective | IT | chạy lại ra kết quả khác, không đơn định | 2026-12-11 | lesson |
-| 388 | flesh out | fleshes out, fleshed out, fleshing out, flesh sth out, a fleshed-out draft, needs fleshing out | phrasal verb (tách được) | Business | thêm chi tiết cho đủ | 2026-12-11 | lesson |
-| 389 | recourse | have recourse to, without recourse, legal recourse, no recourse, non-recourse, recourse loan | noun (không đếm được) | Business | quyền truy đòi | 2026-12-11 | lesson |
-| 390 | sore throat | sore, soreness, sore muscles, sore eyes, a sore loser, throat, clear your throat | noun (đếm được) | Life | đau họng | 2026-12-11 | lesson |
-| 391 | readiness probe | readiness probes, readiness, ready, readiness check, readiness endpoint, liveness probe, startup probe, probe, health check | noun (đếm được) | IT | dò xem service đã sẵn sàng nhận request chưa | 2026-12-14 | lesson |
-| 392 | least privilege | least-privilege, principle of least privilege, PoLP, privilege, privileges, privileged, over-privileged, privilege escalation, deny by default | noun (không đếm được) | IT | nguyên tắc đặc quyền tối thiểu | 2026-12-14 | lesson |
-| 393 | amend | amends, amended, amending, amendment, amendments, an amended draft, as amended, make amends | verb | Business | sửa đổi bản đã ký | 2026-12-14 | lesson |
-| 394 | leverage | leverages, leveraged, leveraging, leverage over sb, bargaining leverage, high-leverage, lever, leveraged buyout | verb (cũng là noun không đếm được) | Business | tận dụng cái đang có / thế mạnh khi mặc cả | 2026-12-14 | lesson |
-| 395 | shiver | shivers, shivered, shivering, shivery, a shiver down your spine, give sb the shivers, shudder, tremble | verb (cũng là noun đếm được) | Life | run vì lạnh / rùng mình | 2026-12-14 | lesson |
-| 396 | rotate | rotates, rotated, rotating, rotation, rotational, rotate out, rotate in, key rotation, log rotation, auto-rotate | verb | IT | đổi key định kỳ / luân chuyển log | 2026-12-15 | lesson |
-| 397 | prune | prunes, pruned, pruning, pruner, prune back, prune down, auto-prune, a prune | verb | IT | tỉa bớt phần đã hết việc | 2026-12-15 | lesson |
-| 398 | chime in | chimes in, chimed in, chiming in, chime in with, chime in on, chime | phrasal verb | Business | góp thêm một câu | 2026-12-15 | lesson |
-| 399 | earmark | earmarks, earmarked, earmarking, earmarked for, an earmark, ear, mark | verb | Business | dành riêng tiền, người cho một việc | 2026-12-15 | lesson |
-| 400 | haggle | haggles, haggled, haggling, haggler, haggle over, haggle down, a haggle | verb | Life | mặc cả giá | 2026-12-15 | lesson |
-| 401 | cascade | cascades, cascaded, cascading, cascading failure, cascade delete, on delete cascade, a cascade of sth | verb (cũng là noun đếm được) | IT | đổ dây chuyền theo nhau / lan xuống hết cấp dưới | 2026-12-16 | lesson |
-| 402 | poll | polls, polled, polling, poller, polling interval, long polling, poll for sth, a poll | verb (cũng là noun đếm được) | IT | gọi hỏi lại theo chu kỳ / cuộc thăm dò ý kiến | 2026-12-16 | lesson |
-| 403 | stall | stalls, stalled, stalling, stall for time, stalling tactics, a stall, stall out | verb (cũng là noun đếm được) | Business | khựng lại giữa chừng / câu giờ | 2026-12-16 | lesson |
-| 404 | itemize | itemizes, itemized, itemizing, itemise, itemised, itemization, itemized invoice, line item | verb | Business | liệt kê từng khoản | 2026-12-16 | lesson |
-| 405 | queasy | queasier, queasiest, queasiness, queasily, feel queasy, queasy about sth | adjective | Life | nôn nao trong bụng | 2026-12-16 | lesson |
+| 371 | rotate | rotates, rotated, rotating, rotation, rotational, rotate out, rotate in, key rotation, log rotation, auto-rotate | verb | IT | đổi key định kỳ / luân chuyển log | 2026-12-15 | lesson |
+| 372 | prune | prunes, pruned, pruning, pruner, prune back, prune down, auto-prune, a prune | verb | IT | tỉa bớt phần đã hết việc | 2026-12-15 | lesson |
+| 373 | chime in | chimes in, chimed in, chiming in, chime in with, chime in on, chime | phrasal verb | Business | góp thêm một câu | 2026-12-15 | lesson |
+| 374 | earmark | earmarks, earmarked, earmarking, earmarked for, an earmark, ear, mark | verb | Business | dành riêng tiền, người cho một việc | 2026-12-15 | lesson |
+| 375 | haggle | haggles, haggled, haggling, haggler, haggle over, haggle down, a haggle | verb | Life | mặc cả giá | 2026-12-15 | lesson |
+| 376 | cascade | cascades, cascaded, cascading, cascading failure, cascade delete, on delete cascade, a cascade of sth | verb (cũng là noun đếm được) | IT | đổ dây chuyền theo nhau / lan xuống hết cấp dưới | 2026-12-16 | lesson |
+| 377 | poll | polls, polled, polling, poller, polling interval, long polling, poll for sth, a poll | verb (cũng là noun đếm được) | IT | gọi hỏi lại theo chu kỳ / cuộc thăm dò ý kiến | 2026-12-16 | lesson |
+| 378 | stall | stalls, stalled, stalling, stall for time, stalling tactics, a stall, stall out | verb (cũng là noun đếm được) | Business | khựng lại giữa chừng / câu giờ | 2026-12-16 | lesson |
+| 379 | itemize | itemizes, itemized, itemizing, itemise, itemised, itemization, itemized invoice, line item | verb | Business | liệt kê từng khoản | 2026-12-16 | lesson |
+| 380 | queasy | queasier, queasiest, queasiness, queasily, feel queasy, queasy about sth | adjective | Life | nôn nao trong bụng | 2026-12-16 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
