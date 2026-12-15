@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 400 từ đã học** · IT 160 · Business 160 · Life 80 · ad-hoc 0
+**Tổng: 405 từ đã học** · IT 162 · Business 162 · Life 81 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-15 (buổi #80 — rotate · prune · chime in · earmark · haggle)
+**Cập nhật:** 2026-12-16 (buổi #81 — cascade · poll · stall · itemize · queasy)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -419,6 +419,11 @@
 | 398 | chime in | chimes in, chimed in, chiming in, chime in with, chime in on, chime | phrasal verb | Business | góp thêm một câu | 2026-12-15 | lesson |
 | 399 | earmark | earmarks, earmarked, earmarking, earmarked for, an earmark, ear, mark | verb | Business | dành riêng tiền, người cho một việc | 2026-12-15 | lesson |
 | 400 | haggle | haggles, haggled, haggling, haggler, haggle over, haggle down, a haggle | verb | Life | mặc cả giá | 2026-12-15 | lesson |
+| 401 | cascade | cascades, cascaded, cascading, cascading failure, cascade delete, on delete cascade, a cascade of sth | verb (cũng là noun đếm được) | IT | đổ dây chuyền theo nhau / lan xuống hết cấp dưới | 2026-12-16 | lesson |
+| 402 | poll | polls, polled, polling, poller, polling interval, long polling, poll for sth, a poll | verb (cũng là noun đếm được) | IT | gọi hỏi lại theo chu kỳ / cuộc thăm dò ý kiến | 2026-12-16 | lesson |
+| 403 | stall | stalls, stalled, stalling, stall for time, stalling tactics, a stall, stall out | verb (cũng là noun đếm được) | Business | khựng lại giữa chừng / câu giờ | 2026-12-16 | lesson |
+| 404 | itemize | itemizes, itemized, itemizing, itemise, itemised, itemization, itemized invoice, line item | verb | Business | liệt kê từng khoản | 2026-12-16 | lesson |
+| 405 | queasy | queasier, queasiest, queasiness, queasily, feel queasy, queasy about sth | adjective | Life | nôn nao trong bụng | 2026-12-16 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

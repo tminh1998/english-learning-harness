@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-15: 395 từ** — toàn bộ vốn từ trừ lô của bài 15/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-16: 400 từ** — toàn bộ vốn từ trừ lô của bài 16/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -86,6 +86,9 @@
 - hạn 2026-12-12 — cursor pagination · nondeterministic · flesh out · recourse · sore throat
 - hạn 2026-12-15 — readiness probe · least privilege · amend · leverage · shiver
 - hạn 2026-12-16 — rotate · prune · chime in · earmark · haggle
+- hạn 2026-12-17 — cascade · poll · stall · itemize · queasy
+
+_Ghi chú 2026-12-16 (buổi #81; routine 7h sáng 15/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 15/12 (rotate · prune · chime in · earmark · haggle), phần B bốc bằng `sh tools/boc.sh` trúng footprint · strangler fig · scale back · catch up · homesick · instrument · renewal · backport · procurement · overhead · stateless · in the weeds · flame graph · guardrail · cut it close · push back · bottom line · on the hook · gold-plating · discrepancy — "gặp lần cuối" dồn hết ở 12/11, **không trùng một từ nào** với phần B của 14/12 và 15/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-14 (buổi #79; routine 7h sáng 11/12 soạn trước một ngày — Thứ Sáu soạn luôn bài Thứ Hai, bài mở tuần W51): phần A hỏi lại 5 từ của buổi 11/12 (cursor pagination · nondeterministic · flesh out · recourse · sore throat), phần B bốc bằng `sh tools/boc.sh` trúng drift · sound out · onboarding · thundering herd · toil · bandwidth · declutter · stuffed · leftovers · cabin fever · overrun · churn · off the table · preflight · split the difference · potluck · circle back · sidecar · deliverable · truncate — "gặp lần cuối" dồn hết ở 03/11 và 04/11, **không trùng một từ nào** với phần B của 10/12 và 11/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
@@ -593,6 +596,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | chime in | 1 | 2026-12-16 | 0 | 0 | 2026-12-15 |
 | earmark | 1 | 2026-12-16 | 0 | 0 | 2026-12-15 |
 | haggle | 1 | 2026-12-16 | 0 | 0 | 2026-12-15 |
+| cascade | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
+| poll | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
+| stall | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
+| itemize | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
+| queasy | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
 
 ## Đã thuộc (bậc 5, đúng)
 
