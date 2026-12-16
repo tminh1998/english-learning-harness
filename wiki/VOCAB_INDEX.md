@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 380 từ đã học** · IT 152 · Business 152 · Life 76 · ad-hoc 0
+**Tổng: 385 từ đã học** · IT 154 · Business 154 · Life 77 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-16 (buổi #76 — cascade · poll · stall · itemize · queasy)
+**Cập nhật:** 2026-12-17 (buổi #77 — off-by-one · nondeterministic · out-of-pocket · smooth over · on the mend)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -399,6 +399,11 @@
 | 378 | stall | stalls, stalled, stalling, stall for time, stalling tactics, a stall, stall out | verb (cũng là noun đếm được) | Business | khựng lại giữa chừng / câu giờ | 2026-12-16 | lesson |
 | 379 | itemize | itemizes, itemized, itemizing, itemise, itemised, itemization, itemized invoice, line item | verb | Business | liệt kê từng khoản | 2026-12-16 | lesson |
 | 380 | queasy | queasier, queasiest, queasiness, queasily, feel queasy, queasy about sth | adjective | Life | nôn nao trong bụng | 2026-12-16 | lesson |
+| 381 | off-by-one | off by one, off-by-one error, off-by-one bug, off-by-N, be off by one, fencepost error | noun (đếm được; cũng dùng như adjective) | IT | lỗi lệch một đơn vị | 2026-12-17 | lesson |
+| 382 | nondeterministic | non-deterministic, nondeterminism, determinism, deterministic, indeterminate, nondeterministically | adjective | IT | không đơn định / chạy lại ra kết quả khác | 2026-12-17 | lesson |
+| 383 | out-of-pocket | out of pocket, out-of-pocket expenses, out-of-pocket costs, pocket, pocketed, deep pockets | adjective (cũng dùng như cụm vị ngữ) | Business | tự bỏ tiền túi trước / đi vắng mấy hôm | 2026-12-17 | lesson |
+| 384 | smooth over | smooths over, smoothed over, smoothing over, smooth things over, smooth sth out, smoothly | phrasal verb | Business | xoa dịu / dàn xếp cho êm | 2026-12-17 | lesson |
+| 385 | on the mend | mend, mends, mended, mending, on the mend, mend fences, mend your ways | idiom | Life | đang hồi phục / đỡ dần rồi | 2026-12-17 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

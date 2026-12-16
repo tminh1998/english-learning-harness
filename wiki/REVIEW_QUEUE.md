@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-16: 375 từ** — toàn bộ vốn từ trừ lô của bài 16/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-17: 380 từ** — toàn bộ vốn từ trừ lô của bài 17/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -82,8 +82,11 @@
 - hạn 2026-12-05 — bloat · spill · point of contact · sunk cost · layover
 - hạn 2026-12-16 — rotate · prune · chime in · earmark · haggle
 - hạn 2026-12-17 — cascade · poll · stall · itemize · queasy
+- hạn 2026-12-18 — off-by-one · nondeterministic · out-of-pocket · smooth over · on the mend
 
 _Ghi chú 2026-12-15 (xoá bài): xoá hẳn bài 08/12 → 11/12 và 14/12 theo yêu cầu người học — gỡ 25 dòng của 5 lô đó khỏi bảng và khỏi danh sách tới hạn (còn 375 từ quá hạn). Bài 15/12 đổi phần A sang 5 từ buổi 04/12 và bốc lại phần B bằng `sh tools/boc.sh 2026-12-15`; bài 16/12 bốc lại phần B bằng `sh tools/boc.sh 2026-12-16`. Không từ nào lên bậc._
+
+_Ghi chú 2026-12-17 (buổi #77; routine 7h sáng 16/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 16/12 (cascade · poll · stall · itemize · queasy), phần B bốc bằng `sh tools/boc.sh` trúng take ownership · clobber · idle · thrash · backoff · de-risk · bus factor · prioritize · regression · expedite · verbose · transitive dependency · watchdog · commute · power nap · come across · prorate · cutover · minutes · spin up — **không trùng một từ nào** với phần B của 15/12 và 16/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-16 (buổi #76; routine 7h sáng 15/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 15/12 (rotate · prune · chime in · earmark · haggle), phần B bốc bằng `sh tools/boc.sh` trúng iron out · turnkey · on track · hand over · loop in · read replica · deprecate · coalesce · addendum · put off · fed up · creature of habit · call out · fan-out · postmortem · wrap up · sleep in · outstanding · propagate · milestone — **bốc lại 2026-12-15** sau khi xoá bài 08/12 → 11/12 và 14/12, không trùng một từ nào với phần B của 15/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
@@ -568,6 +571,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | stall | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
 | itemize | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
 | queasy | 1 | 2026-12-17 | 0 | 0 | 2026-12-16 |
+| off-by-one | 1 | 2026-12-18 | 0 | 0 | 2026-12-17 |
+| nondeterministic | 1 | 2026-12-18 | 0 | 0 | 2026-12-17 |
+| out-of-pocket | 1 | 2026-12-18 | 0 | 0 | 2026-12-17 |
+| smooth over | 1 | 2026-12-18 | 0 | 0 | 2026-12-17 |
+| on the mend | 1 | 2026-12-18 | 0 | 0 | 2026-12-17 |
 
 ## Đã thuộc (bậc 5, đúng)
 
