@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 385 từ đã học** · IT 154 · Business 154 · Life 77 · ad-hoc 0
+**Tổng: 390 từ đã học** · IT 156 · Business 156 · Life 78 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-17 (buổi #77 — off-by-one · nondeterministic · out-of-pocket · smooth over · on the mend)
+**Cập nhật:** 2026-12-18 (buổi #78 — canonical · serialize · incentive · arbitration · drizzle)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -404,6 +404,11 @@
 | 383 | out-of-pocket | out of pocket, out-of-pocket expenses, out-of-pocket costs, pocket, pocketed, deep pockets | adjective (cũng dùng như cụm vị ngữ) | Business | tự bỏ tiền túi trước / đi vắng mấy hôm | 2026-12-17 | lesson |
 | 384 | smooth over | smooths over, smoothed over, smoothing over, smooth things over, smooth sth out, smoothly | phrasal verb | Business | xoa dịu / dàn xếp cho êm | 2026-12-17 | lesson |
 | 385 | on the mend | mend, mends, mended, mending, on the mend, mend fences, mend your ways | idiom | Life | đang hồi phục / đỡ dần rồi | 2026-12-17 | lesson |
+| 386 | canonical | canon, canonically, canonicalize, canonicalise, canonicalization, canonical form, non-canonical | adjective | IT | bản chuẩn được lấy làm gốc | 2026-12-18 | lesson |
+| 387 | serialize | serialise, serializes, serialized, serializing, serialization, serializer, deserialize, deserialization | verb | IT | đóng gói dữ liệu thành chuỗi để gửi hoặc lưu | 2026-12-18 | lesson |
+| 388 | incentive | incentives, incentivize, incentivise, incentivized, incentive scheme, disincentive | noun (đếm được) | Business | động lực / khoản thưởng khuyến khích | 2026-12-18 | lesson |
+| 389 | arbitration | arbitrate, arbitrator, arbitral, arbitration clause, binding arbitration, arbitrate a dispute | noun (không đếm được) | Business | phân xử bằng trọng tài | 2026-12-18 | lesson |
+| 390 | drizzle | drizzles, drizzled, drizzling, drizzly, a light drizzle, it's drizzling | noun (không đếm được; cũng là verb) | Life | mưa phùn / rưới mỏng lên món ăn | 2026-12-18 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
