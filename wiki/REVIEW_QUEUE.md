@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-18: 385 từ** — toàn bộ vốn từ trừ lô của bài 18/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-21: 390 từ** — toàn bộ vốn từ trừ lô của bài 21/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -84,8 +84,11 @@
 - hạn 2026-12-17 — cascade · poll · stall · itemize · queasy
 - hạn 2026-12-18 — off-by-one · nondeterministic · out-of-pocket · smooth over · on the mend
 - hạn 2026-12-19 — canonical · serialize · incentive · arbitration · drizzle
+- hạn 2026-12-22 — flapping · zombie process · indemnity · tee up · hunker down
 
 _Ghi chú 2026-12-15 (xoá bài): xoá hẳn bài 08/12 → 11/12 và 14/12 theo yêu cầu người học — gỡ 25 dòng của 5 lô đó khỏi bảng và khỏi danh sách tới hạn (còn 375 từ quá hạn). Bài 15/12 đổi phần A sang 5 từ buổi 04/12 và bốc lại phần B bằng `sh tools/boc.sh 2026-12-15`; bài 16/12 bốc lại phần B bằng `sh tools/boc.sh 2026-12-16`. Không từ nào lên bậc._
+
+_Ghi chú 2026-12-21 (buổi #79; routine 7h sáng 18/12 soạn trước một ngày — Thứ Sáu soạn bài Thứ Hai, T7 + CN chỉ ôn): phần A hỏi lại 5 từ của buổi 18/12 (canonical · serialize · incentive · arbitration · drizzle), phần B bốc bằng `sh tools/boc.sh` trúng declutter · onus · sound out · stuffed · fleet · rain check · culprit · thundering herd · stale · single point of failure · throughput · truncate · preflight · golden path · kill switch · chill out · circle back · housewarming · manage expectations · off the table — **không trùng một từ nào** với phần B của 17/12 và 18/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-18 (buổi #78; routine 7h sáng 17/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 17/12 (off-by-one · nondeterministic · out-of-pocket · smooth over · on the mend), phần B bốc bằng `sh tools/boc.sh` trúng workaround · stipulate · tentative · comfort food · red tape · shard · deep dive · leftovers · bandwidth · takeaway · toil · on the same page · nail down · tree shaking · draw the line · onboarding · drift · stub · cabin fever · stakeholder — **không trùng một từ nào** với phần B của 16/12 và 17/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)` ngay lần soát đầu. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
@@ -584,6 +587,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | incentive | 1 | 2026-12-19 | 0 | 0 | 2026-12-18 |
 | arbitration | 1 | 2026-12-19 | 0 | 0 | 2026-12-18 |
 | drizzle | 1 | 2026-12-19 | 0 | 0 | 2026-12-18 |
+| flapping | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
+| zombie process | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
+| indemnity | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
+| tee up | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
+| hunker down | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
 
 ## Đã thuộc (bậc 5, đúng)
 

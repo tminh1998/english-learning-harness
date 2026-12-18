@@ -409,6 +409,11 @@
 | 388 | incentive | incentives, incentivize, incentivise, incentivized, incentive scheme, disincentive | noun (đếm được) | Business | động lực / khoản thưởng khuyến khích | 2026-12-18 | lesson |
 | 389 | arbitration | arbitrate, arbitrator, arbitral, arbitration clause, binding arbitration, arbitrate a dispute | noun (không đếm được) | Business | phân xử bằng trọng tài | 2026-12-18 | lesson |
 | 390 | drizzle | drizzles, drizzled, drizzling, drizzly, a light drizzle, it's drizzling | noun (không đếm được; cũng là verb) | Life | mưa phùn / rưới mỏng lên món ăn | 2026-12-18 | lesson |
+| 391 | flapping | flap, flaps, flapped, flapping, a flap, flap detection, route flapping, anti-flapping | adjective / noun (từ verb `flap`) | IT | chập chờn, lên xuống liên tục | 2026-12-21 | lesson |
+| 392 | zombie process | zombie, zombies, zombie state, defunct, reap, reaped, reaping, reaper, orphan process | noun (đếm được) | IT | process đã chết nhưng còn nằm trong bảng tiến trình | 2026-12-21 | lesson |
+| 393 | indemnity | indemnities, indemnify, indemnifies, indemnified, indemnifying, indemnification, indemnitor, indemnitee | noun (đếm được và không đếm được) | Business | điều khoản bồi thường thiệt hại | 2026-12-21 | lesson |
+| 394 | tee up | tee, tees up, teed up, teeing up, tee sth up, tee it up, teed-up | phrasal verb | Business | dọn đường sẵn cho bước sau | 2026-12-21 | lesson |
+| 395 | hunker down | hunker, hunkers down, hunkered down, hunkering down, hunkered-down | phrasal verb | Life | ở lì trong nhà / dồn sức làm cho xong | 2026-12-21 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
