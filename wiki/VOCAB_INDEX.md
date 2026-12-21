@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 390 từ đã học** · IT 156 · Business 156 · Life 78 · ad-hoc 0
+**Tổng: 385 từ đã học** · IT 154 · Business 154 · Life 77 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-22 (buổi #78 — above the fold · repaint · recourse · over-promise · meal prep)
+**Cập nhật:** 2026-12-22 (buổi #77 — above the fold · repaint · recourse · over-promise · meal prep; đã xoá bài 18/12)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -394,21 +394,16 @@
 | 373 | chime in | chimes in, chimed in, chiming in, chime in with, chime in on, chime | phrasal verb | Business | góp thêm một câu | 2026-12-15 | lesson |
 | 374 | earmark | earmarks, earmarked, earmarking, earmarked for, an earmark, ear, mark | verb | Business | dành riêng tiền, người cho một việc | 2026-12-15 | lesson |
 | 375 | haggle | haggles, haggled, haggling, haggler, haggle over, haggle down, a haggle | verb | Life | mặc cả giá | 2026-12-15 | lesson |
-| 376 | canonical | canon, canonically, canonicalize, canonicalise, canonicalization, canonical form, non-canonical | adjective | IT | bản chuẩn được lấy làm gốc | 2026-12-18 | lesson |
-| 377 | serialize | serialise, serializes, serialized, serializing, serialization, serializer, deserialize, deserialization | verb | IT | đóng gói dữ liệu thành chuỗi để gửi hoặc lưu | 2026-12-18 | lesson |
-| 378 | incentive | incentives, incentivize, incentivise, incentivized, incentive scheme, disincentive | noun (đếm được) | Business | động lực / khoản thưởng khuyến khích | 2026-12-18 | lesson |
-| 379 | arbitration | arbitrate, arbitrator, arbitral, arbitration clause, binding arbitration, arbitrate a dispute | noun (không đếm được) | Business | phân xử bằng trọng tài | 2026-12-18 | lesson |
-| 380 | drizzle | drizzles, drizzled, drizzling, drizzly, a light drizzle, it's drizzling | noun (không đếm được; cũng là verb) | Life | mưa phùn / rưới mỏng lên món ăn | 2026-12-18 | lesson |
-| 381 | flapping | flap, flaps, flapped, flapping, a flap, flap detection, route flapping, anti-flapping | adjective / noun (từ verb `flap`) | IT | chập chờn, lên xuống liên tục | 2026-12-21 | lesson |
-| 382 | zombie process | zombie, zombies, zombie state, defunct, reap, reaped, reaping, reaper, orphan process | noun (đếm được) | IT | process đã chết nhưng còn nằm trong bảng tiến trình | 2026-12-21 | lesson |
-| 383 | indemnity | indemnities, indemnify, indemnifies, indemnified, indemnifying, indemnification, indemnitor, indemnitee | noun (đếm được và không đếm được) | Business | điều khoản bồi thường thiệt hại | 2026-12-21 | lesson |
-| 384 | tee up | tee, tees up, teed up, teeing up, tee sth up, tee it up, teed-up | phrasal verb | Business | dọn đường sẵn cho bước sau | 2026-12-21 | lesson |
-| 385 | hunker down | hunker, hunkers down, hunkered down, hunkering down, hunkered-down | phrasal verb | Life | ở lì trong nhà / dồn sức làm cho xong | 2026-12-21 | lesson |
-| 386 | above the fold | the fold, below the fold, above-the-fold, above-the-fold content, fold line | cụm tính từ / trạng từ | IT | phần thấy ngay khi vào trang | 2026-12-22 | lesson |
-| 387 | repaint | repaints, repainted, repainting, paint, painting, paint flashing, composite | noun (đếm được; cũng là verb) | IT | vẽ lại màu sắc, giữ nguyên layout | 2026-12-22 | lesson |
-| 388 | recourse | without recourse, non-recourse, no recourse, have recourse to sth, legal recourse | noun (không đếm được) | Business | quyền truy đòi | 2026-12-22 | lesson |
-| 389 | over-promise | over-promises, over-promised, over-promising, overpromise, under-deliver, under-promise, over-delivery | verb | Business | hứa quá khả năng | 2026-12-22 | lesson |
-| 390 | meal prep | meal-prep, meal-prepped, meal-prepping, prep, prepped, prepping, batch cook | noun (không đếm được; cũng là verb) | Life | nấu sẵn phần ăn cho cả tuần | 2026-12-22 | lesson |
+| 376 | flapping | flap, flaps, flapped, flapping, a flap, flap detection, route flapping, anti-flapping | adjective / noun (từ verb `flap`) | IT | chập chờn, lên xuống liên tục | 2026-12-21 | lesson |
+| 377 | zombie process | zombie, zombies, zombie state, defunct, reap, reaped, reaping, reaper, orphan process | noun (đếm được) | IT | process đã chết nhưng còn nằm trong bảng tiến trình | 2026-12-21 | lesson |
+| 378 | indemnity | indemnities, indemnify, indemnifies, indemnified, indemnifying, indemnification, indemnitor, indemnitee | noun (đếm được và không đếm được) | Business | điều khoản bồi thường thiệt hại | 2026-12-21 | lesson |
+| 379 | tee up | tee, tees up, teed up, teeing up, tee sth up, tee it up, teed-up | phrasal verb | Business | dọn đường sẵn cho bước sau | 2026-12-21 | lesson |
+| 380 | hunker down | hunker, hunkers down, hunkered down, hunkering down, hunkered-down | phrasal verb | Life | ở lì trong nhà / dồn sức làm cho xong | 2026-12-21 | lesson |
+| 381 | above the fold | the fold, below the fold, above-the-fold, above-the-fold content, fold line | cụm tính từ / trạng từ | IT | phần thấy ngay khi vào trang | 2026-12-22 | lesson |
+| 382 | repaint | repaints, repainted, repainting, paint, painting, paint flashing, composite | noun (đếm được; cũng là verb) | IT | vẽ lại màu sắc, giữ nguyên layout | 2026-12-22 | lesson |
+| 383 | recourse | without recourse, non-recourse, no recourse, have recourse to sth, legal recourse | noun (không đếm được) | Business | quyền truy đòi | 2026-12-22 | lesson |
+| 384 | over-promise | over-promises, over-promised, over-promising, overpromise, under-deliver, under-promise, over-delivery | verb | Business | hứa quá khả năng | 2026-12-22 | lesson |
+| 385 | meal prep | meal-prep, meal-prepped, meal-prepping, prep, prepped, prepping, batch cook | noun (không đếm được; cũng là verb) | Life | nấu sẵn phần ăn cho cả tuần | 2026-12-22 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
