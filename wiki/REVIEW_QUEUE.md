@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-21: 380 từ** — toàn bộ vốn từ trừ lô của bài 21/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-22: 385 từ** — toàn bộ vốn từ trừ lô của bài 22/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -83,6 +83,9 @@
 - hạn 2026-12-16 — rotate · prune · chime in · earmark · haggle
 - hạn 2026-12-19 — canonical · serialize · incentive · arbitration · drizzle
 - hạn 2026-12-22 — flapping · zombie process · indemnity · tee up · hunker down
+- hạn 2026-12-23 — above the fold · repaint · recourse · over-promise · meal prep
+
+_Ghi chú 2026-12-22 (buổi #78; routine 7h sáng 21/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 21/12 (flapping · zombie process · indemnity · tee up · hunker down), phần B bốc bằng `sh tools/boc.sh` trúng tentative · prioritize · bus factor · backoff · prorate · bandwidth · nail down · declutter · draw the line · single point of failure · cabin fever · rain check · stub · shard · tree shaking · fleet · stale · stakeholder · drift · thundering herd — **không trùng một từ nào** với phần B của 18/12 và 21/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)`. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-18 (xoá bài): xoá hẳn bài 16/12 và 17/12 theo yêu cầu người học — gỡ 10 dòng của 2 lô đó khỏi bảng và khỏi danh sách tới hạn (còn 380 từ quá hạn). Bài 18/12 đổi phần A sang 5 từ buổi 15/12 và bốc lại phần B bằng `sh tools/boc.sh 2026-12-18`; bài 21/12 bốc lại phần B bằng `sh tools/boc.sh 2026-12-21`. Không từ nào lên bậc._
 
@@ -573,6 +576,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | indemnity | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
 | tee up | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
 | hunker down | 1 | 2026-12-22 | 0 | 0 | 2026-12-21 |
+| above the fold | 1 | 2026-12-23 | 0 | 0 | 2026-12-22 |
+| repaint | 1 | 2026-12-23 | 0 | 0 | 2026-12-22 |
+| recourse | 1 | 2026-12-23 | 0 | 0 | 2026-12-22 |
+| over-promise | 1 | 2026-12-23 | 0 | 0 | 2026-12-22 |
+| meal prep | 1 | 2026-12-23 | 0 | 0 | 2026-12-22 |
 
 ## Đã thuộc (bậc 5, đúng)
 

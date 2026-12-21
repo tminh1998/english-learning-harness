@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 385 từ đã học** · IT 154 · Business 154 · Life 77 · ad-hoc 0
+**Tổng: 390 từ đã học** · IT 156 · Business 156 · Life 78 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-21 (buổi #77 — flapping · zombie process · indemnity · tee up · hunker down; đã xoá bài 16/12 + 17/12)
+**Cập nhật:** 2026-12-22 (buổi #78 — above the fold · repaint · recourse · over-promise · meal prep)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -404,6 +404,11 @@
 | 383 | indemnity | indemnities, indemnify, indemnifies, indemnified, indemnifying, indemnification, indemnitor, indemnitee | noun (đếm được và không đếm được) | Business | điều khoản bồi thường thiệt hại | 2026-12-21 | lesson |
 | 384 | tee up | tee, tees up, teed up, teeing up, tee sth up, tee it up, teed-up | phrasal verb | Business | dọn đường sẵn cho bước sau | 2026-12-21 | lesson |
 | 385 | hunker down | hunker, hunkers down, hunkered down, hunkering down, hunkered-down | phrasal verb | Life | ở lì trong nhà / dồn sức làm cho xong | 2026-12-21 | lesson |
+| 386 | above the fold | the fold, below the fold, above-the-fold, above-the-fold content, fold line | cụm tính từ / trạng từ | IT | phần thấy ngay khi vào trang | 2026-12-22 | lesson |
+| 387 | repaint | repaints, repainted, repainting, paint, painting, paint flashing, composite | noun (đếm được; cũng là verb) | IT | vẽ lại màu sắc, giữ nguyên layout | 2026-12-22 | lesson |
+| 388 | recourse | without recourse, non-recourse, no recourse, have recourse to sth, legal recourse | noun (không đếm được) | Business | quyền truy đòi | 2026-12-22 | lesson |
+| 389 | over-promise | over-promises, over-promised, over-promising, overpromise, under-deliver, under-promise, over-delivery | verb | Business | hứa quá khả năng | 2026-12-22 | lesson |
+| 390 | meal prep | meal-prep, meal-prepped, meal-prepping, prep, prepped, prepping, batch cook | noun (không đếm được; cũng là verb) | Life | nấu sẵn phần ăn cho cả tuần | 2026-12-22 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
