@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 390 từ đã học** · IT 156 · Business 156 · Life 78 · ad-hoc 0
+**Tổng: 395 từ đã học** · IT 158 · Business 158 · Life 79 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-23 (buổi #78 — snowflake server · brownfield · flesh out · at arm's length · whip up)
+**Cập nhật:** 2026-12-24 (buổi #79 — least privilege · attack surface · one-off · set a precedent · feast)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -409,6 +409,11 @@
 | 388 | flesh out | fleshes out, fleshed out, fleshing out, flesh sth out, fleshed-out, flesh | phrasal verb | Business | bổ sung chi tiết cho đầy đủ | 2026-12-23 | lesson |
 | 389 | at arm's length | arm's-length, at arm's length, an arm's-length deal, arm's-length principle, keep sb at arm's length | cụm trạng từ / tính từ | Business | giữ khoảng cách độc lập / giao dịch ngang giá | 2026-12-23 | lesson |
 | 390 | whip up | whips up, whipped up, whipping up, whip sth up, whip, a whip-round | phrasal verb | Life | nấu nhanh một món | 2026-12-23 | lesson |
+| 391 | least privilege | least-privilege, privilege, privileges, privileged, unprivileged, privilege escalation, principle of least privilege, PoLP, need-to-know | noun phrase (không đếm được) | IT | đặc quyền tối thiểu | 2026-12-24 | lesson |
+| 392 | attack surface | attack surfaces, attack surface area, attack vector, threat surface, surface, surfaces, exposed surface, exposure | noun (đếm được, hầu như luôn số ít) | IT | bề mặt tấn công, tổng chỗ có thể bị chọc vào | 2026-12-24 | lesson |
+| 393 | one-off | one-offs, a one-off, one off, one-time, one-shot, a one-off basis | adjective (cũng là noun, đếm được) | Business | chỉ một lần duy nhất | 2026-12-24 | lesson |
+| 394 | set a precedent | sets a precedent, set the precedent, setting a precedent, precedent, precedents, unprecedented, without precedent, precedence | idiom (động từ + danh từ) | Business | tạo tiền lệ | 2026-12-24 | lesson |
+| 395 | feast | feasts, feasted, feasting, feast on sth, a feast for the eyes, feast day, festive, festivity | noun (đếm được; cũng là verb) | Life | bữa cỗ thịnh soạn | 2026-12-24 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
