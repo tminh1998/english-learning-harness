@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 395 từ đã học** · IT 158 · Business 158 · Life 79 · ad-hoc 0
+**Tổng: 400 từ đã học** · IT 160 · Business 160 · Life 80 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-24 (buổi #79 — least privilege · attack surface · one-off · set a precedent · feast)
+**Cập nhật:** 2026-12-25 (buổi #80 — bin packing · oversubscribe · runway · war room · white elephant)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -414,6 +414,11 @@
 | 393 | one-off | one-offs, a one-off, one off, one-time, one-shot, a one-off basis | adjective (cũng là noun, đếm được) | Business | chỉ một lần duy nhất | 2026-12-24 | lesson |
 | 394 | set a precedent | sets a precedent, set the precedent, setting a precedent, precedent, precedents, unprecedented, without precedent, precedence | idiom (động từ + danh từ) | Business | tạo tiền lệ | 2026-12-24 | lesson |
 | 395 | feast | feasts, feasted, feasting, feast on sth, a feast for the eyes, feast day, festive, festivity | noun (đếm được; cũng là verb) | Life | bữa cỗ thịnh soạn | 2026-12-24 | lesson |
+| 396 | bin packing | bin-packing, pack, packs, packed, packing, bin, bins, repack, first-fit, best-fit, spread | noun (không đếm được) | IT | dồn việc cho kín máy | 2026-12-25 | lesson |
+| 397 | oversubscribe | oversubscribes, oversubscribed, oversubscribing, oversubscription, oversubscription ratio, undersubscribed, subscribe | verb (thường ở dạng bị động) | IT | cấp vượt quá sức thật | 2026-12-25 | lesson |
+| 398 | runway | runways, cash runway, financial runway, run out of runway, extend the runway, burn rate | noun (đếm được, hầu như luôn số ít) | Business | tiền còn đủ trụ bao lâu | 2026-12-25 | lesson |
+| 399 | war room | war rooms, war-room, a war-room call, incident room, command centre, situation room | noun (đếm được) | Business | phòng trực chiến | 2026-12-25 | lesson |
+| 400 | white elephant | white elephants, a white-elephant project, white elephant sale, white elephant gift exchange, elephant, the elephant in the room | noun (đếm được) | Life | món tốn kém mà chẳng dùng được gì / trò đổi quà linh tinh ngày lễ | 2026-12-25 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

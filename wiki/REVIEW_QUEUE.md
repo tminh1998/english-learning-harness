@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-24: 390 từ** — toàn bộ vốn từ trừ lô của bài 24/12:
+**⚠️ Tới hạn / quá hạn tính tới 2026-12-25: 395 từ** — toàn bộ vốn từ trừ lô của bài 25/12:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -85,6 +85,7 @@
 - hạn 2026-12-23 — above the fold · repaint · recourse · over-promise · meal prep
 - hạn 2026-12-24 — snowflake server · brownfield · flesh out · at arm's length · whip up
 - hạn 2026-12-25 — least privilege · attack surface · one-off · set a precedent · feast
+- hạn 2026-12-26 — bin packing · oversubscribe · runway · war room · white elephant
 
 _Ghi chú 2026-12-21 (xoá bài): xoá hẳn bài 18/12 theo yêu cầu người học — gỡ 5 dòng của lô đó (canonical · serialize · incentive · arbitration · drizzle) khỏi bảng và khỏi danh sách tới hạn (còn 380 từ quá hạn tính tới 22/12). Bài 21/12 đổi phần A sang 5 từ buổi 15/12 và bốc lại phần B bằng `sh tools/boc.sh 2026-12-21`; bài 22/12 bốc lại phần B bằng `sh tools/boc.sh 2026-12-22`. Câu ví dụ #1 của `hunker down` (bài 21/12) đổi từ cũ mượn từ `drizzle` sang `comfort food`. Không từ nào lên bậc._
 
@@ -93,6 +94,8 @@ _Ghi chú 2026-12-22 (buổi #77; routine 7h sáng 21/12 soạn trước một n
 _Ghi chú 2026-12-23 (buổi #78; routine 7h sáng 22/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 22/12 (above the fold · repaint · recourse · over-promise · meal prep), phần B bốc bằng `sh tools/boc.sh` (tự bốc cho ngày 23/12), trúng spin up · commute · expedite · thrash · prioritize · cabin fever · drift · culprit · fleet · thundering herd · takeaway · onus · rain check · declutter · nail down · shard · on the same page · stale · sound out · toil — **không trùng một từ nào** với phần B của 21/12 và 22/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)`. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-24 (buổi #79; routine 7h sáng 23/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 23/12 (snowflake server · brownfield · flesh out · at arm's length · whip up), phần B bốc bằng `sh tools/boc.sh` (tự bốc cho ngày 24/12), trúng tree shaking · stakeholder · draw the line · stub · single point of failure · onboarding · deep dive · bandwidth · leftovers · stuffed · chill out · split-brain · trade-off · split the difference · manage expectations · kill switch · set in stone · craving · par for the course · off the table — **không trùng một từ nào** với phần B của 22/12 và 23/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)`. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
+
+_Ghi chú 2026-12-25 (buổi #80; routine 7h sáng 24/12 soạn trước một ngày): phần A hỏi lại 5 từ của buổi 24/12 (least privilege · attack surface · one-off · set a precedent · feast), phần B bốc bằng `sh tools/boc.sh` (tự bốc cho ngày 25/12), trúng take it offline · circle back · sidecar · redline · preflight · throughput · dark launch · golden path · under the weather · overrun · deliverable · potluck · churn · truncate · housewarming · on the hook · small talk · catch up · strangler fig · in the weeds — **không trùng một từ nào** với phần B của 23/12 và 24/12. Nghĩa của cả 25 câu chép nguyên văn từ bài gốc qua `tools/nghia.sh`, `soat-nghia.sh` in `KHOP-HET (125 chỗ khớp)`. Khối ôn nhanh là hỏi-tự-trả-lời trên trang nên **không từ nào lên bậc** — muốn lên bậc thì phải gõ `/on-tap`._
 
 _Ghi chú 2026-12-18 (xoá bài): xoá hẳn bài 16/12 và 17/12 theo yêu cầu người học — gỡ 10 dòng của 2 lô đó khỏi bảng và khỏi danh sách tới hạn (còn 380 từ quá hạn). Bài 18/12 đổi phần A sang 5 từ buổi 15/12 và bốc lại phần B bằng `sh tools/boc.sh 2026-12-18`; bài 21/12 bốc lại phần B bằng `sh tools/boc.sh 2026-12-21`. Không từ nào lên bậc._
 
@@ -591,6 +594,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | one-off | 1 | 2026-12-25 | 0 | 0 | 2026-12-24 |
 | set a precedent | 1 | 2026-12-25 | 0 | 0 | 2026-12-24 |
 | feast | 1 | 2026-12-25 | 0 | 0 | 2026-12-24 |
+| bin packing | 1 | 2026-12-26 | 0 | 0 | 2026-12-25 |
+| oversubscribe | 1 | 2026-12-26 | 0 | 0 | 2026-12-25 |
+| runway | 1 | 2026-12-26 | 0 | 0 | 2026-12-25 |
+| war room | 1 | 2026-12-26 | 0 | 0 | 2026-12-25 |
+| white elephant | 1 | 2026-12-26 | 0 | 0 | 2026-12-25 |
 
 ## Đã thuộc (bậc 5, đúng)
 
