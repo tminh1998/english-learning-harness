@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 400 từ đã học** · IT 160 · Business 160 · Life 80 · ad-hoc 0
+**Tổng: 405 từ đã học** · IT 162 · Business 162 · Life 81 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-25 (buổi #80 — bin packing · oversubscribe · runway · war room · white elephant)
+**Cập nhật:** 2026-12-28 (buổi #81 — write amplification · bit rot · rate card · force majeure · regift)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -419,6 +419,11 @@
 | 398 | runway | runways, cash runway, financial runway, run out of runway, extend the runway, burn rate | noun (đếm được, hầu như luôn số ít) | Business | tiền còn đủ trụ bao lâu | 2026-12-25 | lesson |
 | 399 | war room | war rooms, war-room, a war-room call, incident room, command centre, situation room | noun (đếm được) | Business | phòng trực chiến | 2026-12-25 | lesson |
 | 400 | white elephant | white elephants, a white-elephant project, white elephant sale, white elephant gift exchange, elephant, the elephant in the room | noun (đếm được) | Life | món tốn kém mà chẳng dùng được gì / trò đổi quà linh tinh ngày lễ | 2026-12-25 | lesson |
+| 401 | write amplification | write amplification factor, WAF, amplify, amplifies, amplified, amplification, read amplification, space amplification | noun (không đếm được) | IT | ghi xuống đĩa nhiều hơn dữ liệu thật | 2026-12-28 | lesson |
+| 402 | bit rot | bit-rot, bitrot, rot, rots, rotted, rotting, data rot, software rot, data degradation | noun (không đếm được) | IT | dữ liệu hỏng dần theo thời gian | 2026-12-28 | lesson |
+| 403 | rate card | rate cards, ratecard, rate-card, day rate, hourly rate, blended rate, price list | noun (đếm được) | Business | bảng đơn giá dịch vụ | 2026-12-28 | lesson |
+| 404 | force majeure | force-majeure, a force majeure event, force majeure clause, act of God, majeure | noun (không đếm được) | Business | bất khả kháng | 2026-12-28 | lesson |
+| 405 | regift | regifts, regifted, regifting, re-gift, a regift, regifter, gift, gifted | verb (cũng là noun) | Life | tặng lại món quà mình được tặng | 2026-12-28 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
