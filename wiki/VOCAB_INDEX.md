@@ -424,6 +424,11 @@
 | 403 | rate card | rate cards, ratecard, rate-card, day rate, hourly rate, blended rate, price list | noun (đếm được) | Business | bảng đơn giá dịch vụ | 2026-12-28 | lesson |
 | 404 | force majeure | force-majeure, a force majeure event, force majeure clause, act of God, majeure | noun (không đếm được) | Business | bất khả kháng | 2026-12-28 | lesson |
 | 405 | regift | regifts, regifted, regifting, re-gift, a regift, regifter, gift, gifted | verb (cũng là noun) | Life | tặng lại món quà mình được tặng | 2026-12-28 | lesson |
+| 406 | vacuum | vacuums, vacuumed, vacuuming, autovacuum, VACUUM FULL, vacuum cleaner, vacuum-packed, a vacuum | verb (cũng là noun) | IT | dọn các dòng đã xoá để lấy lại chỗ | 2026-12-29 | lesson |
+| 407 | canonical | canonically, canonicalize, canonicalized, canonicalization, canon, non-canonical | adjective | IT | bản chuẩn được lấy làm gốc | 2026-12-29 | lesson |
+| 408 | letter of intent | letters of intent, LOI, intent, intention, intend, memorandum of understanding, MOU, term sheet | noun (đếm được) | Business | thư bày tỏ ý định hợp tác | 2026-12-29 | lesson |
+| 409 | best practice | best practices, best-practice (adj), good practice, bad practice, industry standard, practice, practise | noun (không đếm được; số nhiều khi nói về bộ quy tắc) | Business | cách làm chuẩn của nghề | 2026-12-29 | lesson |
+| 410 | veg out | vegs out, vegged out, vegging out, a veg-out, vegetate, veggie, vegetable | phrasal verb | Life | nằm dài cho hết buổi, không nghĩ gì | 2026-12-29 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
