@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 405 từ đã học** · IT 162 · Business 162 · Life 81 · ad-hoc 0
+**Tổng: 415 từ đã học** · IT 166 · Business 166 · Life 83 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-28 (buổi #81 — write amplification · bit rot · rate card · force majeure · regift)
+**Cập nhật:** 2026-12-30 (buổi #83 — nonce · code coverage · lessons learned · amicable · thrifty)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -429,6 +429,11 @@
 | 408 | letter of intent | letters of intent, LOI, intent, intention, intend, memorandum of understanding, MOU, term sheet | noun (đếm được) | Business | thư bày tỏ ý định hợp tác | 2026-12-29 | lesson |
 | 409 | best practice | best practices, best-practice (adj), good practice, bad practice, industry standard, practice, practise | noun (không đếm được; số nhiều khi nói về bộ quy tắc) | Business | cách làm chuẩn của nghề | 2026-12-29 | lesson |
 | 410 | veg out | vegs out, vegged out, vegging out, a veg-out, vegetate, veggie, vegetable | phrasal verb | Life | nằm dài cho hết buổi, không nghĩ gì | 2026-12-29 | lesson |
+| 411 | nonce | nonces, nonce value, cryptographic nonce, number used once | noun (đếm được) | IT | chuỗi dùng đúng một lần | 2026-12-30 | lesson |
+| 412 | code coverage | cover, covers, covered, covering, coverage, test coverage, line coverage, branch coverage, uncovered | noun (không đếm được) | IT | độ phủ của test | 2026-12-30 | lesson |
+| 413 | lessons learned | learn, learns, learned, learnt, learning, a lesson, lessons, lessons-learned (adj) | noun (số nhiều) | Business | bài học kinh nghiệm | 2026-12-30 | lesson |
+| 414 | amicable | amicably, amicability, amity, amiable | adjective | Business | êm thấm, giữ được hòa khí | 2026-12-30 | lesson |
+| 415 | thrifty | thrift, thrifts, thriftily, thriftiness, thrift store, spendthrift | adjective | Life | tiết kiệm, biết vén khéo | 2026-12-30 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
