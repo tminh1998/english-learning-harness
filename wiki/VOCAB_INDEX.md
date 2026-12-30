@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 415 từ đã học** · IT 166 · Business 166 · Life 83 · ad-hoc 0
+**Tổng: 420 từ đã học** · IT 168 · Business 168 · Life 84 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-30 (buổi #83 — nonce · code coverage · lessons learned · amicable · thrifty)
+**Cập nhật:** 2026-12-31 (buổi #84 — epoch · leap second · attrition · write-off · ring in)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -434,6 +434,11 @@
 | 413 | lessons learned | learn, learns, learned, learnt, learning, a lesson, lessons, lessons-learned (adj) | noun (số nhiều) | Business | bài học kinh nghiệm | 2026-12-30 | lesson |
 | 414 | amicable | amicably, amicability, amity, amiable | adjective | Business | êm thấm, giữ được hòa khí | 2026-12-30 | lesson |
 | 415 | thrifty | thrift, thrifts, thriftily, thriftiness, thrift store, spendthrift | adjective | Life | tiết kiệm, biết vén khéo | 2026-12-30 | lesson |
+| 416 | epoch | epochs, epochal, the Unix epoch, epoch time, epoch-based, era | noun (đếm được) | IT | mốc 0 để đếm thời gian | 2026-12-31 | lesson |
+| 417 | leap second | leap seconds, leap-second (adj), leap year, leap day, leap, leaps, leapt | noun (đếm được) | IT | giây nhuận | 2026-12-31 | lesson |
+| 418 | attrition | attrition rate, attritional, war of attrition, natural attrition, attrite | noun (không đếm được) | Business | hao hụt nhân sự | 2026-12-31 | lesson |
+| 419 | write-off | write off, writes off, wrote off, written off, writing off, write-offs, written-off (adj), write-down | noun (đếm được; động từ: write off) | Business | khoản xóa sổ, coi như mất | 2026-12-31 | lesson |
+| 420 | ring in | rings in, rang in, rung in, ringing in, ring out the old year, ring in sick | phrasal verb | Life | đón năm mới | 2026-12-31 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
