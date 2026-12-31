@@ -4,7 +4,7 @@
 > Đúng khi ôn → lên bậc kế, tính lại `next_review`. Sai → tụt về bậc 1, `next_review` = mai, `sai` +1.
 > Từ đạt bậc 5 và đúng → coi như đã thuộc, chuyển xuống mục **Đã thuộc** ở cuối file.
 
-**⚠️ Tới hạn / quá hạn tính tới 2026-12-31: 415 từ** — toàn bộ vốn từ trừ lô của bài 31/12:
+**⚠️ Tới hạn / quá hạn tính tới 2027-01-01: 420 từ** — toàn bộ vốn từ trừ lô của bài 01/01:
 
 - hạn 2026-08-14 — deprecate · workaround · clarify · follow up · come across
 - hạn 2026-08-15 — edge case · bottleneck · escalate · deliverable · run out of
@@ -90,6 +90,7 @@
 - hạn 2026-12-30 — vacuum · canonical · letter of intent · best practice · veg out
 - hạn 2026-12-31 — nonce · code coverage · lessons learned · amicable · thrifty
 - hạn 2027-01-01 — epoch · leap second · attrition · write-off · ring in
+- hạn 2027-01-02 — monotonic clock · time to live · fiscal year · true up · get back into the swing of things
 
 _Ghi chú 2026-12-21 (xoá bài): xoá hẳn bài 18/12 theo yêu cầu người học — gỡ 5 dòng của lô đó (canonical · serialize · incentive · arbitration · drizzle) khỏi bảng và khỏi danh sách tới hạn (còn 380 từ quá hạn tính tới 22/12). Bài 21/12 đổi phần A sang 5 từ buổi 15/12 và bốc lại phần B bằng `sh tools/boc.sh 2026-12-21`; bài 22/12 bốc lại phần B bằng `sh tools/boc.sh 2026-12-22`. Câu ví dụ #1 của `hunker down` (bài 21/12) đổi từ cũ mượn từ `drizzle` sang `comfort food`. Không từ nào lên bậc._
 
@@ -623,6 +624,11 @@ _Ghi chú 2026-08-24: người học báo đã biết sẵn `hotfix`, `overwrite
 | attrition | 1 | 2027-01-01 | 0 | 0 | 2026-12-31 |
 | write-off | 1 | 2027-01-01 | 0 | 0 | 2026-12-31 |
 | ring in | 1 | 2027-01-01 | 0 | 0 | 2026-12-31 |
+| monotonic clock | 1 | 2027-01-02 | 0 | 0 | 2027-01-01 |
+| time to live | 1 | 2027-01-02 | 0 | 0 | 2027-01-01 |
+| fiscal year | 1 | 2027-01-02 | 0 | 0 | 2027-01-01 |
+| true up | 1 | 2027-01-02 | 0 | 0 | 2027-01-01 |
+| get back into the swing of things | 1 | 2027-01-02 | 0 | 0 | 2027-01-01 |
 
 ## Đã thuộc (bậc 5, đúng)
 

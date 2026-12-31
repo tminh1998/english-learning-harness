@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027-01-01 — 5 từ mới</title>
+<link rel="stylesheet" href="../../assets/lesson.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">Tuần 2026-W53 · Buổi #85</div>
+  <h1>Thứ Sáu, 01/01/2027</h1>
+  <div class="mixline">
+    <span class="badge it">2 IT</span>
+    <span class="badge biz">2 Giao tiếp</span>
+    <span class="badge life">1 Đời sống</span>
+  </div>
+</header>
+
+<div class="toolbar">
+  <button id="quiz-mode" aria-pressed="false">🙈 Chế độ ôn tập</button>
+  <button id="theme">🌗 Theo hệ thống</button>
+  <span class="hint">Bấm 🔊 để nghe · chế độ ôn tập che nghĩa Việt, bấm vào chỗ mờ để hiện</span>
+</div>
+
+<section class="block warmup">
+  <details class="warm-toggle">
+    <summary>
+      <h2>Ôn nhanh đầu giờ <span class="cnt">25 từ</span></h2>
+      <span class="wt-state"></span>
+    </summary>
+
+    <p class="sub">Tự trả lời rồi mới bấm 👁 bên cạnh câu đó. Phần B là từ cũ lâu chưa gặp — quên vài từ là bình thường.</p>
+
+    <div class="warm-part">
+      <div class="wp-head"><span class="wp-tag a">A</span>5 từ của buổi trước — 2026-12-31</div>
+      <ol class="ex qa-list">
+        <li class="qa">
+          <span class="q">mốc 0 để đếm thời gian<span class="alt">dev nói epoch là ngầm hiểu mốc 1/1/1970 00:00 UTC, nên một giá trị epoch chỉ là con số giây (hoặc mili-giây) đếm từ đó — không mang múi giờ, không mang định dạng; nghĩa ngoài đời là một kỷ nguyên, một thời kỳ dài</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>epoch</b> — <em>"The mobile client sends every event as epoch milliseconds, so I had to walk through the conversion with the data team before they trusted the dashboard."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">giây nhuận<span class="alt">thỉnh thoảng người ta chèn thêm một giây vào cuối ngày 30/6 hoặc 31/12 cho giờ chuẩn khớp lại với vòng quay Trái Đất — hôm đó có hẳn mốc 23:59:60, nên code nào đinh ninh một phút luôn đủ 60 giây là vỡ</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>leap second</b> — <em>"We froze deploys over New Year because the last leap second left two nodes a second apart, and every retry piled up until the low-priority queue hit starvation."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">hao hụt nhân sự<span class="alt">người nghỉ dần mà không tuyển bù, quân số cứ mỏng đi — nói về khách bỏ dần cũng dùng được, nhưng chuyện khách thì dân sale hay gọi là churn hơn</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>attrition</b> — <em>"(email khách) Attrition on your side since October is the main reason approvals are slow — we have had to chase up the same sign-off three times."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">khoản xóa sổ, coi như mất<span class="alt">biết chắc không thu được nữa thì gạch hẳn khỏi sổ sách; bên mình tự chịu, không tính tiền phần việc đó, cũng gọi là write-off — đồ hỏng nặng tới mức vứt hẳn cũng vậy</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>write-off</b> — <em>"(email khách) We will take those two extra days as a write-off rather than add them to the invoice, since the delay came from our side."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">đón năm mới<span class="alt">gần như chỉ đi với the new year — thức tới nửa đêm, đếm ngược, chúc nhau; gốc của nó là tiếng chuông nhà thờ gióng lên đúng lúc giao thừa</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>ring in</b> — <em>"We are ringing in the new year at home this year — my flatmate will whip up a hotpot and we will watch the countdown on TV."</em></span>
+          </details>
+        </li>
+      </ol>
+    </div>
+
+    <div class="warm-part">
+      <div class="wp-head"><span class="wp-tag b">B</span>20 từ cũ dàn đều cả vốn từ</div>
+      <ol class="ex qa-list">
+        <li class="qa">
+          <span class="q">ghi log trước rồi mới đổi dữ liệu thật<span class="alt">mọi thay đổi ghi vào một file nối đuôi trước, ghi xong mới coi là chắc ăn; máy chết giữa chừng thì lúc bật lại đọc log mà làm tiếp</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>write-ahead log</b> — <em>"Postgres appends every change to the write-ahead log first, so a crash in the middle of a flush can't lose a committed row."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">lọc lại còn vài cái<span class="alt">thu hẹp danh sách hoặc khoanh vùng nguyên nhân</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>narrow down</b> — <em>"Let's narrow down the list to three options before we ask the client to sign off."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">nạp dữ liệu mẫu<span class="alt">đổ sẵn một mớ bản ghi vào database trống để chạy thử, demo hay dựng lại môi trường</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>seed</b> — <em>"We provision a clean environment for every demo and seed it with twenty fake orders."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">hợp đồng trả phí định kỳ<span class="alt">khách trả một khoản đều hằng tháng để giữ sẵn người làm — tháng đó có việc hay không vẫn trả</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>retainer</b> — <em>"Putting us on a monthly retainer means you always have some of our bandwidth reserved, even in a quiet month."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">thí điểm<span class="alt">cho một nhóm nhỏ dùng thật trước, có thời hạn và tiêu chí đánh giá — ổn rồi mới mở cho tất cả</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>pilot</b> — <em>"Would you be open to a two-week pilot with just the finance team, before the full cutover in March?"</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">nêu ra, đưa lên bàn<span class="alt">mở đầu một chuyện để cả nhóm bàn</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>bring up</b> — <em>"One stakeholder brought up the migration cost right at the end of the call, and nobody had an answer ready."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">nằm lì xem TV / lười vận động<span class="alt">kiểu người rảnh là dán vào ghế với cái màn hình, chẳng buồn ra khỏi nhà</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>couch potato</b> — <em>"After release week I turned into a complete couch potato — I binge-watched two whole seasons and barely left the flat."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">túc số / quá bán mới chốt được<span class="alt">cụm 5 node thì phải 3 node đồng ý mới cho ghi; họp thiếu người thì chưa đủ túc số để quyết</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>quorum</b> — <em>"Two of the five nodes were still draining, so the cluster never reached quorum and the write just hung."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">vừa gặp đã hợp nhau<span class="alt">nói chuyện trôi ngay từ phút đầu</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>hit it off</b> — <em>"Our new backend dev and the client's PM hit it off straight away, so the onboarding call went much better than I expected."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">quay về bản cũ<span class="alt">deploy hỏng thì lùi lại bản trước</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>rollback</b> — <em>"The deploy broke checkout, so we triggered an immediate rollback and escalated it to the on-call lead."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">đồng loạt, không trừ chỗ nào<span class="alt">áp y như nhau cho tất cả — mọi khách, mọi gói, mọi team đều dính, không ai được ngoại lệ</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>across the board</b> — <em>"The new rate goes out across the board — every client on the old plan gets the same renewal letter."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">sự đồng thuận thật lòng<span class="alt">gật đầu rồi còn chịu bắt tay vào làm</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>buy-in</b> — <em>"Before we change the schema we need buy-in from every stakeholder, not just from the tech lead."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">ấm cúng<span class="alt">nhỏ, ấm, dễ chịu — kiểu chăn ấm hay quán cà phê góc phố; khen chỗ nhỏ mà thích chứ không phải khen rộng hay sang</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>cozy</b> — <em>"Their office is tiny but cozy — people actually stay to mingle after the Friday demo."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">test nhanh một lượt<span class="alt">xem mấy đường chính còn sống không</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>smoke test</b> — <em>"We'll run a smoke test right after the cutover, before we let anyone log in to the new system."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">báo sát giờ<span class="alt">gấp quá, không kịp trở tay</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>short notice</b> — <em>"Sorry for the short notice, but could we pencil in a call tomorrow morning?"</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">luồng chạy chuẩn / trường hợp suôn sẻ<span class="alt">user làm đúng như mình nghĩ, không lỗi, không thiếu dữ liệu</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>happy path</b> — <em>"The happy path works fine; it's the edge case where the token expires mid-upload that still fails."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">nhà cung cấp<span class="alt">công ty bên ngoài bán cho bên mình phần mềm, dịch vụ hay thiết bị — mình là khách của họ</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>vendor</b> — <em>"Before we sign with a new vendor, the security team runs due diligence on how they store customer data."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">giao thức lan truyền<span class="alt">mỗi node định kỳ kể cho vài node ngẫu nhiên điều mình biết, cứ thế lan ra cả cụm</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>gossip protocol</b> — <em>"The nodes use a gossip protocol to spread who is alive, so a dead node is noticed within seconds and leader election can start right away."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">thiện chí<span class="alt">làm thật lòng, không gài nhau — con số đưa ra là tin thật thế, chứ không phải cam kết</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>good faith</b> — <em>"That date is a good-faith estimate, not a commitment — any scope creep after today will push it back."</em></span>
+          </details>
+        </li>
+        <li class="qa">
+          <span class="q">bản chụp một thời điểm<span class="alt">đứng yên, không chạy theo dữ liệu mới</span></span>
+          <details class="ans"><summary>đáp án</summary>
+            <span class="a hide-me"><b>snapshot</b> — <em>"Take a snapshot of the database before the backfill — if the script goes wrong we can restore in ten minutes."</em></span>
+          </details>
+        </li>
+      </ol>
+    </div>
+  </details>
+</section>
+
+<article class="word" data-cat="it">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">1</span>monotonic clock
+        <button class="say" data-say="monotonic clock" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˌmɒnəˈtɒnɪk ˈklɒk/ · <em>noun (đếm được)</em></div>
+    </div>
+    <span class="badge it">IT</span>
+  </div>
+
+  <p class="vi-quick hide-me">đồng hồ chỉ tăng, không bao giờ nhảy lùi<span class="alt">đo xem đã trôi qua bao lâu thì phải lấy cái này, vì giờ hệ thống còn bị NTP chỉnh lùi hay bị giây nhuận đẩy đi — lấy hiệu hai mốc giờ hệ thống có khi ra số âm; đổi lại nó không biết hôm nay là ngày mấy</span></p>
+
+  <p class="def"><span class="tag">EN</span>A clock that only ever moves forward at a steady rate, used to measure how much time has passed rather than to tell the date.
+    <span class="def-vi hide-me">→ Đồng hồ chỉ chạy tiến đều một chiều, dùng để đo đã trôi qua bao nhiêu thời gian chứ không dùng để biết hôm nay là ngày nào.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Trong code thường thấy dưới tên <code>CLOCK_MONOTONIC</code>, <code>performance.now()</code>, <code>System.nanoTime()</code> — mấy hàm này không trả về ngày giờ, chỉ trả về một con số tăng dần. Cái ngược lại là <code>wall clock</code> (giờ hệ thống, giờ "treo tường"): biết ngày tháng nhưng bị chỉnh được. Nguyên tắc: hiển thị cho người thì dùng wall clock, đo khoảng thời gian thì dùng monotonic clock.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">Measure the request duration with a <b>monotonic clock</b>, otherwise a <span class="rev">leap second</span> or an NTP correction can make a span come out negative.</span>
+      <span class="vi hide-me">→ Đo thời gian chạy của request bằng monotonic clock đi, không thì một cái giây nhuận hay một lần NTP chỉnh giờ là ra khoảng thời gian âm.</span>
+    </li>
+    <li>
+      <span class="en">Our <span class="rev">heartbeat</span> check compares two <b>monotonic clock</b> readings, so a node never gets marked dead just because someone changed the server's time zone.</span>
+      <span class="vi hide-me">→ Phần kiểm tra nhịp sống so hai lần đọc monotonic clock, nên không có chuyện ai đó đổi múi giờ máy chủ là một node bị coi như chết.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>a monotonic clock</code> · <code>read the monotonic clock</code> · <code>monotonic time</code> · <code>CLOCK_MONOTONIC</code> · <code>monotonically increasing</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v">Đừng nhầm <code>monotonic</code> (chỉ tăng một chiều) với <code>monotonous</code> (đều đều, chán ngắt) — khác nghĩa hẳn. Trọng âm rơi vào âm thứ ba: /ˌmɒnəˈtɒnɪk/. Muốn nói giờ hệ thống thì gọi rõ <code>wall clock time</code>.</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">monotonic, monotonically, monotonicity, monotone, non-monotonic, wall clock</span></div>
+  </div>
+</article>
+
+<article class="word" data-cat="it">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">2</span>time to live
+        <button class="say" data-say="time to live" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˌtaɪm tə ˈlɪv/ · <em>noun (đếm được; viết tắt: TTL)</em></div>
+    </div>
+    <span class="badge it">IT</span>
+  </div>
+
+  <p class="vi-quick hide-me">thời gian sống / để bao lâu thì tự hết hạn<span class="alt">gắn vào cache entry, DNS record hay gói tin — đếm lùi về 0 là bị bỏ đi, không cần ai đi dọn; TTL ngắn thì dữ liệu tươi mà tốn request, TTL dài thì ngược lại</span></p>
+
+  <p class="def"><span class="tag">EN</span>The length of time a piece of data is allowed to stay valid before the system drops it automatically.
+    <span class="def-vi hide-me">→ Khoảng thời gian một mẩu dữ liệu được phép còn hiệu lực, hết khoảng đó là hệ thống tự bỏ nó đi.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Gần như lúc nào cũng gọi tắt là <code>TTL</code> khi nói chuyện; viết đủ chữ chỉ gặp trong doc. Khác <code>cache invalidation</code>: TTL là để nó tự hết hạn theo giờ, invalidation là chủ động đi xoá ngay khi dữ liệu đổi. Trong gói tin IP thì TTL lại đếm theo số chặng (hop) chứ không theo giây — cùng một chữ, hai cách đếm.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">We cut the cache <b>time to live</b> down to thirty seconds because support kept seeing <span class="rev">stale</span> prices on the public pricing page.</span>
+      <span class="vi hide-me">→ Bọn mình hạ TTL của cache xuống ba mươi giây, vì bên support cứ thấy giá cũ trên trang báo giá công khai.</span>
+    </li>
+    <li>
+      <span class="en">Drop the DNS <b>time to live</b> to five minutes the day before the <span class="rev">cutover</span>, then put it back to an hour once traffic looks clean.</span>
+      <span class="vi hide-me">→ Hạ TTL của DNS xuống năm phút từ hôm trước ngày chuyển hẳn sang hệ mới, lúc nào thấy traffic sạch thì trả lại một tiếng.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>set / lower / bump the TTL</code> · <code>a short / long TTL</code> · <code>cache TTL</code> · <code>DNS TTL</code> · <code>the TTL expires</code> · <code>a TTL of 60 seconds</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v"><code>live</code> ở đây đọc /lɪv/ như "sống", <b>không</b> phải /laɪv/ như <code>live stream</code>. Nói tắt thì đánh vần từng chữ /ˌtiː tiː ˈel/. Viết <code>a TTL of 60 seconds</code>, đừng viết <code>a TTL 60 seconds</code>. Và nói <code>the TTL expires</code>, đừng nói <code>the TTL is expired</code>.</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">TTL, TTLs, time-to-live (adj), live, alive, expire, expiry, expiration</span></div>
+  </div>
+</article>
+
+<article class="word" data-cat="biz">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">3</span>fiscal year
+        <button class="say" data-say="fiscal year" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˌfɪskl ˈjɪə/ · <em>noun (đếm được)</em></div>
+    </div>
+    <span class="badge biz">Giao tiếp</span>
+  </div>
+
+  <p class="vi-quick hide-me">năm tài chính<span class="alt">mười hai tháng mà sổ sách và ngân sách của công ty chạy theo, không bắt buộc mở đầu từ 1/1 — nhiều khách bắt đầu tháng Tư hoặc tháng Mười, nên hạn duyệt tiền bám mốc đó chứ không bám năm dương lịch</span></p>
+
+  <p class="def"><span class="tag">EN</span>The twelve-month period a company uses for its accounts and budgets, which does not have to start in January.
+    <span class="def-vi hide-me">→ Khoảng mười hai tháng mà một công ty dùng để làm sổ sách và lên ngân sách, không bắt buộc phải bắt đầu từ tháng Một.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Chữ hay gặp nhất trong email ngân sách của khách: <code>we can only fund that in the next fiscal year</code> — nghĩa là việc vẫn duyệt, chỉ là tiền sang kỳ sau mới có. Biết mốc năm tài chính của khách thì canh được lúc chào thêm việc: sát <code>fiscal year-end</code> thì tiền đã tiêu gần hết, đầu kỳ mới là lúc dễ duyệt nhất.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">(email khách) Budget for the extra two modules only opens when your new <b>fiscal year</b> starts in April, so we will hold the quote and ask you to <span class="rev">sign off</span> then.</span>
+      <span class="vi hide-me">→ (email khách) Tiền cho hai module phát sinh phải sang năm tài chính mới, tức tháng Tư, mới mở ạ — bên em giữ nguyên báo giá, tới lúc đó mời anh/chị duyệt.</span>
+    </li>
+    <li>
+      <span class="en">Their <b>fiscal year</b> ends in March, which is why the <span class="rev">renewal</span> always lands in the same week as our busiest release.</span>
+      <span class="vi hide-me">→ Năm tài chính bên đó kết thúc vào tháng Ba, nên lần gia hạn nào cũng rơi đúng tuần bọn mình release căng nhất.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>fiscal year 2027 / FY27</code> · <code>the current / next fiscal year</code> · <code>the fiscal year ends in March</code> · <code>fiscal year-end</code> · <code>within this fiscal year</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v">Mỹ nói <code>fiscal year</code>, Anh hay nói <code>financial year</code> — cùng một thứ. Viết tắt liền không dấu cách: <code>FY2027</code>, <code>FY27</code>. Trọng âm ở âm đầu /ˈfɪskl/, phần <code>-cal</code> nuốt gọn. Trong email ngân sách đừng nói trống không "this year": hỏi rõ <code>calendar year</code> hay <code>fiscal year</code>.</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">fiscal, fiscally, fiscal quarter, fiscal year-end, FY, financial year</span></div>
+  </div>
+</article>
+
+<article class="word" data-cat="biz">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">4</span>true up
+        <button class="say" data-say="true up the seat count" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˌtruː ˈʌp/ · <em>phrasal verb (danh từ: a true-up)</em></div>
+    </div>
+    <span class="badge biz">Giao tiếp</span>
+  </div>
+
+  <p class="vi-quick hide-me">quyết toán bù cho đúng số thực dùng<span class="alt">cuối kỳ đếm lại thực tế dùng bao nhiêu rồi tính tiền phần chênh; hợp đồng license hay có hẳn điều khoản này — dùng vượt thì trả thêm, còn dùng hụt thì thường không được hoàn</span></p>
+
+  <p class="def"><span class="tag">EN</span>To settle the difference at the end of a period, once you know the real amount used, by charging or paying for whatever went over the agreed figure.
+    <span class="def-vi hide-me">→ Chốt phần chênh lệch vào cuối kỳ, khi đã biết con số dùng thật, bằng cách tính tiền hoặc trả tiền cho phần vượt quá mức đã thỏa thuận.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Giọng trung tính, dùng được thẳng trong email khách — nó nghe như một thủ tục định kỳ chứ không phải đi đòi tiền. Khác <code>reconcile</code> (tra soát): tra soát là soi ra chỗ lệch, true up là tính tiền cho chỗ lệch đó. Khác <code>upsell</code>: true up chỉ thu phần khách đã dùng vượt, không phải bán thêm.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">(email khách) We will <b>true up</b> the seat count in January and put the whole difference on a single <span class="rev">invoice</span>, so your finance team only has to approve it once.</span>
+      <span class="vi hide-me">→ (email khách) Tháng Giêng bên em quyết toán lại số tài khoản rồi gộp hết phần chênh vào một hóa đơn, để bên tài chính của anh/chị chỉ phải duyệt một lần ạ.</span>
+    </li>
+    <li>
+      <span class="en">The annual <b>true-up</b> is why the March bill is always bigger than the original <span class="rev">quote</span> — last year we counted forty extra seats.</span>
+      <span class="vi hide-me">→ Chính khoản quyết toán bù hằng năm làm hóa đơn tháng Ba lúc nào cũng to hơn giá đã chốt lúc đầu — năm ngoái đếm ra dư bốn mươi tài khoản.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>true up the seat count / the numbers</code> · <code>an annual true-up</code> · <code>a true-up invoice</code> · <code>true up against actual usage</code> · <code>the true-up clause</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v">Động từ viết rời (<code>true up the numbers</code>, chen tân ngữ vào giữa cũng được: <code>true the numbers up</code>), danh từ có gạch nối (<code>a true-up</code>). Ở đây <code>true</code> là động từ nghĩa "chỉnh cho khớp", không dính gì nghĩa "đúng/thật".</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">trues up, trued up, truing up, a true-up, true-up clause, true-up invoice</span></div>
+  </div>
+</article>
+
+<article class="word" data-cat="life">
+  <div class="word-head">
+    <div>
+      <h2><span class="num">5</span>get back into the swing of things
+        <button class="say" data-say="get back into the swing of things" title="Nghe phát âm">🔊</button>
+      </h2>
+      <div class="ipa">/ˌɡet bæk ˌɪntə ðə ˈswɪŋ əv θɪŋz/ · <em>idiom</em></div>
+    </div>
+    <span class="badge life">Đời sống</span>
+  </div>
+
+  <p class="vi-quick hide-me">vào lại guồng sau kỳ nghỉ<span class="alt">nghỉ dài xong, mấy hôm đầu làm gì cũng chậm và lớ ngớ, phải ít bữa mới chạy lại đúng nhịp cũ — không phải học cái mới, mà là lấy lại nhịp mình vốn đã có</span></p>
+
+  <p class="def"><span class="tag">EN</span>To get used to a routine again after a break, so that the work starts to feel normal and easy once more.
+    <span class="def-vi hide-me">→ Quen trở lại với nhịp làm việc cũ sau một quãng nghỉ, tới mức công việc lại thấy bình thường và trôi chảy như trước.</span>
+  </p>
+  <p class="def hide-me"><span class="tag">GHI CHÚ</span>Câu cửa miệng của tuần đầu đi làm lại sau Tết hay sau một kỳ nghỉ dài, và là cách lịch sự để xin người ta thông cảm vì mình còn chậm. Khác <code>get the hang of</code>: cụm đó là học một thứ mới cho tới lúc thạo, cụm này là lấy lại cái nhịp mình đã có sẵn.</p>
+
+  <div class="ex-label">Ví dụ</div>
+  <ul class="examples">
+    <li>
+      <span class="en">Give me a day to <b>get back into the swing of things</b> — we were up until three <span class="rev">ringing in</span> the new year.</span>
+      <span class="vi hide-me">→ Cho mình một hôm để vào lại guồng đã — tối qua thức tới ba giờ sáng đón năm mới.</span>
+    </li>
+    <li>
+      <span class="en">She is still <b>getting back into the swing of things</b> after two weeks in Canada; the <span class="rev">jet lag</span> has not worn off yet.</span>
+      <span class="vi hide-me">→ Bạn ấy vẫn đang vào lại guồng sau hai tuần ở Canada, mệt vì lệch múi giờ còn chưa dứt.</span>
+    </li>
+  </ul>
+
+  <div class="rows">
+    <div class="r"><span class="k">Collocation</span><span class="v"><code>get back into the swing of things</code> · <code>get into the swing of it</code> · <code>be back in the swing of things</code> · <code>take a while to get back into the swing of things</code></span></div>
+    <div class="r warn"><span class="k">Bẫy</span><span class="v"><code>swing</code> ở đây luôn đi với <code>of things</code> hoặc <code>of it</code>, đừng dịch sát thành "cú vung". Giới từ là <code>into</code> khi đang quay lại (<code>get back into</code>), nhưng khi đã quay lại xong thì là <code>in</code>: <code>she is back in the swing of things</code>.</span></div>
+    <div class="r"><span class="k">Họ từ</span><span class="v">swing, swings, swung, swinging, in full swing, get into the swing of it</span></div>
+  </div>
+</article>
+
+<section class="block">
+  <h2>Mẩu đọc</h2>
+  <p class="sub">tin nhắn kênh team sáng mùng 1</p>
+  <div class="passage">(kênh team, 09:12 ngày 01/01) Happy new year, everyone. Three things before we all <b>get back into the swing of things</b>. One: the billing export now reads durations from a <b>monotonic clock</b>, so last night's clock adjustment did not leave us with negative spans — nothing to fix. Two: I dropped the cache <b>time to live</b> on the pricing page to sixty seconds for the January promo, so please bump it back to an hour on the 10th. Three: finance confirmed the client's <b>fiscal year</b> starts in April, so the extra seats we added in December get <b>trued up</b> then, not now. Nothing is on fire, the on-call <span class="rev">rate card</span> still applies today, so go back to sleep.</div>
+  <details>
+    <summary>Bản dịch</summary>
+    <p class="hide-me">(kênh team, 09:12 ngày 01/01) Chúc cả nhà năm mới vui. Ba việc trước khi mọi người vào lại guồng. Một: bản export tính tiền giờ đọc khoảng thời gian từ monotonic clock, nên đêm qua đồng hồ có bị chỉnh thì cũng không ra khoảng thời gian âm — không phải sửa gì. Hai: mình đã hạ TTL cache của trang báo giá xuống sáu mươi giây cho đợt khuyến mãi tháng Giêng, mùng 10 nhớ trả lại một tiếng giúp. Ba: bên tài chính xác nhận năm tài chính của khách bắt đầu từ tháng Tư, nên mấy tài khoản thêm hồi tháng Mười Hai tới lúc đó mới quyết toán bù, không phải bây giờ. Không có gì cháy cả, bảng đơn giá trực hôm nay vẫn tính như thường, nên cứ đi ngủ tiếp đi.</p>
+  </details>
+</section>
+
+<section class="block">
+  <h2>Bài tập</h2>
+  <p class="sub">5 câu về từ vựng của buổi. Làm xong rồi mới mở đáp án.</p>
+  <ol class="ex">
+    <li>Điền từ: "Measure how long the job ran with the ______, not with the wall clock — NTP can step the system time backwards."</li>
+    <li>Chọn collocation đúng với <code>true up</code>: (a) true up the seat count · (b) true up the meeting · (c) true up the deadline</li>
+    <li>Sửa lỗi: "We set a TTL 60 seconds on the DNS record, and the cache dropped it when the TTL was expired."</li>
+    <li>Dịch Việt → Anh: "Năm tài chính bên anh/chị kết thúc vào tháng Ba, nên khoản gia hạn luôn rơi đúng tuần bọn em release căng nhất ạ."</li>
+    <li>Điền <code>get back into the swing of things</code> hay <code>get the hang of</code>: nghỉ Tết một tuần, mấy hôm đầu còn lớ ngớ → ______; tập dùng một công cụ mới cho tới lúc thạo → ______.</li>
+  </ol>
+  <details>
+    <summary>Đáp án</summary>
+    <ol>
+      <li><b>monotonic clock</b> — giờ hệ thống (<code>wall clock</code>) bị NTP chỉnh lùi được, nên lấy hiệu hai mốc giờ hệ thống có khi ra số âm; <code>monotonic clock</code> chỉ chạy tiến nên đo khoảng thời gian mới an toàn.</li>
+      <li><b>(a) true up the seat count</b> — <code>true up</code> đi với con số đếm được, đo được (số tài khoản, số giờ, dung lượng). Cuộc họp thì <code>reschedule</code>, hạn chót thì <code>push back</code>.</li>
+      <li>Hai chỗ: <b>a TTL of 60 seconds</b> (có <code>of</code>) và <b>when the TTL expired</b> (<code>expire</code> là nội động từ, không dùng dạng bị động). Câu đúng: "We set a TTL of 60 seconds on the DNS record, and the cache dropped it when the TTL expired."</li>
+      <li>"Your <b>fiscal year</b> ends in March, which is why the renewal always lands in the same week as our busiest release." — <code>fiscal year ends in</code>, không phải <code>ends on</code>; <code>renewal</code> là danh từ nên đi với <code>lands / falls</code>.</li>
+      <li>nghỉ Tết xong còn lớ ngớ → <b>get back into the swing of things</b> (lấy lại nhịp cũ) · tập công cụ mới cho tới lúc thạo → <b>get the hang of</b> (học cái mới). Hai cụm này hay bị dùng lẫn.</li>
+    </ol>
+  </details>
+</section>
+
+<footer>
+  Bản Markdown: <a href="2027-01-01.md">2027-01-01.md</a> ·
+  Toàn bộ từ đã học: <a href="../../VOCAB_INDEX.md">VOCAB_INDEX.md</a> ·
+  Lịch ôn: <a href="../../REVIEW_QUEUE.md">REVIEW_QUEUE.md</a>
+  <br>Cuối tuần gõ <code>/kiem-tra</code> để kiểm tra lại 25 từ của tuần 2026-W53.
+</footer>
+
+</div>
+<script src="../../assets/lesson.js"></script>
+</body>
+</html>

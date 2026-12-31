@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 420 từ đã học** · IT 168 · Business 168 · Life 84 · ad-hoc 0
+**Tổng: 425 từ đã học** · IT 170 · Business 170 · Life 85 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2026-12-31 (buổi #84 — epoch · leap second · attrition · write-off · ring in)
+**Cập nhật:** 2027-01-01 (buổi #85 — monotonic clock · time to live · fiscal year · true up · get back into the swing of things)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -439,6 +439,11 @@
 | 418 | attrition | attrition rate, attritional, war of attrition, natural attrition, attrite | noun (không đếm được) | Business | hao hụt nhân sự | 2026-12-31 | lesson |
 | 419 | write-off | write off, writes off, wrote off, written off, writing off, write-offs, written-off (adj), write-down | noun (đếm được; động từ: write off) | Business | khoản xóa sổ, coi như mất | 2026-12-31 | lesson |
 | 420 | ring in | rings in, rang in, rung in, ringing in, ring out the old year, ring in sick | phrasal verb | Life | đón năm mới | 2026-12-31 | lesson |
+| 421 | monotonic clock | monotonic, monotonically, monotonicity, monotone, non-monotonic, wall clock | noun (đếm được) | IT | đồng hồ chỉ tăng, không bao giờ nhảy lùi | 2027-01-01 | lesson |
+| 422 | time to live | TTL, TTLs, time-to-live (adj), live, alive, expire, expiry, expiration | noun (đếm được; viết tắt: TTL) | IT | thời gian sống / để bao lâu thì tự hết hạn | 2027-01-01 | lesson |
+| 423 | fiscal year | fiscal, fiscally, fiscal quarter, fiscal year-end, FY, financial year | noun (đếm được) | Business | năm tài chính | 2027-01-01 | lesson |
+| 424 | true up | trues up, trued up, truing up, a true-up, true-up clause, true-up invoice | phrasal verb (danh từ: a true-up) | Business | quyết toán bù cho đúng số thực dùng | 2027-01-01 | lesson |
+| 425 | get back into the swing of things | swing, swings, swung, swinging, in full swing, get into the swing of it | idiom | Life | vào lại guồng sau kỳ nghỉ | 2027-01-01 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 
