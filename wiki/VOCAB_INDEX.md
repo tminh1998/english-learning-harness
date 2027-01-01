@@ -13,9 +13,9 @@
 > Từ trong bảng này **được phép** xuất hiện lại ở câu ví dụ, mẩu đọc, bài quiz —
 > đó là ôn tập. Chỉ không được tính là từ mới của ngày.
 
-**Tổng: 425 từ đã học** · IT 170 · Business 170 · Life 85 · ad-hoc 0
+**Tổng: 430 từ đã học** · IT 172 · Business 172 · Life 86 · ad-hoc 0
 **Đã biết sẵn (không dạy):** 26 từ — xem bảng cuối file
-**Cập nhật:** 2027-01-01 (buổi #85 — monotonic clock · time to live · fiscal year · true up · get back into the swing of things)
+**Cập nhật:** 2027-01-04 (buổi #86 — parity · headless · accrue · touchpoint · momentum)
 
 | #   | Word | Word family (cũng tính là trùng) | Loại | Nhóm | Nghĩa gọn | Ngày học | Nguồn |
 | --- | ---- | -------------------------------- | ---- | ---- | ---------- | -------- | ----- |
@@ -444,6 +444,11 @@
 | 423 | fiscal year | fiscal, fiscally, fiscal quarter, fiscal year-end, FY, financial year | noun (đếm được) | Business | năm tài chính | 2027-01-01 | lesson |
 | 424 | true up | trues up, trued up, truing up, a true-up, true-up clause, true-up invoice | phrasal verb (danh từ: a true-up) | Business | quyết toán bù cho đúng số thực dùng | 2027-01-01 | lesson |
 | 425 | get back into the swing of things | swing, swings, swung, swinging, in full swing, get into the swing of it | idiom | Life | vào lại guồng sau kỳ nghỉ | 2027-01-01 | lesson |
+| 426 | parity | parities, at parity, feature parity, parity bit, disparity, par, on a par with | noun (không đếm được) | IT | ngang bằng tính năng, làm được đủ như bản cũ | 2027-01-04 | lesson |
+| 427 | headless | headless browser, headless CMS, headless mode, go headless, run headless, head | adjective | IT | chỉ chạy phần lõi, điều khiển qua API | 2027-01-04 | lesson |
+| 428 | accrue | accrues, accrued, accruing, accrual, accruals, accrued interest, accrual accounting | verb | Business | dồn tích, cộng dần theo thời gian | 2027-01-04 | lesson |
+| 429 | touchpoint | touchpoints, touch point, touch-point, point of contact | noun (đếm được) | Business | điểm chạm với khách | 2027-01-04 | lesson |
+| 430 | momentum | momenta, gain momentum, lose momentum, keep the momentum going, momentum shift | noun (không đếm được) | Life | đà, sức đẩy đang chạy sẵn | 2027-01-04 | lesson |
 
 ## ⛔ Đã biết sẵn — KHÔNG BAO GIỜ dạy lại
 

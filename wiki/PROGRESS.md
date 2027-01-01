@@ -1,15 +1,15 @@
 # PROGRESS — Tiến độ học
 
-**Cập nhật:** 2027-01-01 (buổi #85 — bài soạn trước một ngày, routine sáng 31/12)
+**Cập nhật:** 2027-01-04 (buổi #86 — bài soạn trước một ngày, routine sáng 01/01)
 
 | Chỉ số               | Giá trị                                                                                 |
 | -------------------- | --------------------------------------------------------------------------------------- |
-| Tổng số từ đã học    | 425 · **đã biết sẵn** 26 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify · checkpoint — bảng cuối VOCAB_INDEX, không dạy lại) |
-| Phân bố              | IT 170 · Business 170 · Life 85                                                           |
-| Số buổi học          | 85                                                                                      |
-| Streak hiện tại      | 10 buổi (2026-12-21 → 2027-01-01 — bài 18/12 đã xoá theo yêu cầu người học nên chuỗi đứt sau 15/12 (trước đó bài 08/12 → 11/12, 14/12, 16/12 và 17/12 cũng đã xoá); T7 + CN vẫn là ngày nghỉ theo lịch, không tính đứt) |
+| Tổng số từ đã học    | 430 · **đã biết sẵn** 26 (hotfix · overwrite · cherry-pick · debounce · payload · stack trace · memory leak · kick off · replay · code freeze · soft delete · dedupe · go-live · poison message · hard stop · source map · memoize · change request · prefetch · green light · monorepo · code smell · sandbox · middleware · minify · checkpoint — bảng cuối VOCAB_INDEX, không dạy lại) |
+| Phân bố              | IT 172 · Business 172 · Life 86                                                           |
+| Số buổi học          | 86                                                                                      |
+| Streak hiện tại      | 11 buổi (2026-12-21 → 2027-01-04 — bài 18/12 đã xoá theo yêu cầu người học nên chuỗi đứt sau 15/12 (trước đó bài 08/12 → 11/12, 14/12, 16/12 và 17/12 cũng đã xoá); T7 + CN vẫn là ngày nghỉ theo lịch, không tính đứt) |
 | Streak dài nhất      | 26 buổi (2026-08-13 → 2026-09-11)                                                                                 |
-| Buổi gần nhất        | 2027-01-01 (Thứ Sáu) — buổi #85 |
+| Buổi gần nhất        | 2027-01-04 (Thứ Hai) — buổi #86 |
 | Số quiz đã làm       | 0                                                                                       |
 | Điểm quiz trung bình | —                                                                                       |
 | Level                | B1+ reading / A2-B1 active (tự đánh giá — **chưa chốt**, chờ bài xếp loại ở lesson đầu) |
@@ -103,6 +103,7 @@
 | 2026-12-30 | 2026-W53 | #83 | nonce · code coverage · lessons learned · amicable · thrifty |
 | 2026-12-31 | 2026-W53 | #84 | epoch · leap second · attrition · write-off · ring in |
 | 2027-01-01 | 2026-W53 | #85 | monotonic clock · time to live · fiscal year · true up · get back into the swing of things |
+| 2027-01-04 | 2027-W01 | #86 | parity · headless · accrue · touchpoint · momentum |
 
 ## Kết quả quiz tuần
 
